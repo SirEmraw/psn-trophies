@@ -1484,12 +1484,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://blog.playstation.com/2015/06/04/uncharted-the-nathan-drake-collection-out-october-9th-on-ps4",
-        "finding": "Nathan Drake Collection remaster",
-        "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "finding": "Naughty Dog names all three PS4 remasters.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR04936_00",
@@ -1530,12 +1530,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://blog.playstation.com/2015/06/04/uncharted-the-nathan-drake-collection-out-october-9th-on-ps4",
-        "finding": "Nathan Drake Collection remaster",
-        "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "finding": "Naughty Dog names all three PS4 remasters.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR09798_00",
@@ -1553,12 +1553,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://blog.playstation.com/2015/06/04/uncharted-the-nathan-drake-collection-out-october-9th-on-ps4",
-        "finding": "Nathan Drake Collection remaster",
-        "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "finding": "Naughty Dog names all three PS4 remasters.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR05974_00",
@@ -1616,12 +1616,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://press.na.square-enix.com/LIFE-IS-STRANGE-REMASTERED-COLLECTION-OUT-NOW",
-        "finding": "Remastered Collection component",
-        "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "finding": "Publisher names both remasters and PS4 release.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR22563_00",
@@ -1639,12 +1639,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://press.na.square-enix.com/LIFE-IS-STRANGE-REMASTERED-COLLECTION-OUT-NOW",
-        "finding": "Remastered Collection component",
-        "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "finding": "Publisher names both remasters and PS4 release.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR15240_00",
@@ -1709,12 +1709,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://blog.playstation.com/2021/02/25/final-fantasy-vii-remake-intergrade-arrives-on-ps5-june-10-2021",
-        "finding": "Square Enix confirms enhanced PS5 release; upgrade and bundled DLC entitlement differ.",
-        "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "finding": "Square Enix describes enhanced PS5 release.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR10600_00",
@@ -2526,7 +2526,13 @@
         "retail_sku_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified",
+      "publisher_evidence": {
+        "url": "https://news.ea.com/press-releases/press-releases-details/2021/Save-the-Galaxy-in-the-Epic-Saga-of-Commander-Shepard-With-Mass-Effect-Legendary-Edition-Today/",
+        "finding": "EA confirms PS4 collection including all three games, not separate NPWR structure.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
+      }
     },
     {
       "id": "NPWR21469_00",
@@ -2551,7 +2557,13 @@
         "retail_sku_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified",
+      "publisher_evidence": {
+        "url": "https://news.ea.com/press-releases/press-releases-details/2021/Save-the-Galaxy-in-the-Epic-Saga-of-Commander-Shepard-With-Mass-Effect-Legendary-Edition-Today/",
+        "finding": "EA confirms PS4 collection including all three games, not separate NPWR structure.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
+      }
     },
     {
       "id": "NPWR21467_00",
@@ -2576,7 +2588,13 @@
         "retail_sku_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified",
+      "publisher_evidence": {
+        "url": "https://news.ea.com/press-releases/press-releases-details/2021/Save-the-Galaxy-in-the-Epic-Saga-of-Commander-Shepard-With-Mass-Effect-Legendary-Edition-Today/",
+        "finding": "EA confirms PS4 collection including all three games, not separate NPWR structure.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
+      }
     },
     {
       "id": "NPWR20850_00",
@@ -2601,7 +2619,13 @@
         "retail_sku_verified": false
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified",
+      "publisher_evidence": {
+        "url": "https://news.ea.com/press-releases/press-releases-details/2021/Save-the-Galaxy-in-the-Epic-Saga-of-Commander-Shepard-With-Mass-Effect-Legendary-Edition-Today/",
+        "finding": "EA confirms PS4 collection including all three games, not separate NPWR structure.",
+        "source_checked_live": true,
+        "external_npwr_verified": false
+      }
     },
     {
       "id": "NPWR07897_00",
