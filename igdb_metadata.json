@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:15:26.864513+00:00",
+ "generated_at": "2026-11-29T13:17:46.307116+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -8064,36 +8064,193 @@
   {
    "id": "NPWR00501_00",
    "name": "Wolverine Trophies",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 573,
-     "name": "X-Men Origins: Wolverine"
-    },
-    {
-     "id": 209931,
-     "name": "X-Men Origins: Wolverine"
-    },
-    {
-     "id": 200898,
-     "name": "X-Men Origins: Wolverine"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 573,
+    "alternative_names": [
+     {
+      "id": 96054,
+      "name": "X-Men Origins Wolverine"
+     }
+    ],
+    "first_release_date": 1241136000,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 179397,
+      "company": {
+       "id": 66,
+       "name": "Activision"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 179404,
+      "company": {
+       "id": 1326,
+       "name": "Amaze Entertainment"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "X-Men Origins: Wolverine",
+    "platforms": [
+     {
+      "id": 5,
+      "name": "Wii"
+     },
+     {
+      "id": 8,
+      "name": "PlayStation 2"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     }
+    ],
+    "url": "https://www.igdb.com/games/x-men-origins-wolverine"
+   }
   },
   {
    "id": "NPWR04784_00",
    "name": "Ys: Memories of Celceta",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 117495,
-     "name": "Ys: Memories of Celceta"
-    },
-    {
-     "id": 15457,
-     "name": "Ys: Memories of Celceta"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 15457,
+    "alternative_names": [
+     {
+      "id": 22523,
+      "name": "Ys: Celceta, Sea of Trees"
+     },
+     {
+      "id": 61338,
+      "name": "Ys Foliage Ocean in Celceta"
+     },
+     {
+      "id": 61339,
+      "name": "Ys: Celceta"
+     },
+     {
+      "id": 61340,
+      "name": "Ys: Celceta no Jukai"
+     },
+     {
+      "id": 61341,
+      "name": "Ys: Forest of Celceta"
+     },
+     {
+      "id": 61342,
+      "name": "Ys: Foliage Ocean in Celceta"
+     }
+    ],
+    "first_release_date": 1348704000,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 292841,
+      "company": {
+       "id": 2187,
+       "name": "XSEED Games"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 292842,
+      "company": {
+       "id": 2262,
+       "name": "NIS America"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 292843,
+      "company": {
+       "id": 2751,
+       "name": "Nihon Falcom"
+      },
+      "developer": true,
+      "publisher": true
+     },
+     {
+      "id": 292844,
+      "company": {
+       "id": 13634,
+       "name": "Sony Computer Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 292845,
+      "company": {
+       "id": 5841,
+       "name": "Joyoland"
+      },
+      "developer": false,
+      "publisher": true
+     }
+    ],
+    "name": "Ys: Memories of Celceta",
+    "platforms": [
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 46,
+      "name": "PlayStation Vita"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     }
+    ],
+    "url": "https://www.igdb.com/games/ys-memories-of-celceta"
+   }
   },
   {
    "id": "NPWR14624_00",
