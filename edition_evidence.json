@@ -1,0 +1,11 @@
+{
+  "method": "External NPWR identity evidence; does not establish ownership of a specific release",
+  "entries": [
+    {
+      "id": "NPWR03852_00",
+      "source": "https://psprices.com/game-trophies/3974-dragons-crown",
+      "status": "external_trophy_identity_confirmed",
+      "name": "Dragon's Crown"
+    }
+  ]
+}
