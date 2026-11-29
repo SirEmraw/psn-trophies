@@ -87,6 +87,16 @@ for entry in out:
     if entry["id"] in components:
         entry["metadata_scope"]="collection"
         entry["collection_component"]=components[entry["id"]]
+    if entry["name"]=="Dragon's Crown" and not entry.get("platform_igdb_ids"):
+        q='search "Dragon\'s Crown Pro"; fields name,platforms.name,release_dates.date,release_dates.platform.name,url; limit 20;'
+        candidates=request("https://api.igdb.com/v4/games",q.encode(),headers)
+        exact=[x for x in candidates if norm(x["name"])==norm("Dragon's Crown Pro") and any(p["name"]=="PlayStation 4" for p in x.get("platforms",[]))]
+        if len(exact)==1:
+            entry["metadata_scope"]="shared_platform_trophy_list"
+            entry["platform_igdb_ids"]={"PS3":entry["metadata"]["id"],"PS_VITA":entry["metadata"]["id"],"PS4":exact[0]["id"]}
+            entry["platform_metadata"]={"PS4":exact[0]}
+        else:
+            errors+=1
     if entry["id"]=="NPWR04784_00":
         entry["metadata_scope"]="shared_platform_trophy_list"
         entry["platform_igdb_ids"]={"PS_VITA":15457,"PS4":117495}
