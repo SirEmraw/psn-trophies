@@ -19,7 +19,7 @@
         "no_guide_found",
         "source_unavailable"
       ],
-      "no_guide_found": "Valid outcome after checking agreed sources; never invent guides or estimates. Record checked sources and date; retry after 90 days only while unfinished, or when trophy coverage changes.",
+      "no_guide_found": "Retry unfinished lists after 3/7/14/30 days for release ages under 30/90/365 days or older; unknown release 7 days; changed trophy coverage immediately.",
       "source_unavailable": "Access failure is not proof of absence; retry separately.",
       "completed": "Do not retry completed lists unless new unearned trophies appear."
     }
