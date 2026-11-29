@@ -2794,5 +2794,6 @@
     }
   ],
   "active_review_note": "PSNProfiles search for Ball x Pit, Dragon's Dogma 2 and Lies of P returned no results; no external confirmation added.",
-  "review_policy": "Exact edition confirmation requires user confirmation or independently inspected edition-specific evidence. Previously recorded publisher and trophy URLs are leads pending live revalidation, not verified evidence. Shared trophy lists cannot establish played console or retail SKU."
+  "review_policy": "PSN NPWR, platform and trophy data are authoritative for trophy-list identity. IGDB supplies game metadata. External research is targeted at concrete conflicts, ambiguous mappings and guide compatibility. Completed reviewed lists are not routinely re-reviewed unless identity or mapping changes or a concrete error is discovered. Shared lists do not establish played hardware or purchased SKU. Historical external source claims retain their evidence status and are not assumed independently verified.",
+  "review_phase": "baseline_technical_review_complete_targeted_exceptions_only"
 }
