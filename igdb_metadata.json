@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:21:28.953317+00:00",
+ "generated_at": "2026-11-29T13:23:38.784343+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -5218,7 +5218,108 @@
   {
    "id": "NPWR21360_00",
    "name": "Nioh 2",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 143350,
+    "first_release_date": 1612483200,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 304496,
+      "company": {
+       "id": 18532,
+       "name": "Koei Tecmo"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 304535,
+      "company": {
+       "id": 769,
+       "name": "Team NINJA"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 304536,
+      "company": {
+       "id": 18532,
+       "name": "Koei Tecmo"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 304537,
+      "company": {
+       "id": 10100,
+       "name": "Sony Interactive Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     }
+    ],
+    "name": "Nioh 2 Remastered: The Complete Edition",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 22,
+      "name": "Historical"
+     }
+    ],
+    "url": "https://www.igdb.com/games/nioh-2-remastered-the-complete-edition"
+   }
   },
   {
    "id": "NPWR28289_00",
@@ -9010,7 +9111,82 @@
   {
    "id": "NPWR21361_00",
    "name": "Nioh",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 143349,
+    "first_release_date": 1612396800,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 177885,
+      "company": {
+       "id": 769,
+       "name": "Team NINJA"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 177884,
+      "company": {
+       "id": 10100,
+       "name": "Sony Interactive Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     }
+    ],
+    "name": "Nioh Remastered: Complete Edition",
+    "platforms": [
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 22,
+      "name": "Historical"
+     }
+    ],
+    "url": "https://www.igdb.com/games/nioh-remastered-complete-edition"
+   }
   },
   {
    "id": "NPWR26529_00",
@@ -9524,7 +9700,73 @@
   {
    "id": "NPWR10600_00",
    "name": "RESIDENT EVIL 5",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 23215,
+    "first_release_date": 1467072000,
+    "game_modes": [
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 210561,
+      "company": {
+       "id": 37,
+       "name": "Capcom"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Resident Evil 5 Remastered",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 19,
+      "name": "Horror"
+     },
+     {
+      "id": 21,
+      "name": "Survival"
+     }
+    ],
+    "url": "https://www.igdb.com/games/resident-evil-5-remastered"
+   }
   },
   {
    "id": "NPWR10785_00",
