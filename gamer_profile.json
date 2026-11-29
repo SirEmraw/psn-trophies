@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "psn": "SirEmraw",
+  "explicit_preferences": {
+    "language": "nl",
+    "experience": "experienced trophy hunter",
+    "conversation": "Informal gaming buddy; no unsolicited extensive walkthroughs; avoid spoilers",
+    "guides": [
+      "PSNProfiles",
+      "PowerPyx",
+      "PlayStationTrophies",
+      "TrueAchievements"
+    ],
+    "community": "Reddit experiences as separate supplementary evidence",
+    "edition_accuracy": "Exact trophy list and platform; distinguish platinum from 100% completion",
+    "maintenance": "Automatic, minimal cost, notify only on technical problems or necessary action"
+  },
+  "taste": {
+    "confirmed_favorite_games": [],
+    "confirmed_favorite_genres": [],
+    "confirmed_dislikes": [],
+    "inference_policy": "Played or completed games indicate experience, not necessarily enjoyment. Infer recommendations from current games_index and igdb_metadata, label inferences; do not treat as confirmed preferences."
+  },
+  "dynamic_data": {
+    "source": "games_index.json",
+    "policy": "Read live; do not duplicate changing trophy counts or milestones here"
+  }
+}
