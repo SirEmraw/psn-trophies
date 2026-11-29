@@ -435,15 +435,6 @@
       "priority": "one_time_review"
     },
     {
-      "id": "NPWR21360_00",
-      "name": "Nioh 2",
-      "platform": "PS5",
-      "progress": 100,
-      "identity_confirmed": false,
-      "edition_confirmed": false,
-      "priority": "one_time_review"
-    },
-    {
       "id": "NPWR28289_00",
       "name": "XDefiant",
       "platform": "PS5",
@@ -746,15 +737,6 @@
       "platform": "PS4",
       "progress": 100,
       "identity_confirmed": true,
-      "edition_confirmed": false,
-      "priority": "one_time_review"
-    },
-    {
-      "id": "NPWR21361_00",
-      "name": "Nioh",
-      "platform": "PS5",
-      "progress": 100,
-      "identity_confirmed": false,
       "edition_confirmed": false,
       "priority": "one_time_review"
     },
