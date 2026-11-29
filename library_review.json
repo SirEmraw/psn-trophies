@@ -217,7 +217,14 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "external_evidence": {
+        "urls": [
+          "https://store.playstation.com/nl-nl/product/EP0177-PPSA05110_00-P3P4P5COLLECTION"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR36526_00",
@@ -1129,7 +1136,15 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "independent_release_catalogue_corroborated",
+      "external_evidence": {
+        "urls": [
+          "https://gamefaqs.gamespot.com/ps3/953918-x-men-origins-wolverine/data",
+          "https://www.mobygames.com/game/40541/x-men-origins-wolverine-uncaged-edition/releases/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR04784_00",
@@ -1147,7 +1162,17 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "shared_list_or_collection",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "shared_trophy_list_corroborated",
+      "external_evidence": {
+        "urls": [
+          "https://www.playstationtrophies.org/game/ys-memories-of-celceta-vita/trophies/",
+          "https://www.exophase.com/game/ys-memories-of-celceta-ps-vita/trophies/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false,
+        "grade_counts_match": true,
+        "actual_played_platform_unknown": true
+      }
     },
     {
       "id": "NPWR14624_00",
@@ -1979,7 +2004,15 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "shared_list_or_collection",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "external_evidence": {
+        "urls": [
+          "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+          "https://www.playstation.com/nl-nl/games/mass-effect-legendary-edition/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR21469_00",
@@ -1994,7 +2027,15 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "shared_list_or_collection",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "external_evidence": {
+        "urls": [
+          "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+          "https://www.playstation.com/nl-nl/games/mass-effect-legendary-edition/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR21467_00",
@@ -2009,7 +2050,15 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "shared_list_or_collection",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "external_evidence": {
+        "urls": [
+          "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+          "https://www.playstation.com/nl-nl/games/mass-effect-legendary-edition/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR20850_00",
@@ -2024,7 +2073,15 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "shared_list_or_collection",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "external_evidence": {
+        "urls": [
+          "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+          "https://www.playstation.com/nl-nl/games/mass-effect-legendary-edition/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR07897_00",
@@ -2069,7 +2126,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "external_evidence": {
+        "urls": [
+          "https://atlus.com/persona-5-royal-launch-faq/"
+        ],
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR23774_00",
