@@ -196,7 +196,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": true,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/en-us/games/borderlands-the-handsome-collection/",
+        "finding": "PS4 Borderlands 2 version; bundle ownership unknown",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR32668_00",
@@ -436,7 +442,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://newsroom.2k.com/news/borderlands-game-of-the-year-edition-and-borderlands-the-handsome-collection-ultra-hd-texture-pack-now-available-worldwide",
+        "finding": "Enhanced 2019 GOTY release; IGDB record spans multiple releases",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR52059_00",
@@ -1066,7 +1078,13 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection",
+        "finding": "Remastered Uncharted 4 and Lost Legacy collection",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR23705_00",
@@ -1189,7 +1207,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://blog.playstation.com/2015/06/04/uncharted-the-nathan-drake-collection-out-october-9th-on-ps4",
+        "finding": "Nathan Drake Collection remaster",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR04936_00",
@@ -1219,7 +1243,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://blog.playstation.com/2015/06/04/uncharted-the-nathan-drake-collection-out-october-9th-on-ps4",
+        "finding": "Nathan Drake Collection remaster",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR09798_00",
@@ -1234,7 +1264,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://blog.playstation.com/2015/06/04/uncharted-the-nathan-drake-collection-out-october-9th-on-ps4",
+        "finding": "Nathan Drake Collection remaster",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR05974_00",
@@ -1285,7 +1321,13 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://press.na.square-enix.com/LIFE-IS-STRANGE-REMASTERED-COLLECTION-OUT-NOW",
+        "finding": "Remastered Collection component",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR22563_00",
@@ -1300,7 +1342,13 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://press.na.square-enix.com/LIFE-IS-STRANGE-REMASTERED-COLLECTION-OUT-NOW",
+        "finding": "Remastered Collection component",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR15240_00",
