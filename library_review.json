@@ -269,7 +269,14 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/nl-nl/games/monster-hunter-stories/",
+        "finding": "PS4 release includes original game updates",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false,
+        "source_checked_live": true
+      }
     },
     {
       "id": "NPWR50148_00",
@@ -1580,7 +1587,14 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/nl-nl/games/what-remains-of-edith-finch/",
+        "finding": "Official page explicitly distinguishes native PS4 and PS5 versions",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false,
+        "source_checked_live": true
+      }
     },
     {
       "id": "NPWR22499_00",
@@ -1914,7 +1928,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/nl-nl/games/what-remains-of-edith-finch/",
+        "finding": "Official page explicitly distinguishes native PS4 and PS5 versions",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false,
+        "source_checked_live": true
+      }
     },
     {
       "id": "NPWR21859_00",
@@ -2117,7 +2138,14 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/nl-nl/games/demons-souls/",
+        "finding": "Explicit PS5 remake distinct from PS3 original",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false,
+        "source_checked_live": true
+      }
     },
     {
       "id": "NPWR19152_00",
