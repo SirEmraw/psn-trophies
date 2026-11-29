@@ -10,7 +10,19 @@
     "completed": "No guide research unless new unearned trophies appear",
     "matching": "Exact NPWR identity, platform and trophy coverage; Xbox advice only after matching requirements",
     "storage": "Links and original factual summaries only",
-    "refresh": "Recheck coverage when defined trophy counts change"
+    "refresh": "Recheck coverage when defined trophy counts change",
+    "availability": {
+      "statuses": [
+        "pending_research",
+        "available",
+        "partial_coverage",
+        "no_guide_found",
+        "source_unavailable"
+      ],
+      "no_guide_found": "Valid outcome after checking agreed sources; never invent guides or estimates. Record checked sources and date; retry after 90 days only while unfinished, or when trophy coverage changes.",
+      "source_unavailable": "Access failure is not proof of absence; retry separately.",
+      "completed": "Do not retry completed lists unless new unearned trophies appear."
+    }
   },
   "games": [
     {
