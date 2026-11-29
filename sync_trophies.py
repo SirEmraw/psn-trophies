@@ -1,4 +1,4 @@
-"""Haalt je PSN trophy-data op en schrijft die naar trophies.json.
+"""Haalt je PSN trophy-data op en schrijft die naar games_index.json en trophy_details/.
 
 Het token komt uit de omgevingsvariabele PSN_NPSSO (GitHub Secret).
 Niets in dit bestand bevat geheime gegevens.
@@ -12,7 +12,6 @@ from enum import Enum
 
 from psnawp_api import PSNAWP
 
-OUT = "trophies.json"
 PAUSE = 0.6  # seconden tussen API-calls, om Sony niet te overbelasten
 
 
@@ -41,14 +40,23 @@ def platform_name(title):
 
 
 def load_previous():
-    if not os.path.exists(OUT):
+    if not os.path.exists("games_index.json"):
         return {}
-    try:
-        with open(OUT, encoding="utf-8") as f:
-            data = json.load(f)
-        return {g["id"]: g for g in data.get("games", [])}
-    except Exception:
-        return {}
+    with open("games_index.json", encoding="utf-8") as f:
+        data = json.load(f)
+    previous = {}
+    for entry in data["games"]:
+        with open(entry["detail_file"], encoding="utf-8") as f:
+            game = json.load(f)
+        if game["id"] != entry["id"]:
+            raise ValueError("Detail identity mismatch")
+        if game.get("detail_status") == "complete":
+            trophies = game.get("trophies") or []
+            expected = sum(entry["defined"].values())
+            if len(trophies) != expected or len({t["id"] for t in trophies}) != expected:
+                raise ValueError("Invalid cached trophy count: " + game["id"])
+        previous[game["id"]] = game
+    return previous
 
 
 def fetch_trophies(client, title):
@@ -166,8 +174,6 @@ def main():
         "platinum_count": sum(1 for g in games if g["platinum_earned"]),
         "games": games,
     }
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
 
     os.makedirs("trophy_details", exist_ok=True)
     index_data = {k: v for k, v in out.items() if k != "games"}
