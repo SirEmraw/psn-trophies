@@ -36,3 +36,5 @@ jobs:
             git pull --rebase
             git push
           fi
+
+# Trigger initial authentication test after credentials setup.
