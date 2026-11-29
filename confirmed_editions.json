@@ -1,0 +1,26 @@
+{
+  "games": [
+    {
+      "id": "NPWR21360_00",
+      "name": "Nioh 2",
+      "platform": "PS5",
+      "progress": 100,
+      "igdb_id": 143350,
+      "igdb_name": "Nioh 2 Remastered: The Complete Edition",
+      "valid": true,
+      "confirmation": "User explicitly confirmed both PS5 remasters; PSN and IGDB agree",
+      "status": "confirmed"
+    },
+    {
+      "id": "NPWR21361_00",
+      "name": "Nioh",
+      "platform": "PS5",
+      "progress": 100,
+      "igdb_id": 143349,
+      "igdb_name": "Nioh Remastered: Complete Edition",
+      "valid": true,
+      "confirmation": "User explicitly confirmed both PS5 remasters; PSN and IGDB agree",
+      "status": "confirmed"
+    }
+  ]
+}
