@@ -1249,7 +1249,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": true,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://news.blizzard.com/en-gb/article/15031886/ultimate-evil-edition-digital-pre-orders-now-open-in-europe",
+        "finding": "Blizzard confirms Reaper of Souls Ultimate Evil Edition on PS4.",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR21361_00",
@@ -1339,7 +1345,13 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": true,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://blog.playstation.com/2021/02/25/final-fantasy-vii-remake-intergrade-arrives-on-ps5-june-10-2021",
+        "finding": "Square Enix confirms enhanced PS5 release; upgrade and bundled DLC entitlement differ.",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR10600_00",
@@ -1354,7 +1366,13 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://game.capcom.com/residentevil/en/news_topics-201606290936.html",
+        "finding": "Capcom explicitly identifies PS4 release as remaster.",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR10785_00",
