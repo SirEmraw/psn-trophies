@@ -1395,7 +1395,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://store.playstation.com/nl-nl/product/EP0102-CUSA07708_00-ICEBORNEXPANSION?scope=sceapp",
+        "finding": "PS4 expansion requiring base game",
+        "source_checked_live": true,
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR11631_00",
@@ -1624,7 +1631,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/nl-nl/games/assassins-creed-the-ezio-collection/",
+        "finding": "PS4 remastered AC II campaign in Ezio Collection",
+        "source_checked_live": true,
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR10876_00",
@@ -1838,7 +1852,17 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "shared_list_or_collection",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "shared_trophy_list_corroborated",
+      "publisher_evidence": {
+        "url": "https://www.atlus.co.jp/news/6449/",
+        "finding": "Publisher explicitly confirms shared PS3/Vita/PS4 Pro trophy list",
+        "source_checked_live": true,
+        "external_npwr_verified": false,
+        "retail_sku_verified": false,
+        "grade_counts_match": true,
+        "additional_source": "https://psntrophyleaders.com/game/view/dragons-crown-ps4-ps3-psvita",
+        "actual_played_platform_unknown": true
+      }
     },
     {
       "id": "NPWR11056_00",
