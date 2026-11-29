@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "source_priority": [
+    "PSNProfiles",
+    "PowerPyx",
+    "PlayStationTrophies",
+    "TrueAchievements"
+  ],
+  "policy": {
+    "completed": "No guide research unless new unearned trophies appear",
+    "matching": "Exact NPWR identity, platform and trophy coverage; Xbox advice only after matching requirements",
+    "storage": "Links and original factual summaries only",
+    "refresh": "Recheck coverage when defined trophy counts change"
+  },
+  "games": [
+    {
+      "id": "NPWR21085_00",
+      "name": "Grand Theft Auto VI",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 46,
+        "silver": 6,
+        "gold": 2,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR57003_00",
+      "name": "Warhammer Survivors",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 39,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR54095_00",
+      "name": "Ball X Pit",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 70,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR13822_00",
+      "name": "Assassin's Creed® Odyssey",
+      "platform": "PS4",
+      "defined": {
+        "bronze": 75,
+        "silver": 15,
+        "gold": 3,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR45406_00",
+      "name": "Marathon",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 0,
+        "silver": 3,
+        "gold": 10,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR45823_00",
+      "name": "Starfield",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 71,
+        "silver": 10,
+        "gold": 1,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR07862_00",
+      "name": "Borderlands™ 2",
+      "platform": "PS4",
+      "defined": {
+        "bronze": 53,
+        "silver": 16,
+        "gold": 6,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR50710_00",
+      "name": "Nioh 3",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 51,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR21564_00",
+      "name": "Borderlands® 4",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 35,
+        "silver": 18,
+        "gold": 10,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR32108_00",
+      "name": "Dragon's Dogma 2",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 49,
+        "silver": 8,
+        "gold": 3,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR15895_00",
+      "name": "Tom Clancy’s The Division®2",
+      "platform": "PS4",
+      "defined": {
+        "bronze": 61,
+        "silver": 12,
+        "gold": 5,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR21904_00",
+      "name": "DEATH STRANDING 2: ON THE BEACH",
+      "platform": "PS5, PSPC",
+      "defined": {
+        "bronze": 46,
+        "silver": 6,
+        "gold": 2,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR29948_00",
+      "name": "MONSTER HUNTER RISE",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 78,
+        "silver": 15,
+        "gold": 6,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR36570_00",
+      "name": "Lies of P",
+      "platform": "PS5",
+      "defined": {
+        "bronze": 35,
+        "silver": 15,
+        "gold": 3,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR15240_00",
+      "name": "Monster Hunter World: Iceborne",
+      "platform": "PS4",
+      "defined": {
+        "bronze": 36,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    },
+    {
+      "id": "NPWR11631_00",
+      "name": "Monster Hunter: World",
+      "platform": "PS4",
+      "defined": {
+        "bronze": 36,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "status": "pending_research",
+      "sources": []
+    }
+  ]
+}
