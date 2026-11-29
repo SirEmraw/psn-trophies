@@ -1,0 +1,646 @@
+{
+  "scope": "Chronology screening of special editions; earliest listed platform release is not proof of exact edition",
+  "games": [
+    {
+      "id": "NPWR32668_00",
+      "name": "Persona 4 Golden",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 234702,
+      "igdb_name": "Persona 4 Golden",
+      "game_type": 11,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2023-01-19"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-03-06",
+      "earliest_list_platform_release": "2023-01-19",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR38107_00",
+      "name": "Monster Hunter Stories",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 287848,
+      "igdb_name": "Monster Hunter Stories",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2024-06-14"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2026-02-18",
+      "earliest_list_platform_release": "2024-06-14",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR14598_00",
+      "name": "Borderlands®: Game of the Year Edition",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 21758,
+      "igdb_name": "Borderlands: Game of the Year Edition",
+      "game_type": 3,
+      "version_parent": 498,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2019-04-03"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2025-09-22",
+      "earliest_list_platform_release": "2019-04-03",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR35316_00",
+      "name": "FINAL FANTASY VII REBIRTH",
+      "platform": "PS5",
+      "progress": 100,
+      "igdb_id": 133236,
+      "igdb_name": "Final Fantasy VII Rebirth",
+      "game_type": 8,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS5",
+          "dates": [
+            "2024-02-29"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2024-03-31",
+      "earliest_list_platform_release": "2024-02-29",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR26589_00",
+      "name": "Uncharted™: Legacy of Thieves Collection",
+      "platform": "PS5",
+      "progress": 100,
+      "igdb_id": 168670,
+      "igdb_name": "Uncharted: Legacy of Thieves Collection",
+      "game_type": 3,
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS5",
+          "dates": [
+            "2022-01-28"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2024-01-19",
+      "earliest_list_platform_release": "2022-01-28",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR00501_00",
+      "name": "Wolverine Trophies",
+      "platform": "PS3",
+      "progress": 100,
+      "igdb_id": 20478,
+      "igdb_name": "X-Men Origins: Wolverine Uncaged Edition",
+      "game_type": 11,
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS3",
+          "dates": [
+            "2009-05-01"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-12-17",
+      "earliest_list_platform_release": "2009-05-01",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR04784_00",
+      "name": "Ys: Memories of Celceta",
+      "platform": "PS4, PS_VITA",
+      "progress": 100,
+      "igdb_id": 15457,
+      "igdb_name": "Ys: Memories of Celceta",
+      "game_type": 0,
+      "scope": "shared_platform_trophy_list",
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [],
+          "alternate_id": 117495
+        },
+        {
+          "platform": "PS_VITA",
+          "dates": [
+            "2013-11-26",
+            "2012-09-27",
+            "2015-12-22",
+            "2014-02-21"
+          ],
+          "alternate_id": 15457
+        }
+      ],
+      "review_group": "shared_list_or_collection",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-12-04",
+      "earliest_list_platform_release": "2012-09-27",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR09801_00",
+      "name": "Uncharted 3: Drake’s Deception™ Remastered",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 41876,
+      "igdb_name": "Uncharted 3: Drake's Deception Remastered",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2015-10-07",
+            "2015-10-09",
+            "2015-10-08"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-05-01",
+      "earliest_list_platform_release": "2015-10-07",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR09799_00",
+      "name": "Uncharted 2: Among Thieves™ Remastered",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 41877,
+      "igdb_name": "Uncharted 2: Among Thieves Remastered",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2015-10-07",
+            "2016-11-18",
+            "2015-10-09"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-04-13",
+      "earliest_list_platform_release": "2015-10-07",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR09798_00",
+      "name": "Uncharted: Drake’s Fortune™ Remastered",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 41878,
+      "igdb_name": "Uncharted: Drake's Fortune Remastered",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2015-10-07",
+            "2015-10-09",
+            "2015-10-08"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-04-09",
+      "earliest_list_platform_release": "2015-10-07",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR05974_00",
+      "name": "Diablo III: Reaper of Souls",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 47452,
+      "igdb_name": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+      "game_type": 3,
+      "version_parent": 120,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2014-08-19"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-03-31",
+      "earliest_list_platform_release": "2014-08-19",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR26529_00",
+      "name": "Life is Strange: Before the Storm Remastered",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 144776,
+      "igdb_name": "Life Is Strange: Before the Storm Remastered",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2022-02-01"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-03-24",
+      "earliest_list_platform_release": "2022-02-01",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR22563_00",
+      "name": "Life is Strange™ Remastered",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 144775,
+      "igdb_name": "Life Is Strange Remastered",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2022-02-01"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-03-19",
+      "earliest_list_platform_release": "2022-02-01",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR15240_00",
+      "name": "Monster Hunter World: Iceborne",
+      "platform": "PS4",
+      "progress": 57,
+      "igdb_id": 113344,
+      "igdb_name": "Monster Hunter: World - Iceborne",
+      "game_type": 2,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2019-09-06"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2022-06-21",
+      "earliest_list_platform_release": "2019-09-06",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR22028_00",
+      "name": "FINAL FANTASY VII REMAKE",
+      "platform": "PS5",
+      "progress": 100,
+      "igdb_id": 144024,
+      "igdb_name": "Final Fantasy VII Remake Intergrade",
+      "game_type": 3,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS5",
+          "dates": [
+            "2021-06-10"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2023-02-10",
+      "earliest_list_platform_release": "2021-06-10",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR10600_00",
+      "name": "RESIDENT EVIL 5",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 23215,
+      "igdb_name": "Resident Evil 5 Remastered",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2016-08-12"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2022-09-11",
+      "earliest_list_platform_release": "2016-08-12",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR11435_00",
+      "name": "Assassin's Creed® II",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 221822,
+      "igdb_name": "Assassin's Creed II",
+      "game_type": 9,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2016-11-15"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2022-08-19",
+      "earliest_list_platform_release": "2016-11-15",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR03852_00",
+      "name": "Dragon's Crown",
+      "platform": "PS3, PS4, PS_VITA",
+      "progress": 100,
+      "igdb_id": 3002,
+      "igdb_name": "Dragon's Crown",
+      "game_type": 0,
+      "scope": "shared_platform_trophy_list",
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS3",
+          "dates": [
+            "2013-08-06",
+            "2013-07-25",
+            "2013-10-11"
+          ],
+          "alternate_id": 3002
+        },
+        {
+          "platform": "PS4",
+          "dates": [],
+          "alternate_id": 68283
+        },
+        {
+          "platform": "PS_VITA",
+          "dates": [
+            "2013-08-06",
+            "2013-10-11",
+            "2013-07-25"
+          ],
+          "alternate_id": 3002
+        }
+      ],
+      "review_group": "shared_list_or_collection",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-12-19",
+      "earliest_list_platform_release": "2013-07-25",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR21859_00",
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "platform": "PS5",
+      "progress": 100,
+      "igdb_id": 152063,
+      "igdb_name": "Death Stranding: Director's Cut",
+      "game_type": 10,
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS5",
+          "dates": [
+            "2021-09-24"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-10-29",
+      "earliest_list_platform_release": "2021-09-24",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR21468_00",
+      "name": "Legendary Edition: Mass Effect 3",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 140839,
+      "igdb_name": "Mass Effect Legendary Edition",
+      "game_type": 3,
+      "scope": "collection",
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2021-05-14"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "shared_list_or_collection",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-10-10",
+      "earliest_list_platform_release": "2021-05-14",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR21469_00",
+      "name": "Mass Effect: Legendary Edition",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 140839,
+      "igdb_name": "Mass Effect Legendary Edition",
+      "game_type": 3,
+      "scope": "collection",
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2021-05-14"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "shared_list_or_collection",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-10-05",
+      "earliest_list_platform_release": "2021-05-14",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR21467_00",
+      "name": "Legendary Edition: Mass Effect 2",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 140839,
+      "igdb_name": "Mass Effect Legendary Edition",
+      "game_type": 3,
+      "scope": "collection",
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2021-05-14"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "shared_list_or_collection",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-10-07",
+      "earliest_list_platform_release": "2021-05-14",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR20850_00",
+      "name": "Legendary Edition: Mass Effect",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 140839,
+      "igdb_name": "Mass Effect Legendary Edition",
+      "game_type": 3,
+      "scope": "collection",
+      "related_editions": false,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2021-05-14"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "shared_list_or_collection",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-10-05",
+      "earliest_list_platform_release": "2021-05-14",
+      "chronology": "consistent"
+    },
+    {
+      "id": "NPWR19152_00",
+      "name": "Persona 5 Royal",
+      "platform": "PS4",
+      "progress": 100,
+      "igdb_id": 114283,
+      "igdb_name": "Persona 5 Royal",
+      "game_type": 10,
+      "related_editions": true,
+      "confirmed": false,
+      "platform_release_dates": [
+        {
+          "platform": "PS4",
+          "dates": [
+            "2020-03-31",
+            "2020-03-31",
+            "2019-10-31",
+            "2020-03-31"
+          ],
+          "alternate_id": null
+        }
+      ],
+      "review_group": "special_release",
+      "exact_edition_confirmed": false,
+      "first_trophy_date": "2021-07-18",
+      "earliest_list_platform_release": "2019-10-31",
+      "chronology": "consistent"
+    }
+  ]
+}
