@@ -26,12 +26,12 @@ out=[]
 errors=0
 for g in games:
     prev=old.get(g["id"])
-    if prev and prev.get("status")=="matched":
+    if prev and prev.get("status")=="matched" and g["id"]!="NPWR00501_00":
         out.append(prev)
         continue
     aliases = {"Vampire Crawlers":"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors", "Vampire Survivors Additional":"Vampire Survivors", "Tom Clancy’s The Division®2":"Tom Clancy's The Division 2", "Wolverine Trophies":"X-Men Origins: Wolverine", "Legendary Edition: Mass Effect 3":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect 2":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect":"Mass Effect Legendary Edition"}
     name=aliases.get(g["name"],g["name"]).strip().replace("™","").replace("®","")
-    overrides={"NPWR00501_00":573,"NPWR04784_00":15457,"NPWR42963_00":186725,"NPWR44200_00":186725,"NPWR44496_00":186725,"NPWR45406_00":250630,"NPWR19955_00":31551,"NPWR12518_00":19560,"NPWR13363_00":18822,"NPWR20277_00":134606}
+    overrides={"NPWR04784_00":15457,"NPWR42963_00":186725,"NPWR44200_00":186725,"NPWR44496_00":186725,"NPWR45406_00":250630,"NPWR19955_00":31551,"NPWR12518_00":19560,"NPWR13363_00":18822,"NPWR20277_00":134606}
     override=overrides.get(g["id"])
     entry={"id":g["id"],"name":g["name"],"status":"unmatched"}
     try:
@@ -52,6 +52,8 @@ for g in games:
             exact=[x for x in matches if norm(x["name"])==norm(name)]
             if exact:
                 matches=exact
+        if g["id"]=="NPWR00501_00":
+            matches=[x for x in matches if any(p["name"]=="PlayStation 3" for p in x.get("platforms",[]))]
         if len(matches)==1:
             entry.update(status="matched",source="IGDB",metadata=matches[0])
         elif len(matches)>1:
