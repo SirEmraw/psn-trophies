@@ -16,7 +16,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR57003_00",
@@ -31,7 +32,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR54095_00",
@@ -46,7 +48,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "high"
     },
     {
       "id": "NPWR51491_00",
@@ -61,7 +64,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR22810_00",
@@ -76,7 +80,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR42963_00",
@@ -91,7 +96,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR59398_00",
@@ -106,7 +112,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR45420_00",
@@ -121,7 +128,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR13822_00",
@@ -136,7 +144,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR45406_00",
@@ -151,7 +160,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR53023_00",
@@ -166,7 +176,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR45823_00",
@@ -181,7 +192,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR07862_00",
@@ -202,7 +214,8 @@
         "finding": "PS4 Borderlands 2 version; bundle ownership unknown",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR32668_00",
@@ -224,7 +237,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR36526_00",
@@ -239,7 +253,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR50656_00",
@@ -254,7 +269,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR38107_00",
@@ -276,7 +292,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false,
         "source_checked_live": true
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR50148_00",
@@ -291,7 +308,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR50710_00",
@@ -306,7 +324,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "high"
     },
     {
       "id": "NPWR11830_00",
@@ -321,7 +340,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR14318_00",
@@ -336,7 +356,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR40447_00",
@@ -351,7 +372,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR53014_00",
@@ -366,7 +388,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR46863_00",
@@ -381,7 +404,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR06140_00",
@@ -396,7 +420,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21564_00",
@@ -411,7 +436,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR45399_00",
@@ -426,7 +452,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR44496_00",
@@ -441,7 +468,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR14598_00",
@@ -462,7 +490,8 @@
         "finding": "Enhanced 2019 GOTY release; IGDB record spans multiple releases",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR52059_00",
@@ -477,7 +506,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR44200_00",
@@ -492,7 +522,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR25220_00",
@@ -507,7 +538,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR50668_00",
@@ -522,7 +554,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR32108_00",
@@ -537,7 +570,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "high"
     },
     {
       "id": "NPWR15895_00",
@@ -552,7 +586,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "high"
     },
     {
       "id": "NPWR35316_00",
@@ -567,7 +602,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR44031_00",
@@ -582,7 +618,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR25668_00",
@@ -597,7 +634,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21904_00",
@@ -612,7 +650,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR29948_00",
@@ -627,7 +666,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR19955_00",
@@ -642,7 +682,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR37315_00",
@@ -657,7 +698,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR11521_00",
@@ -672,7 +714,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR39144_00",
@@ -687,7 +730,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR29107_00",
@@ -702,7 +746,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR25347_00",
@@ -717,7 +762,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR29738_00",
@@ -732,7 +778,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR42066_00",
@@ -747,7 +794,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21360_00",
@@ -762,7 +810,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": true,
       "review_group": "user_confirmed",
-      "edition_status": "user_confirmed"
+      "edition_status": "user_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR28289_00",
@@ -777,7 +826,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR36088_00",
@@ -792,7 +842,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21563_00",
@@ -807,7 +858,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR22392_00",
@@ -822,7 +874,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR26504_00",
@@ -837,7 +890,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR22372_00",
@@ -852,7 +906,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR28640_00",
@@ -867,7 +922,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR20652_00",
@@ -882,7 +938,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR15468_00",
@@ -897,7 +954,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR08609_00",
@@ -912,7 +970,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR14900_00",
@@ -927,7 +986,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR42475_00",
@@ -942,7 +1002,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR22798_00",
@@ -957,7 +1018,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR36570_00",
@@ -972,7 +1034,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "high"
     },
     {
       "id": "NPWR24695_00",
@@ -987,7 +1050,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR31904_00",
@@ -1002,7 +1066,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR06540_00",
@@ -1017,7 +1082,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR34392_00",
@@ -1032,7 +1098,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR41950_00",
@@ -1047,7 +1114,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR37983_00",
@@ -1062,7 +1130,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR27969_00",
@@ -1077,7 +1146,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR26589_00",
@@ -1098,7 +1168,8 @@
         "finding": "Remastered Uncharted 4 and Lost Legacy collection",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR23705_00",
@@ -1113,7 +1184,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR27198_00",
@@ -1128,7 +1200,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR00501_00",
@@ -1151,7 +1224,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR04784_00",
@@ -1179,7 +1253,8 @@
         "retail_sku_verified": false,
         "grade_counts_match": true,
         "actual_played_platform_unknown": true
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR14624_00",
@@ -1194,7 +1269,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR24322_00",
@@ -1209,7 +1285,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR10267_00",
@@ -1224,7 +1301,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR09801_00",
@@ -1245,7 +1323,8 @@
         "finding": "Nathan Drake Collection remaster",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR04936_00",
@@ -1260,7 +1339,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR09799_00",
@@ -1281,7 +1361,8 @@
         "finding": "Nathan Drake Collection remaster",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR09798_00",
@@ -1302,7 +1383,8 @@
         "finding": "Nathan Drake Collection remaster",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR05974_00",
@@ -1323,7 +1405,8 @@
         "finding": "Blizzard confirms Reaper of Souls Ultimate Evil Edition on PS4.",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR21361_00",
@@ -1338,7 +1421,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": true,
       "review_group": "user_confirmed",
-      "edition_status": "user_confirmed"
+      "edition_status": "user_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR26529_00",
@@ -1359,7 +1443,8 @@
         "finding": "Remastered Collection component",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR22563_00",
@@ -1380,7 +1465,8 @@
         "finding": "Remastered Collection component",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR15240_00",
@@ -1402,7 +1488,8 @@
         "source_checked_live": true,
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR11631_00",
@@ -1417,7 +1504,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": "normal"
     },
     {
       "id": "NPWR22028_00",
@@ -1438,7 +1526,8 @@
         "finding": "Square Enix confirms enhanced PS5 release; upgrade and bundled DLC entitlement differ.",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR10600_00",
@@ -1459,7 +1548,8 @@
         "finding": "Capcom explicitly identifies PS4 release as remaster.",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR10785_00",
@@ -1474,7 +1564,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR12518_00",
@@ -1489,7 +1580,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR11424_00",
@@ -1504,7 +1596,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21073_00",
@@ -1519,7 +1612,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR20006_00",
@@ -1534,7 +1628,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR22721_00",
@@ -1549,7 +1644,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR13712_00",
@@ -1564,7 +1660,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR15943_00",
@@ -1579,7 +1676,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR27755_00",
@@ -1601,7 +1699,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false,
         "source_checked_live": true
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR22499_00",
@@ -1616,7 +1715,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR11435_00",
@@ -1638,7 +1738,8 @@
         "source_checked_live": true,
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR10876_00",
@@ -1653,7 +1754,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR08983_00",
@@ -1668,7 +1770,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR25067_00",
@@ -1683,7 +1786,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR07895_00",
@@ -1698,7 +1802,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR27620_00",
@@ -1713,7 +1818,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR20919_00",
@@ -1728,7 +1834,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR16758_00",
@@ -1743,7 +1850,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR05818_00",
@@ -1758,7 +1866,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21586_00",
@@ -1773,7 +1882,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR10696_00",
@@ -1788,7 +1898,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR12128_00",
@@ -1803,7 +1914,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR26567_00",
@@ -1818,7 +1930,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR20004_00",
@@ -1833,7 +1946,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR03852_00",
@@ -1862,7 +1976,8 @@
         "grade_counts_match": true,
         "additional_source": "https://psntrophyleaders.com/game/view/dragons-crown-ps4-ps3-psvita",
         "actual_played_platform_unknown": true
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR11056_00",
@@ -1877,7 +1992,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21575_00",
@@ -1892,7 +2008,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR11262_00",
@@ -1907,7 +2024,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR06616_00",
@@ -1922,7 +2040,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR20842_00",
@@ -1937,7 +2056,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR12877_00",
@@ -1959,7 +2079,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false,
         "source_checked_live": true
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR21859_00",
@@ -1980,7 +2101,8 @@
         "finding": "Official PlayStation page distinguishes PS5 Director's Cut from original PS4 release; standard and deluxe share game identity.",
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR21870_00",
@@ -1995,7 +2117,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR13363_00",
@@ -2010,7 +2133,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR17628_00",
@@ -2025,7 +2149,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR07240_00",
@@ -2040,7 +2165,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR21468_00",
@@ -2063,7 +2189,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR21469_00",
@@ -2086,7 +2213,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR21467_00",
@@ -2109,7 +2237,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR20850_00",
@@ -2132,7 +2261,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR07897_00",
@@ -2147,7 +2277,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR20277_00",
@@ -2169,7 +2300,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false,
         "source_checked_live": true
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR19152_00",
@@ -2191,7 +2323,8 @@
         ],
         "external_npwr_verified": false,
         "retail_sku_verified": false
-      }
+      },
+      "active_review_priority": null
     },
     {
       "id": "NPWR23774_00",
@@ -2206,7 +2339,8 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR09525_00",
@@ -2221,7 +2355,8 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     },
     {
       "id": "NPWR22506_00",
@@ -2236,7 +2371,9 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "technically_screened_not_definitively_confirmed",
+      "active_review_priority": null
     }
-  ]
+  ],
+  "active_review_note": "PSNProfiles search for Ball x Pit, Dragon's Dogma 2 and Lies of P returned no results; no external confirmation added."
 }
