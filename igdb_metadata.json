@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:33:50.554076+00:00",
+ "generated_at": "2026-11-29T13:35:50.596214+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -12524,6 +12524,11 @@
      117495
     ],
     "game_type": 0
+   },
+   "metadata_scope": "shared_platform_trophy_list",
+   "platform_igdb_ids": {
+    "PS_VITA": 15457,
+    "PS4": 117495
    }
   },
   {
@@ -21327,7 +21332,9 @@
     ],
     "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
     "game_type": 3
-   }
+   },
+   "metadata_scope": "collection",
+   "collection_component": "Mass Effect 3"
   },
   {
    "id": "NPWR21469_00",
@@ -21480,7 +21487,9 @@
     ],
     "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
     "game_type": 3
-   }
+   },
+   "metadata_scope": "collection",
+   "collection_component": "Collection-wide trophies"
   },
   {
    "id": "NPWR21467_00",
@@ -21633,7 +21642,9 @@
     ],
     "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
     "game_type": 3
-   }
+   },
+   "metadata_scope": "collection",
+   "collection_component": "Mass Effect 2"
   },
   {
    "id": "NPWR20850_00",
@@ -21786,7 +21797,9 @@
     ],
     "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
     "game_type": 3
-   }
+   },
+   "metadata_scope": "collection",
+   "collection_component": "Mass Effect"
   },
   {
    "id": "NPWR07897_00",
