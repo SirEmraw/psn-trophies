@@ -1309,13 +1309,13 @@
       "review_group": "special_release",
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
-        "url": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection",
-        "finding": "Remastered Uncharted 4 and Lost Legacy collection",
+        "url": "https://www.playstation.com/nl-nl/games/uncharted-legacy-of-thieves-collection/",
+        "finding": "Official page confirms PS5 remastered collection of Uncharted 4 and Lost Legacy",
         "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR23705_00",
@@ -1928,13 +1928,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://www.playstation.com/nl-nl/games/what-remains-of-edith-finch/",
-        "finding": "Official page explicitly distinguishes native PS4 and PS5 versions",
+        "finding": "Official page explicitly confirms separate digital PS4 and PS5 versions",
         "external_npwr_verified": false,
-        "retail_sku_verified": false,
         "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR22499_00",
@@ -2390,13 +2389,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://www.playstation.com/nl-nl/games/what-remains-of-edith-finch/",
-        "finding": "Official page explicitly distinguishes native PS4 and PS5 versions",
+        "finding": "Official page explicitly confirms separate digital PS4 and PS5 versions",
         "external_npwr_verified": false,
-        "retail_sku_verified": false,
         "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR21859_00",
