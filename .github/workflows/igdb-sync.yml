@@ -31,6 +31,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add igdb_metadata.json
+          if [ -f edition_candidates.json ]; then git add edition_candidates.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update IGDB metadata"
             git pull --rebase
