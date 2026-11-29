@@ -273,7 +273,7 @@
         "gold": 5,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -281,9 +281,19 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": null,
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "sample_names"
+          "verification": "source_and_psn_sample_match",
+          "source_page_verified": true,
+          "verification_previous": "sample_names",
+          "matched_names": [
+            "Platinum Agent",
+            "Hard as Nails"
+          ],
+          "difficulty": 3,
+          "hours": [
+            80,
+            80
+          ],
+          "online": 43
         }
       ],
       "active": true
@@ -416,7 +426,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -424,9 +434,15 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": 50,
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "count_only"
+          "verification": "source_and_psn_sample_match",
+          "source_page_verified": true,
+          "verification_previous": "count_only",
+          "matched_names": [
+            "Conqueror of the Hinterlands",
+            "Master of Masters"
+          ],
+          "difficulty": 5,
+          "hours_min": 400
         }
       ],
       "active": true
@@ -441,7 +457,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -449,9 +465,13 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": null,
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "sample_names"
+          "verification": "source_and_psn_sample_match",
+          "source_page_verified": true,
+          "verification_previous": "sample_names",
+          "matched_names": [
+            "Conqueror of the New World",
+            "Welcome to the New World"
+          ]
         }
       ],
       "active": true
