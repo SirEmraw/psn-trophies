@@ -81,6 +81,15 @@ for g in games:
     out.append(entry)
     print(g["name"],entry["status"],flush=True)
     time.sleep(.35)
+# Preserve separate trophy identities and platform-specific game records.
+components={"NPWR21468_00":"Mass Effect 3","NPWR21467_00":"Mass Effect 2","NPWR20850_00":"Mass Effect","NPWR21469_00":"Collection-wide trophies"}
+for entry in out:
+    if entry["id"] in components:
+        entry["metadata_scope"]="collection"
+        entry["collection_component"]=components[entry["id"]]
+    if entry["id"]=="NPWR04784_00":
+        entry["metadata_scope"]="shared_platform_trophy_list"
+        entry["platform_igdb_ids"]={"PS_VITA":15457,"PS4":117495}
 with open(path+".tmp","w",encoding="utf-8") as f:
     json.dump({"generated_at":datetime.now(timezone.utc).isoformat(),"source":"IGDB","errors":errors,"games":out},f,ensure_ascii=False,indent=1)
 os.replace(path+".tmp",path)
