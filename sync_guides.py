@@ -3,7 +3,14 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 
-def reconcile(index, guide, now):
+def retry_days(release, now):
+    if not release:
+        return 7
+    age = (now - datetime.fromtimestamp(release, timezone.utc)).days
+    return 3 if age < 30 else 7 if age < 90 else 14 if age < 365 else 30
+
+def reconcile(index, guide, now, releases=None):
+    releases = releases or {}
     old = {g["id"]: g for g in guide["games"]}
     rows = []
     for g in index["games"]:
@@ -21,7 +28,7 @@ def reconcile(index, guide, now):
             elif e.get("status") in ("no_guide_found", "source_unavailable") and e.get("checked_at"):
                 try:
                     checked = datetime.fromisoformat(e["checked_at"].replace("Z", "+00:00"))
-                    days = 90 if e["status"] == "no_guide_found" else 7
+                    days = retry_days(releases.get(g["id"]), now) if e["status"] == "no_guide_found" else 7
                     if now - checked >= timedelta(days=days):
                         e.update(status="pending_research", review_reason="Scheduled retry")
                 except (ValueError, TypeError):
@@ -34,7 +41,13 @@ def main():
     index = json.loads(Path("games_index.json").read_text(encoding="utf-8"))
     path = Path("guide_index.json")
     guide = json.loads(path.read_text(encoding="utf-8"))
-    result = reconcile(index, guide, datetime.now(timezone.utc))
+    metadata = json.loads(Path("igdb_metadata.json").read_text(encoding="utf-8"))
+    releases = {}
+    for entry in metadata["games"]:
+        m = entry.get("metadata", {})
+        dates = [d["date"] for d in m.get("release_dates", []) if isinstance(d.get("date"), int) and d.get("platform", {}).get("name") in ("PlayStation 4", "PlayStation 5", "PlayStation 3", "PlayStation Vita")]
+        releases[entry["id"]] = max(dates, default=m.get("first_release_date"))
+    result = reconcile(index, guide, datetime.now(timezone.utc), releases)
     if result != guide:
         tmp = path.with_suffix(".tmp")
         tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
