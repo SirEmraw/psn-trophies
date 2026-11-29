@@ -244,12 +244,13 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://www.playstation.com/en-us/games/borderlands-the-handsome-collection/",
-        "finding": "PS4 Borderlands 2 version; bundle ownership unknown",
+        "finding": "PS4 Borderlands 2 included; purchased bundle unknown",
         "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "retail_sku_verified": false,
+        "source_checked_live": true
       },
       "active_review_priority": "normal",
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR32668_00",
@@ -1576,12 +1577,13 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://news.blizzard.com/en-gb/article/15031886/ultimate-evil-edition-digital-pre-orders-now-open-in-europe",
-        "finding": "Blizzard confirms Reaper of Souls Ultimate Evil Edition on PS4.",
+        "finding": "Explicit PS4 Ultimate Evil Edition, August 19 2014",
         "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "retail_sku_verified": false,
+        "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR21361_00",
@@ -1731,13 +1733,14 @@
       "review_group": "special_release",
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
-        "url": "https://game.capcom.com/residentevil/en/news_topics-201606290936.html",
-        "finding": "Capcom explicitly identifies PS4 release as remaster.",
+        "url": "https://www.playstation.com/nl-nl/games/resident-evil-5/",
+        "finding": "PS4 enhanced 1080p release including prior DLC; Dutch release June 27 2016",
         "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "retail_sku_verified": false,
+        "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR10785_00",
@@ -2257,7 +2260,7 @@
       "edition_status": "shared_trophy_list_corroborated",
       "publisher_evidence": {
         "url": "https://www.atlus.co.jp/news/6449/",
-        "finding": "Publisher explicitly confirms shared PS3/Vita/PS4 Pro trophy list",
+        "finding": "Publisher explicitly states Pro shares trophy handling with PS3 and Vita",
         "source_checked_live": true,
         "external_npwr_verified": false,
         "retail_sku_verified": false,
@@ -2266,7 +2269,7 @@
         "actual_played_platform_unknown": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_shared_list_verified"
     },
     {
       "id": "NPWR11056_00",
