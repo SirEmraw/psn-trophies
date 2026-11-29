@@ -11,7 +11,7 @@ on:
       - .github/workflows/psn-sync.yml
 
 concurrency:
-  group: psn-trophy-sync
+  group: library-sync
   cancel-in-progress: false
 
 permissions:
@@ -22,6 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -43,6 +46,7 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update trophies"
+            git pull --rebase
             git push
           fi
 
