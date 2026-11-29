@@ -40,11 +40,11 @@ jobs:
       - name: Update guide research queue
         if: steps.fetch.outcome == 'success'
         run: python sync_guides.py
-      - name: Save trophies.json
+      - name: Save indexed trophy data
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add trophies.json guide_index.json
+          git add guide_index.json
           if [ -f games_index.json ]; then git add games_index.json trophy_details/; fi
           if git diff --cached --quiet; then
             echo "No changes"
