@@ -53,9 +53,10 @@ def load_previous():
 
 def fetch_trophies(client, title):
     """Haal alle trophies (incl. DLC-groepen) van één game op."""
-    platform = next(iter(title.title_platform))
+    platforms = sorted(title.title_platform, key=lambda p: (clean(p) != "PS5", clean(p)))
     last_err = None
-    for group in ("all",):
+    for platform in platforms:
+        group = "all"
         try:
             result = []
             for t in client.trophies(
@@ -111,7 +112,8 @@ def main():
 
     games = []
     errors = 0
-    for title in client.trophy_titles():
+    for index, title in enumerate(client.trophy_titles(), 1):
+        print(f"Game {index}: {title.title_name}", flush=True)
         game = {
             "id": title.np_communication_id,
             "name": clean(title.title_name),
@@ -166,6 +168,23 @@ def main():
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
+
+    os.makedirs("trophy_details", exist_ok=True)
+    index_data = {k: v for k, v in out.items() if k != "games"}
+    index_data["games"] = []
+    for game in games:
+        path = f"trophy_details/{game['id']}.json"
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(game, f, ensure_ascii=False, indent=1)
+        entry = {k: v for k, v in game.items() if k != "trophies"}
+        entry["detail_file"] = path
+        dates = [t["earned_at"] for t in (game["trophies"] or []) if t["earned"] and t["earned_at"]]
+        entry["first_earned_at"] = min(dates, default=None)
+        entry["last_earned_at"] = max(dates, default=None)
+        entry["platinum_earned_at"] = next((t["earned_at"] for t in (game["trophies"] or []) if t["type"] == "PLATINUM" and t["earned"]), None)
+        index_data["games"].append(entry)
+    with open("games_index.json", "w", encoding="utf-8") as f:
+        json.dump(index_data, f, ensure_ascii=False, indent=1)
 
     print(f"Klaar: {len(games)} games, {errors} fouten bij details.")
     if errors:
