@@ -117,7 +117,7 @@
         "gold": 1,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -127,9 +127,28 @@
           "guide_total": 51,
           "matched_group": "default",
           "matched_names": [],
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "count_only"
+          "verification": "source_and_psn_sample_match",
+          "source_page_verified": true,
+          "verification_previous": "count_only",
+          "source_estimates": {
+            "difficulty": 2,
+            "hours": [
+              75,
+              75
+            ]
+          },
+          "source_grade_counts": [
+            39,
+            10,
+            1,
+            1
+          ],
+          "psn_grade_counts": [
+            39,
+            10,
+            1,
+            1
+          ]
         }
       ],
       "active": true
@@ -207,7 +226,7 @@
         "gold": 10,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -221,9 +240,28 @@
             "All Things Vend",
             "Rift Incompatible"
           ],
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "unresolved"
+          "verification": "source_and_psn_sample_match",
+          "source_page_verified": true,
+          "verification_previous": "unresolved",
+          "source_estimates": {
+            "difficulty": 5,
+            "hours": [
+              100,
+              150
+            ]
+          },
+          "source_grade_counts": [
+            17,
+            14,
+            4,
+            1
+          ],
+          "psn_grade_counts": [
+            17,
+            14,
+            4,
+            1
+          ]
         }
       ],
       "active": true
