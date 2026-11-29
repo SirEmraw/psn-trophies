@@ -36,7 +36,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR57003_00",
@@ -49,7 +50,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR54095_00",
@@ -62,7 +64,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR13822_00",
@@ -75,7 +78,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR45406_00",
@@ -88,7 +92,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR45823_00",
@@ -101,7 +106,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR07862_00",
@@ -114,7 +120,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR50710_00",
@@ -127,7 +134,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR21564_00",
@@ -140,7 +148,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR32108_00",
@@ -153,7 +162,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR15895_00",
@@ -166,7 +176,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR21904_00",
@@ -179,7 +190,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR29948_00",
@@ -192,7 +204,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR36570_00",
@@ -205,7 +218,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR15240_00",
@@ -218,7 +232,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     },
     {
       "id": "NPWR11631_00",
@@ -231,7 +246,8 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": []
+      "sources": [],
+      "active": true
     }
   ]
 }
