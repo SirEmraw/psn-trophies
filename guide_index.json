@@ -60,7 +60,8 @@
       },
       "status": "pending_research",
       "sources": [],
-      "active": true
+      "active": true,
+      "research_notes": "Combined web search produced no relevant guide; individual source checks still required."
     },
     {
       "id": "NPWR54095_00",
@@ -74,7 +75,8 @@
       },
       "status": "pending_research",
       "sources": [],
-      "active": true
+      "active": true,
+      "research_notes": "PST trophy list found, not a guide; TrueAchievements individual Trophy solution found but not checked against PSN requirement. No full guide confirmed."
     },
     {
       "id": "NPWR13822_00",
@@ -86,18 +88,35 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "source_unavailable",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/assassins-creed-odyssey-trophy-guide-roadmap/",
+          "source_page_verified": true,
           "checked_at": "2026-11-29",
+          "verification": "source_and_psn_sample_match",
           "coverage": "base_game",
-          "guide_total": 51,
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "sample_names_and_count",
-          "access_status": "blocked_by_verification_page"
+          "difficulty": 3.5,
+          "hours": [
+            60,
+            70
+          ]
+        },
+        {
+          "provider": "PlayStationTrophies",
+          "url": "https://www.playstationtrophies.org/game/assassins-creed-odyssey/guide/",
+          "source_page_verified": true,
+          "checked_at": "2026-11-29",
+          "coverage": "base_and_dlc_candidate",
+          "verification": "base_count_conflict_53_vs_51",
+          "source_estimates": {
+            "difficulty": 3,
+            "hours": [
+              75,
+              100
+            ]
+          }
         }
       ],
       "active": true
@@ -114,7 +133,8 @@
       },
       "status": "pending_research",
       "sources": [],
-      "active": true
+      "active": true,
+      "research_notes": "Combined web search produced no relevant guide; individual source checks still required."
     },
     {
       "id": "NPWR45823_00",
