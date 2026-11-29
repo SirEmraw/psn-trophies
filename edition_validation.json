@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:54:06.061544+00:00",
+  "generated_at": "2026-11-29T13:55:25.099143+00:00",
   "count": 136,
   "identity_matches": 48,
   "consistent_grade_records": 5,
@@ -13,6 +13,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -23,6 +25,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -33,6 +37,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -43,6 +49,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -53,6 +61,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -63,6 +73,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -73,6 +85,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -83,6 +97,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -93,6 +109,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -103,6 +121,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -113,6 +133,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -123,6 +145,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -133,6 +157,8 @@
       "stored_grade_evidence_consistent": true,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -143,6 +169,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -153,6 +181,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -163,6 +193,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -173,6 +205,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -183,6 +217,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -193,6 +229,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -203,6 +241,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -213,6 +253,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -223,6 +265,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -233,6 +277,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -243,6 +289,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -253,6 +301,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -263,6 +313,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -273,6 +325,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -283,6 +337,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -293,6 +349,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -303,6 +361,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -313,6 +373,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -323,6 +385,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -333,6 +397,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -343,6 +409,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -353,6 +421,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -363,6 +433,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -373,6 +445,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -383,6 +457,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -393,6 +469,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -403,6 +481,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -413,6 +493,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -423,6 +505,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -433,6 +517,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -443,6 +529,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -453,6 +541,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -463,6 +553,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -473,6 +565,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -483,6 +577,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -493,6 +589,8 @@
       "stored_grade_evidence_consistent": true,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": true,
+      "confirmation_basis": "User explicitly confirmed both PS5 remasters; PSN and IGDB agree",
       "sources_rechecked_live": false
     },
     {
@@ -503,6 +601,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -513,6 +613,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -523,6 +625,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -533,6 +637,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -543,6 +649,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -553,6 +661,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -563,6 +673,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -573,6 +685,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -583,6 +697,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -593,6 +709,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -603,6 +721,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -613,6 +733,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -623,6 +745,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -633,6 +757,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -643,6 +769,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -653,6 +781,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -663,6 +793,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -673,6 +805,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -683,6 +817,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -693,6 +829,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -703,6 +841,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -713,6 +853,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -723,6 +865,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -733,6 +877,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -743,6 +889,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -753,6 +901,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -763,6 +913,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -773,6 +925,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -783,6 +937,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -793,6 +949,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -803,6 +961,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -813,6 +973,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -823,6 +985,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -833,6 +997,8 @@
       "stored_grade_evidence_consistent": true,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -843,6 +1009,8 @@
       "stored_grade_evidence_consistent": true,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": true,
+      "confirmation_basis": "User explicitly confirmed both PS5 remasters; PSN and IGDB agree",
       "sources_rechecked_live": false
     },
     {
@@ -853,6 +1021,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -863,6 +1033,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -873,6 +1045,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -883,6 +1057,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -893,6 +1069,8 @@
       "stored_grade_evidence_consistent": true,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -903,6 +1081,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -913,6 +1093,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -923,6 +1105,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -933,6 +1117,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -943,6 +1129,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -953,6 +1141,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -963,6 +1153,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -973,6 +1165,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -983,6 +1177,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -993,6 +1189,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1003,6 +1201,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1013,6 +1213,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1023,6 +1225,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1033,6 +1237,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1043,6 +1249,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1053,6 +1261,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1063,6 +1273,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1073,6 +1285,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1083,6 +1297,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1093,6 +1309,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1103,6 +1321,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1113,6 +1333,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1123,6 +1345,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1133,6 +1357,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1143,6 +1369,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1153,6 +1381,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1163,6 +1393,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1173,6 +1405,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1183,6 +1417,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1193,6 +1429,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1203,6 +1441,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1213,6 +1453,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1223,6 +1465,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1233,6 +1477,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1243,6 +1489,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1253,6 +1501,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1263,6 +1513,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1273,6 +1525,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1283,6 +1537,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1293,6 +1549,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1303,6 +1561,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1313,6 +1573,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1323,6 +1585,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1333,6 +1597,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1343,6 +1609,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1353,6 +1621,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     },
     {
@@ -1363,6 +1633,8 @@
       "stored_grade_evidence_consistent": false,
       "stored_grade_evidence_conflict": false,
       "edition_independently_verified": false,
+      "edition_confirmed": false,
+      "confirmation_basis": null,
       "sources_rechecked_live": false
     }
   ]
