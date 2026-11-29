@@ -325,13 +325,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://www.playstation.com/nl-nl/games/monster-hunter-stories/",
-        "finding": "PS4 release includes original game updates",
+        "finding": "PS4 rerelease includes original updates.",
         "external_npwr_verified": false,
-        "retail_sku_verified": false,
         "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR50148_00",
@@ -1968,13 +1967,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://www.playstation.com/nl-nl/games/assassins-creed-the-ezio-collection/",
-        "finding": "PS4 remastered AC II campaign in Ezio Collection",
-        "source_checked_live": true,
+        "finding": "Collection explicitly includes AC II PS4 campaign.",
         "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR10876_00",
@@ -2411,13 +2409,13 @@
       "review_group": "special_release",
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
-        "url": "https://www.playstation.com/nl-nl/games/death-stranding-directors-cut/",
-        "finding": "Official PlayStation page distinguishes PS5 Director's Cut from original PS4 release; standard and deluxe share game identity.",
+        "url": "https://www.playstation.com/nl-nl/games/death-stranding/",
+        "finding": "Director's Cut PS5 distinct from PS4 original.",
         "external_npwr_verified": false,
-        "retail_sku_verified": false
+        "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR21870_00",
@@ -2644,13 +2642,12 @@
       "edition_status": "publisher_corroborated_platform_release",
       "publisher_evidence": {
         "url": "https://www.playstation.com/nl-nl/games/demons-souls/",
-        "finding": "Explicit PS5 remake distinct from PS3 original",
+        "finding": "Official page identifies Bluepoint remake.",
         "external_npwr_verified": false,
-        "retail_sku_verified": false,
         "source_checked_live": true
       },
       "active_review_priority": null,
-      "source_verification_status": "requires_live_source_revalidation"
+      "source_verification_status": "live_platform_release_verified"
     },
     {
       "id": "NPWR19152_00",
