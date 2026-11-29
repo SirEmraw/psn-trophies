@@ -26,3 +26,5 @@ report={"generated_at":datetime.now(timezone.utc).isoformat(),"count":len(rows),
         "conflicts":sum(x["stored_grade_evidence_conflict"] for x in rows),"games":rows}
 Path("edition_validation.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
 print({k:v for k,v in report.items() if k!="games"})
+if report["conflicts"]:
+    raise SystemExit("Stored edition evidence conflicts with current PSN data")
