@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:26:38.054739+00:00",
+ "generated_at": "2026-11-29T13:29:38.294617+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -101,6 +101,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 831835,
+      "date": 1795046400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 831834,
+      "date": 1795046400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -119,7 +137,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/grand-theft-auto-vi"
+    "url": "https://www.igdb.com/games/grand-theft-auto-vi",
+    "game_type": 0
    }
   },
   {
@@ -202,13 +221,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 974344,
+      "date": 1794268800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 974345,
+      "date": 1794268800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 974346,
+      "date": 1794268800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 974347,
+      "date": 1794268800,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 974348,
+      "date": 1794268800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 974349,
+      "date": 1794268800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 974350,
+      "date": 1794268800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/warhammer-survivors"
+    "url": "https://www.igdb.com/games/warhammer-survivors",
+    "game_type": 0
    }
   },
   {
@@ -304,6 +382,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 782834,
+      "date": 1760486400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 820646,
+      "date": 1760486400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 782832,
+      "date": 1760486400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 782833,
+      "date": 1760486400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 782732,
+      "date": 1760486400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 834014,
+      "date": 1761609600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 888570,
+      "date": 1773273600,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 888571,
+      "date": 1773273600,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -314,7 +458,8 @@
       "name": "Survival"
      }
     ],
-    "url": "https://www.igdb.com/games/ball-x-pit"
+    "url": "https://www.igdb.com/games/ball-x-pit",
+    "game_type": 0
    }
   },
   {
@@ -401,6 +546,48 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 942951,
+      "date": 1786579200,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 833367,
+      "date": 1770854400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 833368,
+      "date": 1770854400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 833369,
+      "date": 1770854400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 917043,
+      "date": 1770854400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -411,7 +598,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/blazblue-entropy-effect-x"
+    "url": "https://www.igdb.com/games/blazblue-entropy-effect-x",
+    "game_type": 10
    }
   },
   {
@@ -434,6 +622,10 @@
       "id": 175470,
       "name": "DIV"
      }
+    ],
+    "bundles": [
+     305496,
+     386601
     ],
     "first_release_date": 1686009600,
     "game_modes": [
@@ -494,6 +686,88 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 652294,
+      "date": 1686009600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 652292,
+      "date": 1686009600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 652293,
+      "date": 1685664000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 652296,
+      "date": 1686009600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 652295,
+      "date": 1685664000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 479866,
+      "date": 1686009600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 652291,
+      "date": 1685664000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 652290,
+      "date": 1686009600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 652289,
+      "date": 1685664000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 652297,
+      "date": 1685664000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -508,7 +782,8 @@
       "name": "Horror"
      }
     ],
-    "url": "https://www.igdb.com/games/diablo-iv"
+    "url": "https://www.igdb.com/games/diablo-iv",
+    "game_type": 0
    }
   },
   {
@@ -531,6 +806,10 @@
       "id": 280720,
       "name": "Vampire Survivors: First Survivaton"
      }
+    ],
+    "bundles": [
+     327723,
+     357404
     ],
     "first_release_date": 1643673600,
     "game_modes": [
@@ -623,6 +902,96 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 485164,
+      "date": 1692230400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 561011,
+      "date": 1666224000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 738273,
+      "date": 1688169600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 626861,
+      "date": 1724889600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 626862,
+      "date": 1724889600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 561010,
+      "date": 1639699200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 771582,
+      "date": 1643673600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 771580,
+      "date": 1670457600,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 771581,
+      "date": 1670457600,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 771583,
+      "date": 1668038400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 771584,
+      "date": 1668038400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -637,7 +1006,11 @@
       "name": "Survival"
      }
     ],
-    "url": "https://www.igdb.com/games/vampire-survivors"
+    "url": "https://www.igdb.com/games/vampire-survivors",
+    "ports": [
+     377650
+    ],
+    "game_type": 0
    }
   },
   {
@@ -720,6 +1093,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 655046,
+      "date": 1729036800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 591682,
+      "date": 1714953600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 800771,
+      "date": 1758758400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 800772,
+      "date": 1758758400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 800773,
+      "date": 1758758400,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 800774,
+      "date": 1758758400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 893566,
+      "date": 1776124800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 893567,
+      "date": 1776124800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -730,7 +1169,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/hades-ii"
+    "url": "https://www.igdb.com/games/hades-ii",
+    "game_type": 0
    }
   },
   {
@@ -805,13 +1245,88 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 494946,
+      "date": 1689206400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 945279,
+      "date": 1787184000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 945276,
+      "date": 1787184000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 945277,
+      "date": 1787184000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 945278,
+      "date": 1787184000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 960263,
+      "date": 1757462400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 960264,
+      "date": 1787184000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 908022,
+      "date": 1757462400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 988258,
+      "date": 1793318400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/yet-another-zombie-survivors"
+    "url": "https://www.igdb.com/games/yet-another-zombie-survivors",
+    "game_type": 0
    }
   },
   {
@@ -830,6 +1345,14 @@
       "id": 184237,
       "name": "ACOdyssey.exe"
      }
+    ],
+    "bundles": [
+     23648,
+     134215,
+     164698,
+     164778,
+     164782,
+     218994
     ],
     "first_release_date": 1538697600,
     "game_modes": [
@@ -967,6 +1490,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 153846,
+      "date": 1538697600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 178547,
+      "date": 1574121600,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 153845,
+      "date": 1538697600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 153847,
+      "date": 1538697600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 743551,
+      "date": 1629763200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 743552,
+      "date": 1629763200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -985,7 +1558,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/assassins-creed-odyssey"
+    "url": "https://www.igdb.com/games/assassins-creed-odyssey",
+    "game_type": 0
    }
   },
   {
@@ -1052,6 +1626,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 860122,
+      "date": 1772668800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 860123,
+      "date": 1772668800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 860124,
+      "date": 1772668800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -1062,7 +1662,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/marathon--2"
+    "url": "https://www.igdb.com/games/marathon--2",
+    "game_type": 0
    }
   },
   {
@@ -1153,6 +1754,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 836093,
+      "date": 1798675200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 836094,
+      "date": 1798675200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 891086,
+      "date": 1776729600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 891087,
+      "date": 1776729600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 891088,
+      "date": 1776729600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 891089,
+      "date": 1776729600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 902344,
+      "date": 1776729600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 904195,
+      "date": 1776729600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -1163,7 +1830,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
+    "url": "https://www.igdb.com/games/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors",
+    "game_type": 0
    }
   },
   {
@@ -1238,6 +1906,48 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 652029,
+      "date": 1693526400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 652030,
+      "date": 1693526400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 482784,
+      "date": 1693958400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 482785,
+      "date": 1693958400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 890349,
+      "date": 1775520000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -1256,7 +1966,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/starfield"
+    "url": "https://www.igdb.com/games/starfield",
+    "game_type": 0
    }
   },
   {
@@ -1271,6 +1982,14 @@
       "id": 2700,
       "name": "BL2"
      }
+    ],
+    "bundles": [
+     14548,
+     47461,
+     131966,
+     136725,
+     264479,
+     268734
     ],
     "first_release_date": 1347926400,
     "game_modes": [
@@ -1391,6 +2110,208 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 182616,
+      "date": 1468972800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 147154,
+      "date": 1355875200,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 134491,
+      "date": 1401235200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 21641,
+      "date": 1348185600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 101978,
+      "date": 1348185600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 390751,
+      "date": 1590710400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 21643,
+      "date": 1401235200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 449903,
+      "date": 1395619200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 449904,
+      "date": 1427414400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 101977,
+      "date": 1347926400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 184892,
+      "date": 1427414400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 21626,
+      "date": 1347926400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21629,
+      "date": 1351123200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21630,
+      "date": 1351123200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 21631,
+      "date": 1351123200,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21644,
+      "date": 1417651200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 21636,
+      "date": 1348099200,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21640,
+      "date": 1348099200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 21637,
+      "date": 1348185600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21632,
+      "date": 1399939200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 21638,
+      "date": 1348185600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21635,
+      "date": 1348185600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21627,
+      "date": 1347926400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21642,
+      "date": 1412035200,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 21634,
+      "date": 1348099200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -1413,7 +2334,11 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/borderlands-2"
+    "url": "https://www.igdb.com/games/borderlands-2",
+    "ports": [
+     110835
+    ],
+    "game_type": 0
    }
   },
   {
@@ -1428,6 +2353,10 @@
       "id": 154578,
       "name": "女神异闻录4黄金版"
      }
+    ],
+    "bundles": [
+     231247,
+     271123
     ],
     "first_release_date": 1592006400,
     "game_modes": [
@@ -1502,6 +2431,48 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 448516,
+      "date": 1674086400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 448514,
+      "date": 1674086400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 448524,
+      "date": 1592006400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 448513,
+      "date": 1674086400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 448515,
+      "date": 1674086400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 17,
@@ -1520,7 +2491,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/persona-4-golden--1"
+    "url": "https://www.igdb.com/games/persona-4-golden--1",
+    "game_type": 11
    }
   },
   {
@@ -1591,6 +2563,48 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 383129,
+      "date": 1674691200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 383131,
+      "date": 1674691200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 383130,
+      "date": 1674691200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 507916,
+      "date": 1696291200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 511324,
+      "date": 1696291200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -1601,7 +2615,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/disgaea-7-vows-of-the-virtueless"
+    "url": "https://www.igdb.com/games/disgaea-7-vows-of-the-virtueless",
+    "game_type": 0
    }
   },
   {
@@ -1700,6 +2715,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 778758,
+      "date": 1760054400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 778759,
+      "date": 1760054400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 778760,
+      "date": 1760054400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -1710,7 +2751,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/battlefield-6"
+    "url": "https://www.igdb.com/games/battlefield-6",
+    "game_type": 0
    }
   },
   {
@@ -1725,6 +2767,9 @@
       "id": 178822,
       "name": "MHST.exe"
      }
+    ],
+    "bundles": [
+     292151
     ],
     "first_release_date": 1718323200,
     "game_modes": [
@@ -1773,7 +2818,42 @@
       "name": "Nintendo Switch"
      }
     ],
-    "url": "https://www.igdb.com/games/monster-hunter-stories--1"
+    "release_dates": [
+     {
+      "id": 810583,
+      "date": 1763078400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 572257,
+      "date": 1718323200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 572258,
+      "date": 1718323200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 572259,
+      "date": 1718323200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/monster-hunter-stories--1",
+    "game_type": 9
    }
   },
   {
@@ -1792,6 +2872,9 @@
       "id": 190188,
       "name": "Keeper's Toll.exe"
      }
+    ],
+    "bundles": [
+     333753
     ],
     "first_release_date": 1730073600,
     "game_modes": [
@@ -1869,13 +2952,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 847544,
+      "date": 1749513600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 847545,
+      "date": 1749513600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 847546,
+      "date": 1749513600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 847543,
+      "date": 1749513600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 494382,
+      "date": 1683072000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 659429,
+      "date": 1730073600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 641951,
+      "date": 1730073600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/keepers-toll"
+    "url": "https://www.igdb.com/games/keepers-toll",
+    "game_type": 0
    }
   },
   {
@@ -1955,13 +3097,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 810263,
+      "date": 1770336000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 858316,
+      "date": 1770336000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/nioh-3"
+    "url": "https://www.igdb.com/games/nioh-3",
+    "game_type": 0
    }
   },
   {
@@ -2054,6 +3215,48 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 695210,
+      "date": 1488067200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 695207,
+      "date": 1677024000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 695209,
+      "date": 1485475200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 695211,
+      "date": 1485820800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 695212,
+      "date": 1677024000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -2076,7 +3279,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/digimon-world-next-order"
+    "url": "https://www.igdb.com/games/digimon-world-next-order",
+    "game_type": 10
    }
   },
   {
@@ -2182,6 +3386,40 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 171075,
+      "date": 1569542400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 291506,
+      "date": 1569456000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 171074,
+      "date": 1569542400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 171076,
+      "date": 1569542400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -2192,7 +3430,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/code-vein"
+    "url": "https://www.igdb.com/games/code-vein",
+    "game_type": 0
    }
   },
   {
@@ -2284,6 +3523,64 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 538542,
+      "date": 1699920000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 538540,
+      "date": 1699920000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 593626,
+      "date": 1649721600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 593624,
+      "date": 1649721600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 593627,
+      "date": 1699920000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 593625,
+      "date": 1699920000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 538543,
+      "date": 1699920000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -2294,7 +3591,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/astral-ascent--1"
+    "url": "https://www.igdb.com/games/astral-ascent--1",
+    "game_type": 0
    }
   },
   {
@@ -2374,13 +3672,80 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 484172,
+      "date": 1684886400,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 636890,
+      "date": 1724630400,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 638935,
+      "date": 1727136000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 645264,
+      "date": 1727136000,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 484173,
+      "date": 1684886400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 824578,
+      "date": 1761609600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 636891,
+      "date": 1728518400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 828297,
+      "date": 1761609600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/halls-of-torment"
+    "url": "https://www.igdb.com/games/halls-of-torment",
+    "game_type": 0
    }
   },
   {
@@ -2463,13 +3828,56 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 702815,
+      "date": 1739318400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 702816,
+      "date": 1739318400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 702856,
+      "date": 1739318400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 702857,
+      "date": 1739318400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 702858,
+      "date": 1739491200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/warriors-abyss"
+    "url": "https://www.igdb.com/games/warriors-abyss",
+    "game_type": 0
    }
   },
   {
@@ -2488,6 +3896,9 @@
       "id": 229623,
       "name": "Borderlands.exe"
      }
+    ],
+    "bundles": [
+     264479
     ],
     "first_release_date": 1416873600,
     "game_modes": [
@@ -2569,6 +3980,128 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 228900,
+      "date": 1616544000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 23435,
+      "date": 1416873600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 416969,
+      "date": 1416873600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 23438,
+      "date": 1417564800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 23439,
+      "date": 1417564800,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 339336,
+      "date": 1616457600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 121618,
+      "date": 1416873600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 121617,
+      "date": 1426550400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 160061,
+      "date": 1418774400,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 250414,
+      "date": 1616457600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 23433,
+      "date": 1416873600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 23434,
+      "date": 1416873600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 23437,
+      "date": 1417564800,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 160060,
+      "date": 1418256000,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 23436,
+      "date": 1416960000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -2583,7 +4116,8 @@
       "name": "Comedy"
      }
     ],
-    "url": "https://www.igdb.com/games/tales-from-the-borderlands"
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands",
+    "game_type": 0
    }
   },
   {
@@ -2598,6 +4132,9 @@
       "id": 185807,
       "name": "Borderlands4.exe"
      }
+    ],
+    "bundles": [
+     358671
     ],
     "first_release_date": 1757548800,
     "game_modes": [
@@ -2667,6 +4204,39 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 809854,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 800162,
+      "date": 1757548800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 800163,
+      "date": 1757548800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 800164,
+      "date": 1757548800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -2677,7 +4247,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/borderlands-4"
+    "url": "https://www.igdb.com/games/borderlands-4",
+    "game_type": 0
    }
   },
   {
@@ -2773,13 +4344,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 655466,
+      "date": 1740096000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 655467,
+      "date": 1740096000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 655465,
+      "date": 1740096000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 655469,
+      "date": 1740096000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 655468,
+      "date": 1740096000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/like-a-dragon-pirate-yakuza-in-hawaii"
+    "url": "https://www.igdb.com/games/like-a-dragon-pirate-yakuza-in-hawaii",
+    "game_type": 0
    }
   },
   {
@@ -2802,6 +4416,10 @@
       "id": 280720,
       "name": "Vampire Survivors: First Survivaton"
      }
+    ],
+    "bundles": [
+     327723,
+     357404
     ],
     "first_release_date": 1643673600,
     "game_modes": [
@@ -2894,6 +4512,96 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 485164,
+      "date": 1692230400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 561011,
+      "date": 1666224000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 738273,
+      "date": 1688169600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 626861,
+      "date": 1724889600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 626862,
+      "date": 1724889600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 561010,
+      "date": 1639699200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 771582,
+      "date": 1643673600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 771580,
+      "date": 1670457600,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 771581,
+      "date": 1670457600,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 771583,
+      "date": 1668038400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 771584,
+      "date": 1668038400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -2908,7 +4616,11 @@
       "name": "Survival"
      }
     ],
-    "url": "https://www.igdb.com/games/vampire-survivors"
+    "url": "https://www.igdb.com/games/vampire-survivors",
+    "ports": [
+     377650
+    ],
+    "game_type": 0
    }
   },
   {
@@ -2923,6 +4635,10 @@
       "id": 106047,
       "name": "보더랜드: 올해의 게임 에디션"
      }
+    ],
+    "bundles": [
+     131966,
+     264479
     ],
     "first_release_date": 1286841600,
     "game_modes": [
@@ -3013,6 +4729,80 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 167509,
+      "date": 1554249600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 147149,
+      "date": 1296000000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 341680,
+      "date": 1592524800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 167510,
+      "date": 1554249600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 57752,
+      "date": 1286841600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 192475,
+      "date": 1590710400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 455284,
+      "date": 1291334400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 57751,
+      "date": 1286841600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 57750,
+      "date": 1286841600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3027,7 +4817,9 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/borderlands-game-of-the-year-edition"
+    "url": "https://www.igdb.com/games/borderlands-game-of-the-year-edition",
+    "version_parent": 498,
+    "game_type": 3
    }
   },
   {
@@ -3130,13 +4922,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 787964,
+      "date": 1759968000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 787965,
+      "date": 1759968000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 787966,
+      "date": 1759968000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 787967,
+      "date": 1759968000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 892281,
+      "date": 1774396800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 963405,
+      "date": 1789603200,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 993871,
+      "date": 1793836800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/absolum"
+    "url": "https://www.igdb.com/games/absolum",
+    "game_type": 0
    }
   },
   {
@@ -3159,6 +5010,10 @@
       "id": 280720,
       "name": "Vampire Survivors: First Survivaton"
      }
+    ],
+    "bundles": [
+     327723,
+     357404
     ],
     "first_release_date": 1643673600,
     "game_modes": [
@@ -3251,6 +5106,96 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 485164,
+      "date": 1692230400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 561011,
+      "date": 1666224000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 738273,
+      "date": 1688169600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 626861,
+      "date": 1724889600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 626862,
+      "date": 1724889600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 561010,
+      "date": 1639699200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 771582,
+      "date": 1643673600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 771580,
+      "date": 1670457600,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 771581,
+      "date": 1670457600,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 771583,
+      "date": 1668038400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 771584,
+      "date": 1668038400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3265,7 +5210,11 @@
       "name": "Survival"
      }
     ],
-    "url": "https://www.igdb.com/games/vampire-survivors"
+    "url": "https://www.igdb.com/games/vampire-survivors",
+    "ports": [
+     377650
+    ],
+    "game_type": 0
    }
   },
   {
@@ -3365,6 +5314,64 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 592393,
+      "date": 1725840000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 652307,
+      "date": 1725840000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 652306,
+      "date": 1725494400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 652308,
+      "date": 1725494400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 652309,
+      "date": 1725840000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 652310,
+      "date": 1725494400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 925849,
+      "date": 1798675200,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3375,7 +5382,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/warhammer-40000-space-marine-ii"
+    "url": "https://www.igdb.com/games/warhammer-40000-space-marine-ii",
+    "game_type": 0
    }
   },
   {
@@ -3390,6 +5398,9 @@
       "id": 182156,
       "name": "The Rogue Prince of Persia.exe"
      }
+    ],
+    "bundles": [
+     407278
     ],
     "first_release_date": 1755648000,
     "game_modes": [
@@ -3455,6 +5466,56 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 844750,
+      "date": 1765843200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 844751,
+      "date": 1765843200,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 593883,
+      "date": 1716768000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 788380,
+      "date": 1755648000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 788378,
+      "date": 1755648000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 788379,
+      "date": 1755648000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3469,7 +5530,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/the-rogue-prince-of-persia"
+    "url": "https://www.igdb.com/games/the-rogue-prince-of-persia",
+    "game_type": 0
    }
   },
   {
@@ -3484,6 +5546,9 @@
       "id": 121972,
       "name": "Dragon's Dogma 2"
      }
+    ],
+    "bundles": [
+     408164
     ],
     "first_release_date": 1711065600,
     "game_modes": [
@@ -3541,6 +5606,40 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 537966,
+      "date": 1711065600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 537967,
+      "date": 1711065600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 537968,
+      "date": 1711065600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 934230,
+      "date": 1791504000,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3555,7 +5654,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/dragons-dogma-ii"
+    "url": "https://www.igdb.com/games/dragons-dogma-ii",
+    "game_type": 0
    }
   },
   {
@@ -3574,6 +5674,12 @@
       "id": 180005,
       "name": "TheDivision2.exe"
      }
+    ],
+    "bundles": [
+     112647,
+     146156,
+     164711,
+     164857
     ],
     "first_release_date": 1552608000,
     "game_modes": [
@@ -3740,6 +5846,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 889977,
+      "date": 1612224000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 889978,
+      "date": 1612224000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 920099,
+      "date": 1584403200,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 920100,
+      "date": 1552608000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 920101,
+      "date": 1552608000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 920102,
+      "date": 1552608000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3754,7 +5910,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/tom-clancys-the-division-2"
+    "url": "https://www.igdb.com/games/tom-clancys-the-division-2",
+    "game_type": 0
    }
   },
   {
@@ -3789,6 +5946,10 @@
       "id": 140556,
       "name": "FINAL FANTASY VII REBIRTH"
      }
+    ],
+    "bundles": [
+     266737,
+     416148
     ],
     "first_release_date": 1709164800,
     "game_modes": [
@@ -3868,6 +6029,40 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 676350,
+      "date": 1737590400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 593522,
+      "date": 1709164800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 867685,
+      "date": 1780444800,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 867686,
+      "date": 1780444800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3882,7 +6077,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth"
+    "url": "https://www.igdb.com/games/final-fantasy-vii-rebirth",
+    "game_type": 8
    }
   },
   {
@@ -3970,6 +6166,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 702631,
+      "date": 1748563200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 702632,
+      "date": 1748563200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 702851,
+      "date": 1748563200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 702634,
+      "date": 1748563200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 702633,
+      "date": 1748563200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -3988,7 +6226,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/elden-ring-nightreign"
+    "url": "https://www.igdb.com/games/elden-ring-nightreign",
+    "game_type": 0
    }
   },
   {
@@ -4077,6 +6316,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 695505,
+      "date": 1741564800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 542793,
+      "date": 1711065600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -4087,7 +6344,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/rise-of-the-ronin"
+    "url": "https://www.igdb.com/games/rise-of-the-ronin",
+    "game_type": 0
    }
   },
   {
@@ -4194,6 +6452,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 713416,
+      "date": 1750896000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 713441,
+      "date": 1750723200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 874021,
+      "date": 1773878400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -4216,7 +6500,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/death-stranding-2-on-the-beach"
+    "url": "https://www.igdb.com/games/death-stranding-2-on-the-beach",
+    "game_type": 0
    }
   },
   {
@@ -4243,6 +6528,10 @@
       "id": 282450,
       "name": "モンスターハンターライズ"
      }
+    ],
+    "bundles": [
+     207388,
+     208042
     ],
     "first_release_date": 1616716800,
     "game_modes": [
@@ -4320,6 +6609,56 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 314229,
+      "date": 1641945600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 211037,
+      "date": 1616716800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 428648,
+      "date": 1674172800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 428697,
+      "date": 1674172800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 428649,
+      "date": 1674172800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 428695,
+      "date": 1674172800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -4334,7 +6673,8 @@
       "name": "Survival"
      }
     ],
-    "url": "https://www.igdb.com/games/monster-hunter-rise"
+    "url": "https://www.igdb.com/games/monster-hunter-rise",
+    "game_type": 0
    }
   },
   {
@@ -4361,6 +6701,9 @@
       "id": 186986,
       "name": "ffxvi.exe"
      }
+    ],
+    "bundles": [
+     318557
     ],
     "first_release_date": 1687392000,
     "game_modes": [
@@ -4450,6 +6793,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 486048,
+      "date": 1687392000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 631682,
+      "date": 1726531200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 753425,
+      "date": 1749340800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -4460,7 +6829,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/final-fantasy-xvi"
+    "url": "https://www.igdb.com/games/final-fantasy-xvi",
+    "game_type": 0
    }
   },
   {
@@ -4475,6 +6845,10 @@
       "id": 201210,
       "name": "Punch Club 2 Fast Forward.exe"
      }
+    ],
+    "bundles": [
+     262053,
+     309630
     ],
     "first_release_date": 1689811200,
     "game_modes": [
@@ -4564,13 +6938,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 482755,
+      "date": 1689811200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 482756,
+      "date": 1689811200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 482757,
+      "date": 1689811200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 482758,
+      "date": 1689811200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 482759,
+      "date": 1689811200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 482760,
+      "date": 1689811200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 855935,
+      "date": 1724284800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/punch-club-2-fast-forward"
+    "url": "https://www.igdb.com/games/punch-club-2-fast-forward",
+    "game_type": 0
    }
   },
   {
@@ -4585,6 +7018,10 @@
       "id": 193607,
       "name": "Punch Club.exe"
      }
+    ],
+    "bundles": [
+     83771,
+     262053
     ],
     "first_release_date": 1452211200,
     "game_modes": [
@@ -4678,13 +7115,112 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 249420,
+      "date": 1484697600,
+      "platform": {
+       "id": 37,
+       "name": "Nintendo 3DS"
+      }
+     },
+     {
+      "id": 250458,
+      "date": 1527120000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 349810,
+      "date": 1490918400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 419282,
+      "date": 1452211200,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 419281,
+      "date": 1452211200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 317243,
+      "date": 1452643200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 54194,
+      "date": 1452211200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 54195,
+      "date": 1452211200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 152728,
+      "date": 1527120000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 136224,
+      "date": 1490918400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 142524,
+      "date": 1485993600,
+      "platform": {
+       "id": 37,
+       "name": "Nintendo 3DS"
+      }
+     },
+     {
+      "id": 419283,
+      "date": 1452211200,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/punch-club"
+    "url": "https://www.igdb.com/games/punch-club",
+    "game_type": 0
    }
   },
   {
@@ -4768,6 +7304,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 694049,
+      "date": 1745452800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 694047,
+      "date": 1745452800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 694048,
+      "date": 1745452800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -4778,7 +7340,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/clair-obscur-expedition-33"
+    "url": "https://www.igdb.com/games/clair-obscur-expedition-33",
+    "game_type": 0
    }
   },
   {
@@ -4882,6 +7445,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 957171,
+      "date": 1634601600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 957172,
+      "date": 1634601600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 957173,
+      "date": 1669852800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 957174,
+      "date": 1634601600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 957175,
+      "date": 1661817600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 957176,
+      "date": 1661817600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 957177,
+      "date": 1681084800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 957178,
+      "date": 1681084800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 19,
@@ -4892,7 +7521,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/inscryption"
+    "url": "https://www.igdb.com/games/inscryption",
+    "game_type": 0
    }
   },
   {
@@ -5001,6 +7631,48 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 587256,
+      "date": 1728604800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 587255,
+      "date": 1728604800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 587257,
+      "date": 1728604800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 587258,
+      "date": 1728604800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 925651,
+      "date": 1794441600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -5011,7 +7683,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/metaphor-refantazio"
+    "url": "https://www.igdb.com/games/metaphor-refantazio",
+    "game_type": 0
    }
   },
   {
@@ -5090,6 +7763,64 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 658595,
+      "date": 1730332800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 658596,
+      "date": 1730332800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 658597,
+      "date": 1730332800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 645379,
+      "date": 1740700800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 645380,
+      "date": 1740700800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 645381,
+      "date": 1740700800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 963248,
+      "date": 1796342400,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -5104,7 +7835,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/monster-hunter-wilds"
+    "url": "https://www.igdb.com/games/monster-hunter-wilds",
+    "game_type": 0
    }
   },
   {
@@ -5212,7 +7944,90 @@
       "name": "Nintendo Switch"
      }
     ],
-    "url": "https://www.igdb.com/games/balatro"
+    "release_dates": [
+     {
+      "id": 638793,
+      "date": 1709251200,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 638798,
+      "date": 1708387200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 638799,
+      "date": 1708387200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 638795,
+      "date": 1708387200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 638797,
+      "date": 1708387200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 638800,
+      "date": 1727308800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 638794,
+      "date": 1708387200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 638796,
+      "date": 1708387200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 638801,
+      "date": 1727308800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 881548,
+      "date": 1771977600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/balatro",
+    "game_type": 0
    }
   },
   {
@@ -5222,6 +8037,9 @@
    "source": "IGDB",
    "metadata": {
     "id": 143350,
+    "bundles": [
+     140979
+    ],
     "first_release_date": 1612483200,
     "game_modes": [
      {
@@ -5304,6 +8122,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 695313,
+      "date": 1612483200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 386588,
+      "date": 1612483200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -5318,7 +8154,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/nioh-2-remastered-the-complete-edition"
+    "url": "https://www.igdb.com/games/nioh-2-remastered-the-complete-edition",
+    "game_type": 9
    }
   },
   {
@@ -5481,13 +8318,88 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 672648,
+      "date": 1748908800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 672649,
+      "date": 1716249600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 672652,
+      "date": 1716249600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 628892,
+      "date": 1716249600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 672654,
+      "date": 1748908800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 623637,
+      "date": 1681344000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 672651,
+      "date": 1748908800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 672650,
+      "date": 1681344000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 672653,
+      "date": 1681344000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 39,
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/xdefiant"
+    "url": "https://www.igdb.com/games/xdefiant",
+    "game_type": 0
    }
   },
   {
@@ -5620,6 +8532,79 @@
       "name": "Mac"
      }
     ],
+    "release_dates": [
+     {
+      "id": 574300,
+      "date": 1695340800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 487025,
+      "date": 1693958400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 543182,
+      "date": 1701993600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 543563,
+      "date": 1601942400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 543566,
+      "date": 1601942400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 781205,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 543567,
+      "date": 1601942400,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 508258,
+      "date": 1691020800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 875774,
+      "date": 1758585600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -5630,7 +8615,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/baldurs-gate-iii"
+    "url": "https://www.igdb.com/games/baldurs-gate-iii",
+    "game_type": 0
    }
   },
   {
@@ -5653,6 +8639,9 @@
       "id": 104030,
       "name": "ワンダーランズ ～タイニー ティナと魔法の世界"
      }
+    ],
+    "bundles": [
+     169160
     ],
     "first_release_date": 1648166400,
     "game_modes": [
@@ -5730,6 +8719,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 416989,
+      "date": 1648166400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 309947,
+      "date": 1648166400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 309948,
+      "date": 1648166400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 309945,
+      "date": 1648166400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 309946,
+      "date": 1648166400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -5740,7 +8771,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/tiny-tinas-wonderlands"
+    "url": "https://www.igdb.com/games/tiny-tinas-wonderlands",
+    "game_type": 0
    }
   },
   {
@@ -5899,6 +8931,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 598945,
+      "date": 1726704000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 707257,
+      "date": 1667952000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 707258,
+      "date": 1667952000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -5913,7 +8971,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/god-of-war-ragnarok"
+    "url": "https://www.igdb.com/games/god-of-war-ragnarok",
+    "game_type": 0
    }
   },
   {
@@ -6006,6 +9065,40 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 516137,
+      "date": 1709856000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 516139,
+      "date": 1709856000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 516138,
+      "date": 1709856000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 516124,
+      "date": 1709856000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 17,
@@ -6016,7 +9109,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/unicorn-overlord--1"
+    "url": "https://www.igdb.com/games/unicorn-overlord--1",
+    "game_type": 0
    }
   },
   {
@@ -6035,6 +9129,12 @@
       "id": 155169,
       "name": "破晓传奇"
      }
+    ],
+    "bundles": [
+     267774,
+     267775,
+     267776,
+     402176
     ],
     "first_release_date": 1631232000,
     "game_modes": [
@@ -6100,6 +9200,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 240020,
+      "date": 1631232000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 240019,
+      "date": 1631232000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 327778,
+      "date": 1631232000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 240023,
+      "date": 1631232000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 240021,
+      "date": 1631232000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 961522,
+      "date": 1779408000,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6110,7 +9260,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/tales-of-arise"
+    "url": "https://www.igdb.com/games/tales-of-arise",
+    "game_type": 0
    }
   },
   {
@@ -6129,6 +9280,9 @@
       "id": 183015,
       "name": "Remnant2.exe"
      }
+    ],
+    "bundles": [
+     252495
     ],
     "first_release_date": 1690243200,
     "game_modes": [
@@ -6194,6 +9348,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 483357,
+      "date": 1690243200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 483356,
+      "date": 1690243200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 483355,
+      "date": 1690243200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6204,7 +9384,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/remnant-ii"
+    "url": "https://www.igdb.com/games/remnant-ii",
+    "game_type": 0
    }
   },
   {
@@ -6309,6 +9490,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 764615,
+      "date": 1756166400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 547727,
+      "date": 1707350400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 547726,
+      "date": 1707350400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6319,7 +9526,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/helldivers-2"
+    "url": "https://www.igdb.com/games/helldivers-2",
+    "game_type": 0
    }
   },
   {
@@ -6419,6 +9627,88 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 636606,
+      "date": 1728259200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 636607,
+      "date": 1728259200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 935449,
+      "date": 1567468800,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 935450,
+      "date": 1567468800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 935451,
+      "date": 1574121600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 935452,
+      "date": 1571097600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 935453,
+      "date": 1574208000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 935454,
+      "date": 1567468800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 935455,
+      "date": 1571097600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 935456,
+      "date": 1571097600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6429,7 +9719,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/children-of-morta"
+    "url": "https://www.igdb.com/games/children-of-morta",
+    "game_type": 0
    }
   },
   {
@@ -6542,6 +9833,88 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 21702,
+      "date": 1335398400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 166225,
+      "date": 1311120000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21703,
+      "date": 1313452800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21705,
+      "date": 1338422400,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 495339,
+      "date": 1428364800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 495719,
+      "date": 1536796800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 63104,
+      "date": 1481500800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 495336,
+      "date": 1346198400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 495340,
+      "date": 1449273600,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 495337,
+      "date": 1572825600,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6552,7 +9925,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/bastion"
+    "url": "https://www.igdb.com/games/bastion",
+    "game_type": 0
    }
   },
   {
@@ -6670,6 +10044,88 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 600982,
+      "date": 1521590400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 600980,
+      "date": 1537833600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 600985,
+      "date": 1537833600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 600983,
+      "date": 1537833600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 600976,
+      "date": 1538006400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 600977,
+      "date": 1537833600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 600981,
+      "date": 1521590400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 600978,
+      "date": 1538006400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 600984,
+      "date": 1537833600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 600979,
+      "date": 1537833600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6688,7 +10144,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/valkyria-chronicles-4"
+    "url": "https://www.igdb.com/games/valkyria-chronicles-4",
+    "game_type": 0
    }
   },
   {
@@ -6703,6 +10160,10 @@
       "id": 192764,
       "name": "MonsterTrain.exe"
      }
+    ],
+    "bundles": [
+     163698,
+     346010
     ],
     "first_release_date": 1590019200,
     "game_modes": [
@@ -6797,6 +10258,64 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 195277,
+      "date": 1590019200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 235308,
+      "date": 1608076800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 235307,
+      "date": 1608076800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 621713,
+      "date": 1721865600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 621715,
+      "date": 1629331200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 621714,
+      "date": 1666828800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 947685,
+      "date": 1747267200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -6807,7 +10326,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/monster-train"
+    "url": "https://www.igdb.com/games/monster-train",
+    "game_type": 0
    }
   },
   {
@@ -6903,13 +10423,64 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 387597,
+      "date": 1669939200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 472525,
+      "date": 1683763200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 472526,
+      "date": 1683763200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 479527,
+      "date": 1682985600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 387600,
+      "date": 1669939200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 387601,
+      "date": 1669939200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/marvels-midnight-suns"
+    "url": "https://www.igdb.com/games/marvels-midnight-suns",
+    "game_type": 0
    }
   },
   {
@@ -6924,6 +10495,10 @@
       "id": 178162,
       "name": "LOP.exe"
      }
+    ],
+    "bundles": [
+     348364,
+     405442
     ],
     "first_release_date": 1694995200,
     "game_modes": [
@@ -6993,6 +10568,64 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 516653,
+      "date": 1694995200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 516655,
+      "date": 1694995200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 516652,
+      "date": 1694995200,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 516654,
+      "date": 1694995200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 482075,
+      "date": 1695081600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 482074,
+      "date": 1695081600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 967600,
+      "date": 1785974400,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7007,7 +10640,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/lies-of-p"
+    "url": "https://www.igdb.com/games/lies-of-p",
+    "game_type": 0
    }
   },
   {
@@ -7038,6 +10672,9 @@
       "id": 282431,
       "name": "サイバーパンク2077"
      }
+    ],
+    "bundles": [
+     277807
     ],
     "first_release_date": 1607558400,
     "game_modes": [
@@ -7151,6 +10788,72 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 344300,
+      "date": 1644883200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 215923,
+      "date": 1607558400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 215922,
+      "date": 1607558400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 215920,
+      "date": 1607558400,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 777304,
+      "date": 1752710400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 215921,
+      "date": 1607558400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 344301,
+      "date": 1644883200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 822649,
+      "date": 1749081600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7169,7 +10872,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/cyberpunk-2077"
+    "url": "https://www.igdb.com/games/cyberpunk-2077",
+    "game_type": 0
    }
   },
   {
@@ -7188,6 +10892,9 @@
       "id": 86645,
       "name": "폴아웃 4"
      }
+    ],
+    "bundles": [
+     54612
     ],
     "first_release_date": 1447027200,
     "game_modes": [
@@ -7249,6 +10956,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 30674,
+      "date": 1447113600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 407411,
+      "date": 1447027200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 30673,
+      "date": 1447113600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 587118,
+      "date": 1714003200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 587117,
+      "date": 1714003200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7275,7 +11024,11 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/fallout-4"
+    "url": "https://www.igdb.com/games/fallout-4",
+    "ports": [
+     27922
+    ],
+    "game_type": 0
    }
   },
   {
@@ -7358,6 +11111,72 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 402758,
+      "date": 1400544000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 402757,
+      "date": 1400544000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 402759,
+      "date": 1400544000,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 118135,
+      "date": 1400544000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 122196,
+      "date": 1400630400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 151074,
+      "date": 1433980800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 122195,
+      "date": 1400544000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 538868,
+      "date": 1541030400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7368,7 +11187,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/transistor"
+    "url": "https://www.igdb.com/games/transistor",
+    "game_type": 0
    }
   },
   {
@@ -7434,13 +11254,64 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 391069,
+      "date": 1682812800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 353912,
+      "date": 1658966400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 459562,
+      "date": 1680566400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 557209,
+      "date": 1682812800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 557210,
+      "date": 1682812800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 353911,
+      "date": 1658966400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 17,
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/grimgrimoire-oncemore"
+    "url": "https://www.igdb.com/games/grimgrimoire-oncemore",
+    "game_type": 9
    }
   },
   {
@@ -7540,6 +11411,112 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 516102,
+      "date": 1698278400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 579969,
+      "date": 1713225600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 482017,
+      "date": 1666828800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 482018,
+      "date": 1666828800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 482019,
+      "date": 1687910400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 482020,
+      "date": 1687910400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 579970,
+      "date": 1713225600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 836105,
+      "date": 1763596800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 836547,
+      "date": 1762387200,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 947554,
+      "date": 1787788800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 947551,
+      "date": 1770336000,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 947552,
+      "date": 1787788800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 947553,
+      "date": 1770336000,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7550,7 +11527,8 @@
       "name": "Business"
      }
     ],
-    "url": "https://www.igdb.com/games/dave-the-diver"
+    "url": "https://www.igdb.com/games/dave-the-diver",
+    "game_type": 0
    }
   },
   {
@@ -7581,6 +11559,9 @@
       "id": 213370,
       "name": "人中之龍 7 外傳 英雄無名"
      }
+    ],
+    "bundles": [
+     275808
     ],
     "first_release_date": 1699488000,
     "game_modes": [
@@ -7646,13 +11627,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 482048,
+      "date": 1699488000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 482049,
+      "date": 1699488000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 482051,
+      "date": 1699488000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 482052,
+      "date": 1699488000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 482050,
+      "date": 1699488000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/like-a-dragon-gaiden-the-man-who-erased-his-name"
+    "url": "https://www.igdb.com/games/like-a-dragon-gaiden-the-man-who-erased-his-name",
+    "game_type": 0
    }
   },
   {
@@ -7699,6 +11723,11 @@
       "id": 255943,
       "name": "Yakuza 8: Infinite Wealth"
      }
+    ],
+    "bundles": [
+     284856,
+     284866,
+     311046
     ],
     "first_release_date": 1706227200,
     "game_modes": [
@@ -7764,6 +11793,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 517413,
+      "date": 1706227200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 517410,
+      "date": 1706227200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 517411,
+      "date": 1706227200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 517414,
+      "date": 1706227200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 517412,
+      "date": 1706227200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7774,7 +11845,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/like-a-dragon-infinite-wealth"
+    "url": "https://www.igdb.com/games/like-a-dragon-infinite-wealth",
+    "game_type": 0
    }
   },
   {
@@ -7847,6 +11919,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 390811,
+      "date": 1666137600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 329099,
+      "date": 1643328000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -7857,7 +11947,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/uncharted-legacy-of-thieves-collection"
+    "url": "https://www.igdb.com/games/uncharted-legacy-of-thieves-collection",
+    "game_type": 3
    }
   },
   {
@@ -7876,6 +11967,9 @@
       "id": 219823,
       "name": "VoiceofCardsTheIsleDragonRoars.exe"
      }
+    ],
+    "bundles": [
+     242664
     ],
     "first_release_date": 1635379200,
     "game_modes": [
@@ -7967,7 +12061,50 @@
       "name": "Nintendo Switch"
      }
     ],
-    "url": "https://www.igdb.com/games/voice-of-cards-the-isle-dragon-roars"
+    "release_dates": [
+     {
+      "id": 957870,
+      "date": 1679443200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 958152,
+      "date": 1635379200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 958153,
+      "date": 1635379200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 958154,
+      "date": 1635379200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 958155,
+      "date": 1679443200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/voice-of-cards-the-isle-dragon-roars",
+    "game_type": 0
    }
   },
   {
@@ -7986,6 +12123,9 @@
       "id": 130116,
       "name": "臥龍：蒼天隕落"
      }
+    ],
+    "bundles": [
+     285776
     ],
     "first_release_date": 1677801600,
     "game_modes": [
@@ -8059,6 +12199,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 942418,
+      "date": 1788393600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 916054,
+      "date": 1677801600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 916055,
+      "date": 1677801600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 916056,
+      "date": 1677801600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 916057,
+      "date": 1677801600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 916058,
+      "date": 1677801600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8069,7 +12259,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/wo-long-fallen-dynasty"
+    "url": "https://www.igdb.com/games/wo-long-fallen-dynasty",
+    "game_type": 0
    }
   },
   {
@@ -8131,6 +12322,32 @@
       "name": "Xbox 360"
      }
     ],
+    "release_dates": [
+     {
+      "id": 370360,
+      "date": 1241136000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 370359,
+      "date": 1241136000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 370362,
+      "date": 1241136000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8141,7 +12358,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/x-men-origins-wolverine-uncaged-edition"
+    "url": "https://www.igdb.com/games/x-men-origins-wolverine-uncaged-edition",
+    "game_type": 11
    }
   },
   {
@@ -8248,6 +12466,48 @@
       "name": "PlayStation Vita"
      }
     ],
+    "release_dates": [
+     {
+      "id": 658304,
+      "date": 1385424000,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658306,
+      "date": 1348704000,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658307,
+      "date": 1450742400,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658305,
+      "date": 1392940800,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658303,
+      "date": 1445990400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8258,7 +12518,12 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/ys-memories-of-celceta"
+    "url": "https://www.igdb.com/games/ys-memories-of-celceta",
+    "remasters": [
+     400123,
+     117495
+    ],
+    "game_type": 0
    }
   },
   {
@@ -8350,6 +12615,112 @@
       "name": "SteamVR"
      }
     ],
+    "release_dates": [
+     {
+      "id": 152551,
+      "date": 1536019200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 152553,
+      "date": 1536192000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 153318,
+      "date": 1536192000,
+      "platform": {
+       "id": 162,
+       "name": "Oculus VR"
+      }
+     },
+     {
+      "id": 153317,
+      "date": 1536192000,
+      "platform": {
+       "id": 162,
+       "name": "Oculus VR"
+      }
+     },
+     {
+      "id": 153316,
+      "date": 1536019200,
+      "platform": {
+       "id": 162,
+       "name": "Oculus VR"
+      }
+     },
+     {
+      "id": 152559,
+      "date": 1536192000,
+      "platform": {
+       "id": 165,
+       "name": "PlayStation VR"
+      }
+     },
+     {
+      "id": 152557,
+      "date": 1536019200,
+      "platform": {
+       "id": 165,
+       "name": "PlayStation VR"
+      }
+     },
+     {
+      "id": 152556,
+      "date": 1536192000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 152558,
+      "date": 1536192000,
+      "platform": {
+       "id": 165,
+       "name": "PlayStation VR"
+      }
+     },
+     {
+      "id": 152552,
+      "date": 1536019200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 152555,
+      "date": 1536192000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 152554,
+      "date": 1536192000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 884825,
+      "date": 1536019200,
+      "platform": {
+       "id": 163,
+       "name": "SteamVR"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8360,7 +12731,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/zone-of-the-enders-the-2nd-runner-mars"
+    "url": "https://www.igdb.com/games/zone-of-the-enders-the-2nd-runner-mars",
+    "game_type": 9
    }
   },
   {
@@ -8465,6 +12837,112 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 465216,
+      "date": 1600300800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 482856,
+      "date": 1628812800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 482857,
+      "date": 1628812800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 482858,
+      "date": 1628812800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 575593,
+      "date": 1710806400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 482849,
+      "date": 1600300800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 482850,
+      "date": 1624492800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482855,
+      "date": 1628812800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 482848,
+      "date": 1575936000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 482851,
+      "date": 1600300800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482852,
+      "date": 1616025600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482853,
+      "date": 1600300800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482854,
+      "date": 1544140800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8479,7 +12957,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/hades--1"
+    "url": "https://www.igdb.com/games/hades--1",
+    "game_type": 0
    }
   },
   {
@@ -8489,6 +12968,9 @@
    "source": "IGDB",
    "metadata": {
     "id": 18812,
+    "bundles": [
+     136127
+    ],
     "first_release_date": 1471478400,
     "game_modes": [
      {
@@ -8563,6 +13045,48 @@
       "name": "PC (Microsoft Windows)"
      }
     ],
+    "release_dates": [
+     {
+      "id": 58496,
+      "date": 1485216000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 58501,
+      "date": 1471478400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 58500,
+      "date": 1471478400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 64270,
+      "date": 1485388800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 58497,
+      "date": 1485475200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8577,7 +13101,11 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/tales-of-berseria"
+    "url": "https://www.igdb.com/games/tales-of-berseria",
+    "remasters": [
+     378125
+    ],
+    "game_type": 0
    }
   },
   {
@@ -8600,6 +13128,10 @@
       "id": 50748,
       "name": "U3: HD"
      }
+    ],
+    "bundles": [
+     10962,
+     89929
     ],
     "first_release_date": 1444176000,
     "game_modes": [
@@ -8662,6 +13194,32 @@
       "name": "PlayStation 4"
      }
     ],
+    "release_dates": [
+     {
+      "id": 298871,
+      "date": 1444176000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 449900,
+      "date": 1444348800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 689447,
+      "date": 1444262400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8676,7 +13234,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/uncharted-3-drakes-deception-remastered"
+    "url": "https://www.igdb.com/games/uncharted-3-drakes-deception-remastered",
+    "game_type": 9
    }
   },
   {
@@ -8695,6 +13254,10 @@
       "id": 61956,
       "name": "Destiny The Game"
      }
+    ],
+    "bundles": [
+     20860,
+     22916
     ],
     "first_release_date": 1410220800,
     "game_modes": [
@@ -8773,6 +13336,40 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 84341,
+      "date": 1410220800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 244564,
+      "date": 1410220800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 84339,
+      "date": 1410220800,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 84340,
+      "date": 1410220800,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8787,7 +13384,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/destiny"
+    "url": "https://www.igdb.com/games/destiny",
+    "game_type": 0
    }
   },
   {
@@ -8806,6 +13404,10 @@
       "id": 50673,
       "name": "Uncharted II Remastered"
      }
+    ],
+    "bundles": [
+     10962,
+     89929
     ],
     "first_release_date": 1444176000,
     "game_modes": [
@@ -8868,6 +13470,32 @@
       "name": "PlayStation 4"
      }
     ],
+    "release_dates": [
+     {
+      "id": 298870,
+      "date": 1444176000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 248042,
+      "date": 1479427200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 738527,
+      "date": 1444348800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8882,7 +13510,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/uncharted-2-among-thieves-remastered"
+    "url": "https://www.igdb.com/games/uncharted-2-among-thieves-remastered",
+    "game_type": 9
    }
   },
   {
@@ -8892,6 +13521,10 @@
    "source": "IGDB",
    "metadata": {
     "id": 41878,
+    "bundles": [
+     10962,
+     89929
+    ],
     "first_release_date": 1444176000,
     "game_modes": [
      {
@@ -8953,6 +13586,32 @@
       "name": "PlayStation 4"
      }
     ],
+    "release_dates": [
+     {
+      "id": 298869,
+      "date": 1444176000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 449898,
+      "date": 1444348800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 689446,
+      "date": 1444262400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -8971,7 +13630,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/uncharted-drakes-fortune-remastered"
+    "url": "https://www.igdb.com/games/uncharted-drakes-fortune-remastered",
+    "game_type": 9
    }
   },
   {
@@ -9014,6 +13674,10 @@
       "id": 278486,
       "name": "D3: RoS"
      }
+    ],
+    "bundles": [
+     47452,
+     136083
     ],
     "first_release_date": 1395705600,
     "game_modes": [
@@ -9091,6 +13755,144 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 22616,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 121871,
+      "date": 1395705600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 22609,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22606,
+      "date": 1395705600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 22613,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 22620,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 22611,
+      "date": 1408579200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22618,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 22612,
+      "date": 1408579200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 22621,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 22610,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22614,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 22607,
+      "date": 1395705600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 22608,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22619,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 22617,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 22615,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9105,7 +13907,8 @@
       "name": "Horror"
      }
     ],
-    "url": "https://www.igdb.com/games/diablo-iii-reaper-of-souls"
+    "url": "https://www.igdb.com/games/diablo-iii-reaper-of-souls",
+    "game_type": 2
    }
   },
   {
@@ -9115,6 +13918,9 @@
    "source": "IGDB",
    "metadata": {
     "id": 143349,
+    "bundles": [
+     140979
+    ],
     "first_release_date": 1612396800,
     "game_modes": [
      {
@@ -9171,6 +13977,16 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 227974,
+      "date": 1612396800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9185,7 +14001,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/nioh-remastered-complete-edition"
+    "url": "https://www.igdb.com/games/nioh-remastered-complete-edition",
+    "game_type": 9
    }
   },
   {
@@ -9200,6 +14017,12 @@
       "id": 205701,
       "name": "Life is Strange - Before the Storm.exe"
      }
+    ],
+    "bundles": [
+     144770,
+     145812,
+     213355,
+     361759
     ],
     "first_release_date": 1643673600,
     "game_modes": [
@@ -9274,6 +14097,48 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 313389,
+      "date": 1643673600,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 313390,
+      "date": 1643673600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 313391,
+      "date": 1643673600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 313393,
+      "date": 1643673600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 828901,
+      "date": 1664236800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9284,7 +14149,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/life-is-strange-before-the-storm-remastered"
+    "url": "https://www.igdb.com/games/life-is-strange-before-the-storm-remastered",
+    "game_type": 9
    }
   },
   {
@@ -9299,6 +14165,12 @@
       "id": 201073,
       "name": "LiS.exe"
      }
+    ],
+    "bundles": [
+     144770,
+     145812,
+     213355,
+     361759
     ],
     "first_release_date": 1643673600,
     "game_modes": [
@@ -9377,6 +14249,64 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 313282,
+      "date": 1643673600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 313283,
+      "date": 1643673600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 313284,
+      "date": 1643673600,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 313285,
+      "date": 1643673600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 828902,
+      "date": 1664236800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 890105,
+      "date": 1649289600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 890106,
+      "date": 1649289600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9387,7 +14317,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/life-is-strange-remastered"
+    "url": "https://www.igdb.com/games/life-is-strange-remastered",
+    "game_type": 9
    }
   },
   {
@@ -9402,6 +14333,9 @@
       "id": 30591,
       "name": "怪物猎人世界冰原"
      }
+    ],
+    "bundles": [
+     118273
     ],
     "first_release_date": 1567728000,
     "game_modes": [
@@ -9454,6 +14388,32 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 187392,
+      "date": 1578528000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 187393,
+      "date": 1567728000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 169398,
+      "date": 1567728000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9464,7 +14424,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/monster-hunter-world-iceborne"
+    "url": "https://www.igdb.com/games/monster-hunter-world-iceborne",
+    "game_type": 2
    }
   },
   {
@@ -9495,6 +14456,9 @@
       "id": 180911,
       "name": "MonsterHunterWorld.exe"
      }
+    ],
+    "bundles": [
+     118273
     ],
     "first_release_date": 1516924800,
     "game_modes": [
@@ -9560,6 +14524,32 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 113479,
+      "date": 1516924800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 155500,
+      "date": 1533772800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 147904,
+      "date": 1516924800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9570,7 +14560,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/monster-hunter-world"
+    "url": "https://www.igdb.com/games/monster-hunter-world",
+    "game_type": 0
    }
   },
   {
@@ -9748,6 +14739,10 @@
    "source": "IGDB",
    "metadata": {
     "id": 23215,
+    "bundles": [
+     99534,
+     170052
+    ],
     "first_release_date": 1467072000,
     "game_modes": [
      {
@@ -9795,6 +14790,32 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 165173,
+      "date": 1467072000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 467688,
+      "date": 1572307200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 87117,
+      "date": 1470960000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9809,7 +14830,8 @@
       "name": "Survival"
      }
     ],
-    "url": "https://www.igdb.com/games/resident-evil-5-remastered"
+    "url": "https://www.igdb.com/games/resident-evil-5-remastered",
+    "game_type": 9
    }
   },
   {
@@ -9848,6 +14870,10 @@
       "id": 260378,
       "name": "South Park: The Game"
      }
+    ],
+    "bundles": [
+     53622,
+     164783
     ],
     "first_release_date": 1393804800,
     "game_modes": [
@@ -9926,6 +14952,120 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 24854,
+      "date": 1394064000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 105723,
+      "date": 1394150400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 24853,
+      "date": 1393891200,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 336633,
+      "date": 1393804800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 130300,
+      "date": 1508198400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 48359,
+      "date": 1394150400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 105722,
+      "date": 1393977600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 130301,
+      "date": 1508198400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 149182,
+      "date": 1518480000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 168322,
+      "date": 1537833600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 24849,
+      "date": 1394150400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 24851,
+      "date": 1394064000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 24848,
+      "date": 1394064000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 48360,
+      "date": 1393891200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -9944,7 +15084,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/south-park-the-stick-of-truth"
+    "url": "https://www.igdb.com/games/south-park-the-stick-of-truth",
+    "game_type": 0
    }
   },
   {
@@ -10057,6 +15198,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 889910,
+      "date": 1612224000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 931591,
+      "date": 1642118400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 931592,
+      "date": 1524182400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -10071,7 +15238,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/god-of-war--1"
+    "url": "https://www.igdb.com/games/god-of-war--1",
+    "game_type": 0
    }
   },
   {
@@ -10094,6 +15262,14 @@
       "id": 180291,
       "name": "ACOrigins.exe"
      }
+    ],
+    "bundles": [
+     39044,
+     134215,
+     164698,
+     164778,
+     164782,
+     218994
     ],
     "first_release_date": 1508976000,
     "game_modes": [
@@ -10240,6 +15416,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 856188,
+      "date": 1509062400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 856185,
+      "date": 1607990400,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 856186,
+      "date": 1508976000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 856187,
+      "date": 1509062400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 743554,
+      "date": 1654128000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 743553,
+      "date": 1654128000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -10258,7 +15484,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/assassins-creed-origins"
+    "url": "https://www.igdb.com/games/assassins-creed-origins",
+    "game_type": 0
    }
   },
   {
@@ -10277,6 +15504,12 @@
       "id": 202128,
       "name": "Cuphead.exe"
      }
+    ],
+    "bundles": [
+     210917,
+     224179,
+     224181,
+     249963
     ],
     "first_release_date": 1506643200,
     "game_modes": [
@@ -10349,6 +15582,56 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 416732,
+      "date": 1539820800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 205400,
+      "date": 1595894400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 168421,
+      "date": 1555545600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 117663,
+      "date": 1506643200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 115174,
+      "date": 1506643200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 115175,
+      "date": 1506643200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -10363,7 +15646,11 @@
       "name": "Comedy"
      }
     ],
-    "url": "https://www.igdb.com/games/cuphead"
+    "url": "https://www.igdb.com/games/cuphead",
+    "ports": [
+     237497
+    ],
+    "game_type": 0
    }
   },
   {
@@ -10386,6 +15673,10 @@
       "id": 249529,
       "name": "Deathloop.exe"
      }
+    ],
+    "bundles": [
+     281406,
+     331402
     ],
     "first_release_date": 1631577600,
     "game_modes": [
@@ -10443,6 +15734,32 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 389818,
+      "date": 1663632000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 237614,
+      "date": 1631577600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 237613,
+      "date": 1631577600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -10457,7 +15774,8 @@
       "name": "Stealth"
      }
     ],
-    "url": "https://www.igdb.com/games/deathloop"
+    "url": "https://www.igdb.com/games/deathloop",
+    "game_type": 0
    }
   },
   {
@@ -10484,6 +15802,9 @@
       "id": 206993,
       "name": "ys9.exe"
      }
+    ],
+    "bundles": [
+     183660
     ],
     "first_release_date": 1569456000,
     "game_modes": [
@@ -10553,6 +15874,112 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 297600,
+      "date": 1625529600,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 297602,
+      "date": 1631145600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 290796,
+      "date": 1625529600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 228568,
+      "date": 1569456000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 228569,
+      "date": 1612224000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 228570,
+      "date": 1612483200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 240528,
+      "date": 1625788800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 437653,
+      "date": 1683849600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 437652,
+      "date": 1683590400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 240522,
+      "date": 1625529600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 228571,
+      "date": 1613088000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 297601,
+      "date": 1626393600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 778428,
+      "date": 1753920000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -10563,7 +15990,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/ys-ix-monstrum-nox"
+    "url": "https://www.igdb.com/games/ys-ix-monstrum-nox",
+    "game_type": 0
    }
   },
   {
@@ -10586,6 +16014,9 @@
       "id": 253823,
       "name": "ys8.exe"
      }
+    ],
+    "bundles": [
+     183660
     ],
     "first_release_date": 1469059200,
     "game_modes": [
@@ -10659,6 +16090,128 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 738855,
+      "date": 1530230400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 738856,
+      "date": 1529971200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 738859,
+      "date": 1523836800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 738854,
+      "date": 1617235200,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 738858,
+      "date": 1523836800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 738857,
+      "date": 1530144000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 738860,
+      "date": 1505174400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 738861,
+      "date": 1495670400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 738862,
+      "date": 1505433600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 738864,
+      "date": 1469059200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 738865,
+      "date": 1505433600,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 738866,
+      "date": 1505174400,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 778425,
+      "date": 1668470400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 778426,
+      "date": 1668470400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 778427,
+      "date": 1753920000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -10669,7 +16222,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/ys-viii-lacrimosa-of-dana"
+    "url": "https://www.igdb.com/games/ys-viii-lacrimosa-of-dana",
+    "game_type": 0
    }
   },
   {
@@ -10757,6 +16311,40 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 157412,
+      "date": 1543881600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 157410,
+      "date": 1543881600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 171694,
+      "date": 1564444800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 157411,
+      "date": 1543881600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 18,
@@ -10771,7 +16359,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/mutant-year-zero-road-to-eden"
+    "url": "https://www.igdb.com/games/mutant-year-zero-road-to-eden",
+    "game_type": 0
    }
   },
   {
@@ -10790,6 +16379,11 @@
       "id": 197412,
       "name": "FinchGame.exe"
      }
+    ],
+    "bundles": [
+     138780,
+     139065,
+     286940
     ],
     "first_release_date": 1492992000,
     "game_modes": [
@@ -10867,6 +16461,80 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 93183,
+      "date": 1500422400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 301008,
+      "date": 1629072000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 335965,
+      "date": 1562198400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 376422,
+      "date": 1658966400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 376423,
+      "date": 1658966400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 248414,
+      "date": 1562198400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 68357,
+      "date": 1493078400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 315988,
+      "date": 1629072000,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 651216,
+      "date": 1492992000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 19,
@@ -10881,7 +16549,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/what-remains-of-edith-finch"
+    "url": "https://www.igdb.com/games/what-remains-of-edith-finch",
+    "game_type": 0
    }
   },
   {
@@ -10928,6 +16597,11 @@
       "id": 282561,
       "name": "龍が如く７　光と闇の行方"
      }
+    ],
+    "bundles": [
+     136492,
+     136493,
+     311046
     ],
     "first_release_date": 1579132800,
     "game_modes": [
@@ -11007,6 +16681,120 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 330143,
+      "date": 1579132800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 330147,
+      "date": 1604966400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 330161,
+      "date": 1604966400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 414479,
+      "date": 1604966400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 330152,
+      "date": 1604966400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 330145,
+      "date": 1614297600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 330162,
+      "date": 1604966400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 330144,
+      "date": 1614297600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 330154,
+      "date": 1604966400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 330150,
+      "date": 1604966400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 330149,
+      "date": 1604966400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 217343,
+      "date": 1614643200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 330163,
+      "date": 1604966400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 330153,
+      "date": 1604966400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -11017,7 +16805,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/yakuza-like-a-dragon"
+    "url": "https://www.igdb.com/games/yakuza-like-a-dragon",
+    "game_type": 0
    }
   },
   {
@@ -11027,6 +16816,9 @@
    "source": "IGDB",
    "metadata": {
     "id": 221822,
+    "bundles": [
+     23954
+    ],
     "first_release_date": 1479168000,
     "game_modes": [
      {
@@ -11088,6 +16880,32 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 689433,
+      "date": 1645056000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 689434,
+      "date": 1479168000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 689435,
+      "date": 1479168000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -11118,7 +16936,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/assassins-creed-ii"
+    "url": "https://www.igdb.com/games/assassins-creed-ii",
+    "game_type": 9
    }
   },
   {
@@ -11279,6 +17098,48 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 110184,
+      "date": 1480377600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 511650,
+      "date": 1514678400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 147665,
+      "date": 1520294400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 179300,
+      "date": 1577750400,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 747484,
+      "date": 1480377600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -11305,7 +17166,11 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/final-fantasy-xv"
+    "url": "https://www.igdb.com/games/final-fantasy-xv",
+    "ports": [
+     55034
+    ],
+    "game_type": 0
    }
   },
   {
@@ -11332,6 +17197,11 @@
       "id": 180305,
       "name": "NieRAutomata.exe"
      }
+    ],
+    "bundles": [
+     103294,
+     113345,
+     206805
     ],
     "first_release_date": 1487808000,
     "game_modes": [
@@ -11403,6 +17273,80 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 831934,
+      "date": 1487808000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 831927,
+      "date": 1493251200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 831928,
+      "date": 1489708800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 831929,
+      "date": 1493251200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 831930,
+      "date": 1489104000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 831931,
+      "date": 1488844800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 831932,
+      "date": 1489104000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 831933,
+      "date": 1489104000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 899433,
+      "date": 1529971200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -11425,7 +17369,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/nier-automata"
+    "url": "https://www.igdb.com/games/nier-automata",
+    "game_type": 0
    }
   },
   {
@@ -11456,6 +17401,11 @@
       "id": 130570,
       "name": "艾尔登法环"
      }
+    ],
+    "bundles": [
+     287975,
+     287984,
+     338079
     ],
     "first_release_date": 1645747200,
     "game_modes": [
@@ -11529,6 +17479,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 831464,
+      "date": 1645747200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 831465,
+      "date": 1645747200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 831466,
+      "date": 1645747200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 831467,
+      "date": 1645747200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 831468,
+      "date": 1645747200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 921938,
+      "date": 1787875200,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -11543,7 +17543,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/elden-ring"
+    "url": "https://www.igdb.com/games/elden-ring",
+    "game_type": 0
    }
   },
   {
@@ -11606,6 +17607,11 @@
       "id": 276919,
       "name": "Вещерът 3: Дивият лов"
      }
+    ],
+    "bundles": [
+     22439,
+     119402,
+     141472
     ],
     "first_release_date": 1431993600,
     "game_modes": [
@@ -11720,6 +17726,56 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 974208,
+      "date": 1431993600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 974209,
+      "date": 1670976000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 974210,
+      "date": 1431993600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 974211,
+      "date": 1670976000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 974206,
+      "date": 1611792000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 974207,
+      "date": 1431993600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -11734,7 +17790,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/the-witcher-3-wild-hunt"
+    "url": "https://www.igdb.com/games/the-witcher-3-wild-hunt",
+    "game_type": 0
    }
   },
   {
@@ -11827,13 +17884,40 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 932241,
+      "date": 1646352000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 932242,
+      "date": 1646352000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 932243,
+      "date": 1676937600,
+      "platform": {
+       "id": 390,
+       "name": "PlayStation VR2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 32,
       "name": "Non-fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/gran-turismo-7"
+    "url": "https://www.igdb.com/games/gran-turismo-7",
+    "game_type": 0
    }
   },
   {
@@ -11926,13 +18010,40 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 932241,
+      "date": 1646352000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 932242,
+      "date": 1646352000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 932243,
+      "date": 1676937600,
+      "platform": {
+       "id": 390,
+       "name": "PlayStation VR2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 32,
       "name": "Non-fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/gran-turismo-7"
+    "url": "https://www.igdb.com/games/gran-turismo-7",
+    "game_type": 0
    }
   },
   {
@@ -12017,6 +18128,40 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 765812,
+      "date": 1649721600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 765813,
+      "date": 1649894400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 765814,
+      "date": 1600732800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 765815,
+      "date": 1574899200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 18,
@@ -12027,7 +18172,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/13-sentinels-aegis-rim"
+    "url": "https://www.igdb.com/games/13-sentinels-aegis-rim",
+    "game_type": 0
    }
   },
   {
@@ -12046,6 +18192,11 @@
       "id": 130571,
       "name": "血源诅咒"
      }
+    ],
+    "bundles": [
+     42931,
+     136691,
+     150034
     ],
     "first_release_date": 1427155200,
     "game_modes": [
@@ -12108,6 +18259,32 @@
       "name": "PlayStation 4"
      }
     ],
+    "release_dates": [
+     {
+      "id": 926160,
+      "date": 1427328000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 926161,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 926162,
+      "date": 1427414400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12126,7 +18303,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/bloodborne"
+    "url": "https://www.igdb.com/games/bloodborne",
+    "game_type": 0
    }
   },
   {
@@ -12149,6 +18327,10 @@
       "id": 293472,
       "name": "Marvel's Guardians of the Galaxy: Encore Edition"
      }
+    ],
+    "bundles": [
+     200836,
+     218480
     ],
     "first_release_date": 1635206400,
     "game_modes": [
@@ -12227,6 +18409,56 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 619905,
+      "date": 1635206400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 619908,
+      "date": 1635206400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 619906,
+      "date": 1635206400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 619909,
+      "date": 1635206400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 619907,
+      "date": 1635206400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 963403,
+      "date": 1793836800,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12241,7 +18473,8 @@
       "name": "Comedy"
      }
     ],
-    "url": "https://www.igdb.com/games/marvels-guardians-of-the-galaxy"
+    "url": "https://www.igdb.com/games/marvels-guardians-of-the-galaxy",
+    "game_type": 0
    }
   },
   {
@@ -12314,6 +18547,64 @@
       "name": "PlayStation Vita"
      }
     ],
+    "release_dates": [
+     {
+      "id": 43274,
+      "date": 1452729600,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 108477,
+      "date": 1452729600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 134687,
+      "date": 1466726400,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 134686,
+      "date": 1465257600,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 133942,
+      "date": 1465257600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 43273,
+      "date": 1452729600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 133943,
+      "date": 1466726400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12324,7 +18615,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/odin-sphere-leifthrasir"
+    "url": "https://www.igdb.com/games/odin-sphere-leifthrasir",
+    "game_type": 8
    }
   },
   {
@@ -12355,6 +18647,10 @@
       "id": 200382,
       "name": "ShooterGame_BE.exe"
      }
+    ],
+    "bundles": [
+     118717,
+     152344
     ],
     "first_release_date": 1503792000,
     "game_modes": [
@@ -12504,6 +18800,192 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 532725,
+      "date": 1528934400,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 532726,
+      "date": 1630454400,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 651312,
+      "date": 1603843200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 532743,
+      "date": 1504137600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 532735,
+      "date": 1503792000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 532738,
+      "date": 1503964800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 532739,
+      "date": 1516924800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 532729,
+      "date": 1435708800,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 532734,
+      "date": 1677196800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 532737,
+      "date": 1503964800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 532740,
+      "date": 1504137600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 532744,
+      "date": 1519171200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 532727,
+      "date": 1528934400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 532728,
+      "date": 1503792000,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 532730,
+      "date": 1503792000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 532732,
+      "date": 1543536000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 532733,
+      "date": 1542672000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 532736,
+      "date": 1433203200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 532741,
+      "date": 1480982400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 532742,
+      "date": 1503964800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 532745,
+      "date": 1503964800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 532731,
+      "date": 1435449600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 532746,
+      "date": 1450224000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12522,7 +19004,11 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/ark-survival-evolved"
+    "url": "https://www.igdb.com/games/ark-survival-evolved",
+    "remasters": [
+     250509
+    ],
+    "game_type": 0
    }
   },
   {
@@ -12610,13 +19096,40 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 324193,
+      "date": 1636416000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 324182,
+      "date": 1636416000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 324181,
+      "date": 1636416000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
       "name": "Action"
      }
     ],
-    "url": "https://www.igdb.com/games/tiny-tinas-assault-on-dragon-keep-a-wonderlands-one-shot-adventure"
+    "url": "https://www.igdb.com/games/tiny-tinas-assault-on-dragon-keep-a-wonderlands-one-shot-adventure",
+    "game_type": 4
    }
   },
   {
@@ -12678,6 +19191,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 716966,
+      "date": 1676419200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 226568,
+      "date": 1619740800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12692,7 +19223,8 @@
       "name": "Horror"
      }
     ],
-    "url": "https://www.igdb.com/games/returnal"
+    "url": "https://www.igdb.com/games/returnal",
+    "game_type": 0
    }
   },
   {
@@ -12771,6 +19303,70 @@
       "name": "Dreamcast"
      }
     ],
+    "release_dates": [
+     {
+      "id": 511743,
+      "platform": {
+       "id": 23,
+       "name": "Dreamcast"
+      }
+     },
+     {
+      "id": 511742,
+      "platform": {
+       "id": 5,
+       "name": "Wii"
+      }
+     },
+     {
+      "id": 735258,
+      "date": 1375747200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 735259,
+      "date": 1374710400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 735260,
+      "date": 1381449600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 735261,
+      "date": 1375747200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 735262,
+      "date": 1381449600,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 735263,
+      "date": 1374710400,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12785,7 +19381,11 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/dragon-s-crown"
+    "url": "https://www.igdb.com/games/dragon-s-crown",
+    "ports": [
+     68283
+    ],
+    "game_type": 0
    }
   },
   {
@@ -12821,6 +19421,9 @@
       "name": "destiny2launcher.exe"
      }
     ],
+    "bundles": [
+     86666
+    ],
     "first_release_date": 1504656000,
     "game_modes": [
      {
@@ -12919,6 +19522,80 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 163954,
+      "date": 1508803200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 134570,
+      "date": 1504656000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 84577,
+      "date": 1504656000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 220977,
+      "date": 1607385600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 134571,
+      "date": 1504656000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 239435,
+      "date": 1574121600,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 84576,
+      "date": 1504656000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 149141,
+      "date": 1504656000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 220978,
+      "date": 1607385600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -12941,7 +19618,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/destiny-2"
+    "url": "https://www.igdb.com/games/destiny-2",
+    "game_type": 0
    }
   },
   {
@@ -12977,6 +19655,9 @@
       "name": "destiny2launcher.exe"
      }
     ],
+    "bundles": [
+     86666
+    ],
     "first_release_date": 1504656000,
     "game_modes": [
      {
@@ -13075,6 +19756,80 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 163954,
+      "date": 1508803200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 134570,
+      "date": 1504656000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 84577,
+      "date": 1504656000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 220977,
+      "date": 1607385600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 134571,
+      "date": 1504656000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 239435,
+      "date": 1574121600,
+      "platform": {
+       "id": 170,
+       "name": "Google Stadia"
+      }
+     },
+     {
+      "id": 84576,
+      "date": 1504656000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 149141,
+      "date": 1504656000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 220978,
+      "date": 1607385600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13097,7 +19852,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/destiny-2"
+    "url": "https://www.igdb.com/games/destiny-2",
+    "game_type": 0
    }
   },
   {
@@ -13177,6 +19933,32 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 153659,
+      "date": 1550793600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 153658,
+      "date": 1550793600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 153657,
+      "date": 1550793600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13187,7 +19969,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/anthem"
+    "url": "https://www.igdb.com/games/anthem",
+    "game_type": 0
    }
   },
   {
@@ -13254,6 +20037,32 @@
       "name": "PlayStation 4"
      }
     ],
+    "release_dates": [
+     {
+      "id": 23469,
+      "date": 1424390400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 106275,
+      "date": 1424390400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 106276,
+      "date": 1424390400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13272,7 +20081,8 @@
       "name": "Historical"
      }
     ],
-    "url": "https://www.igdb.com/games/the-order-1886"
+    "url": "https://www.igdb.com/games/the-order-1886",
+    "game_type": 0
    }
   },
   {
@@ -13370,6 +20180,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 539823,
+      "date": 1690329600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 539824,
+      "date": 1623369600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13380,7 +20208,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/ratchet-and-clank-rift-apart"
+    "url": "https://www.igdb.com/games/ratchet-and-clank-rift-apart",
+    "game_type": 0
    }
   },
   {
@@ -13399,6 +20228,11 @@
       "id": 197412,
       "name": "FinchGame.exe"
      }
+    ],
+    "bundles": [
+     138780,
+     139065,
+     286940
     ],
     "first_release_date": 1492992000,
     "game_modes": [
@@ -13476,6 +20310,80 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 93183,
+      "date": 1500422400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 301008,
+      "date": 1629072000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 335965,
+      "date": 1562198400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 376422,
+      "date": 1658966400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 376423,
+      "date": 1658966400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 248414,
+      "date": 1562198400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 68357,
+      "date": 1493078400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 315988,
+      "date": 1629072000,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 651216,
+      "date": 1492992000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 19,
@@ -13490,7 +20398,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/what-remains-of-edith-finch"
+    "url": "https://www.igdb.com/games/what-remains-of-edith-finch",
+    "game_type": 0
    }
   },
   {
@@ -13583,6 +20492,48 @@
       "name": "Mac"
      }
     ],
+    "release_dates": [
+     {
+      "id": 481107,
+      "date": 1632441600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 481106,
+      "date": 1648598400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 559868,
+      "date": 1706572800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 662593,
+      "date": 1730937600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 559869,
+      "date": 1706572800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13605,7 +20556,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/death-stranding-directors-cut"
+    "url": "https://www.igdb.com/games/death-stranding-directors-cut",
+    "game_type": 10
    }
   },
   {
@@ -13756,6 +20708,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 305471,
+      "date": 1636070400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 306460,
+      "date": 1636070400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 306461,
+      "date": 1636070400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 306462,
+      "date": 1636070400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 306459,
+      "date": 1636070400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13766,7 +20760,8 @@
       "name": "Warfare"
      }
     ],
-    "url": "https://www.igdb.com/games/call-of-duty-vanguard"
+    "url": "https://www.igdb.com/games/call-of-duty-vanguard",
+    "game_type": 0
    }
   },
   {
@@ -13841,6 +20836,40 @@
       "name": "Mac"
      }
     ],
+    "release_dates": [
+     {
+      "id": 76228,
+      "date": 1500940800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 189258,
+      "date": 1501718400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 100862,
+      "date": 1500940800,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 76229,
+      "date": 1500940800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -13851,7 +20880,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/pyre"
+    "url": "https://www.igdb.com/games/pyre",
+    "game_type": 0
    }
   },
   {
@@ -13964,13 +20994,88 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 339797,
+      "date": 1573689600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 309716,
+      "date": 1611273600,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 350990,
+      "date": 1592006400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 242583,
+      "date": 1559779200,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 824445,
+      "date": 1548201600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 824446,
+      "date": 1548201600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 824447,
+      "date": 1548201600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 900048,
+      "date": 1558396800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 900049,
+      "date": 1565740800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 17,
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/slay-the-spire"
+    "url": "https://www.igdb.com/games/slay-the-spire",
+    "game_type": 0
    }
   },
   {
@@ -14061,6 +21166,112 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 181625,
+      "date": 1415750400,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 882829,
+      "date": 1401667200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 882830,
+      "date": 1386115200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 882831,
+      "date": 1381708800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 882832,
+      "date": 1381449600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 882833,
+      "date": 1381881600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 882834,
+      "date": 1415318400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 882835,
+      "date": 1415059200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 882836,
+      "date": 1415318400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 882837,
+      "date": 1415059200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 882838,
+      "date": 1381449600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 882839,
+      "date": 1415318400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 882840,
+      "date": 1415059200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14083,7 +21294,11 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/the-wolf-among-us"
+    "url": "https://www.igdb.com/games/the-wolf-among-us",
+    "remasters": [
+     404716
+    ],
+    "game_type": 0
    }
   },
   {
@@ -14175,6 +21390,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14193,7 +21450,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
    }
   },
   {
@@ -14285,6 +21543,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14303,7 +21603,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
    }
   },
   {
@@ -14395,6 +21696,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14413,7 +21756,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
    }
   },
   {
@@ -14505,6 +21849,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14523,7 +21909,8 @@
       "name": "Open world"
      }
     ],
-    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
    }
   },
   {
@@ -14554,6 +21941,11 @@
       "id": 119903,
       "name": "DS3"
      }
+    ],
+    "bundles": [
+     28210,
+     47486,
+     141472
     ],
     "first_release_date": 1458777600,
     "game_modes": [
@@ -14615,6 +22007,88 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 45934,
+      "date": 1460419200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 102358,
+      "date": 1460419200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 291464,
+      "date": 1460332800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 47598,
+      "date": 1458777600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 135944,
+      "date": 1460419200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 45933,
+      "date": 1460419200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 47597,
+      "date": 1458777600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 47599,
+      "date": 1458777600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 45932,
+      "date": 1460419200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 102359,
+      "date": 1460419200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14625,7 +22099,8 @@
       "name": "Fantasy"
      }
     ],
-    "url": "https://www.igdb.com/games/dark-souls-iii"
+    "url": "https://www.igdb.com/games/dark-souls-iii",
+    "game_type": 0
    }
   },
   {
@@ -14706,6 +22181,24 @@
       "name": "PlayStation 5"
      }
     ],
+    "release_dates": [
+     {
+      "id": 210943,
+      "date": 1605139200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 211453,
+      "date": 1605744000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14724,7 +22217,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/demons-souls"
+    "url": "https://www.igdb.com/games/demons-souls",
+    "game_type": 8
    }
   },
   {
@@ -14755,6 +22249,9 @@
       "id": 183545,
       "name": "P5R.exe"
      }
+    ],
+    "bundles": [
+     271123
     ],
     "first_release_date": 1572480000,
     "game_modes": [
@@ -14829,6 +22326,80 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 552173,
+      "date": 1585612800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 552172,
+      "date": 1585612800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 552171,
+      "date": 1572480000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 552174,
+      "date": 1585612800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 630745,
+      "date": 1666310400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 630746,
+      "date": 1666310400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 630747,
+      "date": 1666310400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 630748,
+      "date": 1666310400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 630749,
+      "date": 1666310400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 17,
@@ -14847,7 +22418,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/persona-5-royal"
+    "url": "https://www.igdb.com/games/persona-5-royal",
+    "game_type": 10
    }
   },
   {
@@ -14952,6 +22524,112 @@
       "name": "Nintendo Switch"
      }
     ],
+    "release_dates": [
+     {
+      "id": 465216,
+      "date": 1600300800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 482856,
+      "date": 1628812800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 482857,
+      "date": 1628812800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 482858,
+      "date": 1628812800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 575593,
+      "date": 1710806400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 482849,
+      "date": 1600300800,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 482850,
+      "date": 1624492800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482855,
+      "date": 1628812800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 482848,
+      "date": 1575936000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 482851,
+      "date": 1600300800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482852,
+      "date": 1616025600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482853,
+      "date": 1600300800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 482854,
+      "date": 1544140800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -14966,7 +22644,8 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/hades--1"
+    "url": "https://www.igdb.com/games/hades--1",
+    "game_type": 0
    }
   },
   {
@@ -14997,6 +22676,13 @@
       "id": 196446,
       "name": "HeavyRain.exe"
      }
+    ],
+    "bundles": [
+     44547,
+     45279,
+     118902,
+     136184,
+     144777
     ],
     "first_release_date": 1266451200,
     "game_modes": [
@@ -15046,6 +22732,80 @@
       "name": "PC (Microsoft Windows)"
      }
     ],
+    "release_dates": [
+     {
+      "id": 43435,
+      "date": 1456790400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 207571,
+      "date": 1266969600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 23282,
+      "date": 1266883200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 103518,
+      "date": 1266883200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 103519,
+      "date": 1266451200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 203541,
+      "date": 1592438400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 207572,
+      "date": 1464739200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 23281,
+      "date": 1267056000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 43436,
+      "date": 1456876800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -15064,7 +22824,8 @@
       "name": "Mystery"
      }
     ],
-    "url": "https://www.igdb.com/games/heavy-rain"
+    "url": "https://www.igdb.com/games/heavy-rain",
+    "game_type": 0
    }
   },
   {
@@ -15079,6 +22840,9 @@
       "id": 117048,
       "name": "The Plague"
      }
+    ],
+    "bundles": [
+     230801
     ],
     "first_release_date": 1557792000,
     "game_modes": [
@@ -15136,6 +22900,48 @@
       "name": "Xbox One"
      }
     ],
+    "release_dates": [
+     {
+      "id": 291092,
+      "date": 1625529600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 164129,
+      "date": 1557792000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 164128,
+      "date": 1557792000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 291091,
+      "date": 1625529600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 164127,
+      "date": 1557792000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
     "themes": [
      {
       "id": 1,
@@ -15158,7 +22964,11 @@
       "name": "Drama"
      }
     ],
-    "url": "https://www.igdb.com/games/a-plague-tale-innocence"
+    "url": "https://www.igdb.com/games/a-plague-tale-innocence",
+    "ports": [
+     152484
+    ],
+    "game_type": 0
    }
   }
  ]
