@@ -10,7 +10,7 @@
 Always report data freshness from `generated_at`; do not infer missing data. PSN takes precedence over third-party counts. Completed lists need no repeated external review unless a concrete conflict appears.
 
 ## Maintenance
-PSN daily; IGDB weekly. Secrets stay in GitHub Actions. Historical review artifacts are preserved on branch `backup-before-cleanup`. No guide integration yet.
+PSN daily; IGDB weekly. Secrets stay in GitHub Actions. Historical review artifacts are preserved on branch `backup-before-cleanup`. Guide research queue is maintained by `sync_guides.py`; external guide research is separate. The legacy `trophies.json` export is retired; canonical storage is the index and individual details. Historical guide claims require independent source verification.
 
 ## Community context (separate from guides)
 Reddit is an optional on-demand source for player experiences, platinum enjoyment, difficulty, grind, bugs and alternative strategies. Cite actual relevant threads, distinguish anecdotes from verified facts, check platform/version and date, and do not imply consensus from isolated comments. Reddit is not a fifth guide provider. No bulk collection or scheduled Reddit monitoring is required.
