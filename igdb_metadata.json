@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:13:00.591296+00:00",
+ "generated_at": "2026-11-29T13:15:26.864513+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -514,17 +514,131 @@
   {
    "id": "NPWR42963_00",
    "name": "Vampire Survivors",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 357404,
-     "name": "Vampire Survivors+"
-    },
-    {
-     "id": 186725,
-     "name": "Vampire Survivors"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 186725,
+    "alternative_names": [
+     {
+      "id": 139580,
+      "name": "ヴァンパイア・サバイバーズ"
+     },
+     {
+      "id": 182817,
+      "name": "VampireSurvivors.exe"
+     },
+     {
+      "id": 280720,
+      "name": "Vampire Survivors: First Survivaton"
+     }
+    ],
+    "first_release_date": 1643673600,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     },
+     {
+      "id": 4,
+      "name": "Split screen"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     },
+     {
+      "id": 33,
+      "name": "Arcade"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 195857,
+      "company": {
+       "id": 44617,
+       "name": "Poncle"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Vampire Survivors",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 21,
+      "name": "Survival"
+     }
+    ],
+    "url": "https://www.igdb.com/games/vampire-survivors"
+   }
   },
   {
    "id": "NPWR59398_00",
@@ -877,22 +991,180 @@
   {
    "id": "NPWR45406_00",
    "name": "Marathon",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 250630,
-     "name": "Marathon"
-    },
-    {
-     "id": 8709,
-     "name": "Marathon"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 250630,
+    "alternative_names": [
+     {
+      "id": 265352,
+      "name": "MarathonLauncher.exe"
+     },
+     {
+      "id": 271614,
+      "name": "失落星船：馬拉松"
+     },
+     {
+      "id": 271615,
+      "name": "失落星船：马拉松"
+     }
+    ],
+    "first_release_date": 1772668800,
+    "game_modes": [
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 6,
+      "name": "Battle Royale"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 315234,
+      "company": {
+       "id": 620,
+       "name": "Bungie"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Marathon",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     }
+    ],
+    "url": "https://www.igdb.com/games/marathon--2"
+   }
   },
   {
    "id": "NPWR53023_00",
    "name": "Vampire Crawlers",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 378229,
+    "alternative_names": [
+     {
+      "id": 274438,
+      "name": "Vampire Crawlers.exe"
+     }
+    ],
+    "first_release_date": 1776729600,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 15,
+      "name": "Strategy"
+     },
+     {
+      "id": 16,
+      "name": "Turn-based strategy (TBS)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     },
+     {
+      "id": 35,
+      "name": "Card & Board Game"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 359595,
+      "company": {
+       "id": 44617,
+       "name": "Poncle"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     }
+    ],
+    "url": "https://www.igdb.com/games/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
+   }
   },
   {
    "id": "NPWR45823_00",
@@ -1147,17 +1419,109 @@
   {
    "id": "NPWR32668_00",
    "name": "Persona 4 Golden",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 2985,
-     "name": "Persona 4 Golden"
-    },
-    {
-     "id": 234702,
-     "name": "Persona 4 Golden"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 234702,
+    "alternative_names": [
+     {
+      "id": 154578,
+      "name": "女神异闻录4黄金版"
+     }
+    ],
+    "first_release_date": 1592006400,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 34,
+      "name": "Visual Novel"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 202649,
+      "company": {
+       "id": 112,
+       "name": "Sega"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 202650,
+      "company": {
+       "id": 818,
+       "name": "Atlus"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 202940,
+      "company": {
+       "id": 10025,
+       "name": "PREAPP PARTNERS"
+      },
+      "developer": false,
+      "publisher": false
+     }
+    ],
+    "name": "Persona 4 Golden",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 27,
+      "name": "Comedy"
+     },
+     {
+      "id": 31,
+      "name": "Drama"
+     },
+     {
+      "id": 43,
+      "name": "Mystery"
+     }
+    ],
+    "url": "https://www.igdb.com/games/persona-4-golden--1"
+   }
   },
   {
    "id": "NPWR36526_00",
@@ -1352,17 +1716,65 @@
   {
    "id": "NPWR38107_00",
    "name": "Monster Hunter Stories",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 9692,
-     "name": "Monster Hunter Stories"
-    },
-    {
-     "id": 287848,
-     "name": "Monster Hunter Stories"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 287848,
+    "alternative_names": [
+     {
+      "id": 178822,
+      "name": "MHST.exe"
+     }
+    ],
+    "first_release_date": 1718323200,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 283640,
+      "company": {
+       "id": 37,
+       "name": "Capcom"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Monster Hunter Stories",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "url": "https://www.igdb.com/games/monster-hunter-stories--1"
+   }
   },
   {
    "id": "NPWR50148_00",
@@ -1555,17 +1967,117 @@
   {
    "id": "NPWR11830_00",
    "name": "Digimon World: Next Order.",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 13561,
-     "name": "Digimon World: Next Order"
-    },
-    {
-     "id": 225498,
-     "name": "Digimon World: Next Order"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 13561,
+    "alternative_names": [
+     {
+      "id": 148616,
+      "name": "Digimon World: Next Order - International Edition"
+     },
+     {
+      "id": 148618,
+      "name": "デジモンワールド -next 0rder- INTERNATIONAL EDITION -"
+     },
+     {
+      "id": 165683,
+      "name": "数码宝贝世界 -next 0rder-"
+     },
+     {
+      "id": 165684,
+      "name": "數碼寶貝世界 -next 0rder-"
+     }
+    ],
+    "first_release_date": 1485475200,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 13,
+      "name": "Simulator"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 304933,
+      "company": {
+       "id": 248,
+       "name": "Bandai Namco Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 304934,
+      "company": {
+       "id": 6694,
+       "name": "Hyde"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 304932,
+      "company": {
+       "id": 4252,
+       "name": "B.B. Studio"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "Digimon World: Next Order",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 33,
+      "name": "Sandbox"
+     },
+     {
+      "id": 38,
+      "name": "Open world"
+     }
+    ],
+    "url": "https://www.igdb.com/games/digimon-world-next-order"
+   }
   },
   {
    "id": "NPWR14318_00",
@@ -2273,7 +2785,131 @@
   {
    "id": "NPWR44496_00",
    "name": "Vampire Survivors Additional",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 186725,
+    "alternative_names": [
+     {
+      "id": 139580,
+      "name": "ヴァンパイア・サバイバーズ"
+     },
+     {
+      "id": 182817,
+      "name": "VampireSurvivors.exe"
+     },
+     {
+      "id": 280720,
+      "name": "Vampire Survivors: First Survivaton"
+     }
+    ],
+    "first_release_date": 1643673600,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     },
+     {
+      "id": 4,
+      "name": "Split screen"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     },
+     {
+      "id": 33,
+      "name": "Arcade"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 195857,
+      "company": {
+       "id": 44617,
+       "name": "Poncle"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Vampire Survivors",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 21,
+      "name": "Survival"
+     }
+    ],
+    "url": "https://www.igdb.com/games/vampire-survivors"
+   }
   },
   {
    "id": "NPWR14598_00",
@@ -2506,17 +3142,131 @@
   {
    "id": "NPWR44200_00",
    "name": "Vampire Survivors",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 357404,
-     "name": "Vampire Survivors+"
-    },
-    {
-     "id": 186725,
-     "name": "Vampire Survivors"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 186725,
+    "alternative_names": [
+     {
+      "id": 139580,
+      "name": "ヴァンパイア・サバイバーズ"
+     },
+     {
+      "id": 182817,
+      "name": "VampireSurvivors.exe"
+     },
+     {
+      "id": 280720,
+      "name": "Vampire Survivors: First Survivaton"
+     }
+    ],
+    "first_release_date": 1643673600,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     },
+     {
+      "id": 4,
+      "name": "Split screen"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     },
+     {
+      "id": 33,
+      "name": "Arcade"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 195857,
+      "company": {
+       "id": 44617,
+       "name": "Poncle"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Vampire Survivors",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 21,
+      "name": "Survival"
+     }
+    ],
+    "url": "https://www.igdb.com/games/vampire-survivors"
+   }
   },
   {
    "id": "NPWR25220_00",
@@ -2811,7 +3561,201 @@
   {
    "id": "NPWR15895_00",
    "name": "Tom Clancy’s The Division®2",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 90099,
+    "alternative_names": [
+     {
+      "id": 21822,
+      "name": "The Division 2"
+     },
+     {
+      "id": 180005,
+      "name": "TheDivision2.exe"
+     }
+    ],
+    "first_release_date": 1552608000,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     },
+     {
+      "id": 5,
+      "name": "Massively Multiplayer Online (MMO)"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 24,
+      "name": "Tactical"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 155299,
+      "company": {
+       "id": 39,
+       "name": "Ubisoft Annecy"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 222154,
+      "company": {
+       "id": 104,
+       "name": "Ubisoft Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 155308,
+      "company": {
+       "id": 8264,
+       "name": "Ubisoft Osaka"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155300,
+      "company": {
+       "id": 398,
+       "name": "Ubisoft Shanghai"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155306,
+      "company": {
+       "id": 840,
+       "name": "Ubisoft Sofia"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155307,
+      "company": {
+       "id": 1225,
+       "name": "Ubisoft San Francisco"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155301,
+      "company": {
+       "id": 433,
+       "name": "Ubisoft Reflections"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155302,
+      "company": {
+       "id": 717,
+       "name": "Red Storm Entertainment"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155304,
+      "company": {
+       "id": 697,
+       "name": "Ubisoft Bucharest"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 155303,
+      "company": {
+       "id": 537,
+       "name": "Massive Entertainment"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 316502,
+      "company": {
+       "id": 1990,
+       "name": "Ubisoft Barcelona"
+      },
+      "developer": false,
+      "publisher": false
+     }
+    ],
+    "name": "Tom Clancy's The Division 2",
+    "platforms": [
+     {
+      "id": 170,
+      "name": "Google Stadia"
+     },
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 38,
+      "name": "Open world"
+     }
+    ],
+    "url": "https://www.igdb.com/games/tom-clancys-the-division-2"
+   }
   },
   {
    "id": "NPWR35316_00",
@@ -3396,17 +4340,128 @@
   {
    "id": "NPWR19955_00",
    "name": "FINAL FANTASY XVI",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 31551,
-     "name": "Final Fantasy XVI"
-    },
-    {
-     "id": 295968,
-     "name": "Final Fantasy XVI: Collector's Edition"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 31551,
+    "alternative_names": [
+     {
+      "id": 62756,
+      "name": "FINAL FANTASY XVI"
+     },
+     {
+      "id": 62000,
+      "name": "Final Fantasy 16"
+     },
+     {
+      "id": 175471,
+      "name": "FFXVI"
+     },
+     {
+      "id": 186986,
+      "name": "ffxvi.exe"
+     }
+    ],
+    "first_release_date": 1687392000,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 366392,
+      "company": {
+       "id": 45304,
+       "name": "Square Enix Creative Business Unit I"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 366388,
+      "company": {
+       "id": 17457,
+       "name": "Flame Hearts"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 366389,
+      "company": {
+       "id": 26,
+       "name": "Square Enix"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 366390,
+      "company": {
+       "id": 38128,
+       "name": "Square Enix Creative Business Unit III"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 366391,
+      "company": {
+       "id": 852,
+       "name": "PlatinumGames"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 366393,
+      "company": {
+       "id": 54647,
+       "name": "Square Enix Creative Studio 3"
+      },
+      "developer": false,
+      "publisher": false
+     }
+    ],
+    "name": "Final Fantasy XVI",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     }
+    ],
+    "url": "https://www.igdb.com/games/final-fantasy-xvi"
+   }
   },
   {
    "id": "NPWR37315_00",
@@ -7009,7 +8064,21 @@
   {
    "id": "NPWR00501_00",
    "name": "Wolverine Trophies",
-   "status": "unmatched"
+   "status": "ambiguous",
+   "candidates": [
+    {
+     "id": 573,
+     "name": "X-Men Origins: Wolverine"
+    },
+    {
+     "id": 209931,
+     "name": "X-Men Origins: Wolverine"
+    },
+    {
+     "id": 200898,
+     "name": "X-Men Origins: Wolverine"
+    }
+   ]
   },
   {
    "id": "NPWR04784_00",
@@ -7131,17 +8200,121 @@
   {
    "id": "NPWR24322_00",
    "name": "Hades",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 113112,
-     "name": "Hades"
-    },
-    {
-     "id": 80529,
-     "name": "Hades"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 113112,
+    "alternative_names": [
+     {
+      "id": 186710,
+      "name": "Hades.exe"
+     }
+    ],
+    "first_release_date": 1600300800,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 258983,
+      "company": {
+       "id": 928,
+       "name": "Supergiant Games"
+      },
+      "developer": true,
+      "publisher": true
+     },
+     {
+      "id": 258984,
+      "company": {
+       "id": 27224,
+       "name": "Netflix"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 265600,
+      "company": {
+       "id": 9691,
+       "name": "Secret 6"
+      },
+      "developer": false,
+      "publisher": false
+     }
+    ],
+    "name": "Hades",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 31,
+      "name": "Drama"
+     }
+    ],
+    "url": "https://www.igdb.com/games/hades--1"
+   }
   },
   {
    "id": "NPWR10267_00",
@@ -7343,21 +8516,113 @@
   {
    "id": "NPWR04936_00",
    "name": "Destiny",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 1939,
-     "name": "Destiny"
-    },
-    {
-     "id": 100186,
-     "name": "Destiny"
-    },
-    {
-     "id": 181550,
-     "name": "Destiny"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 1939,
+    "alternative_names": [
+     {
+      "id": 61955,
+      "name": "Tiger"
+     },
+     {
+      "id": 61956,
+      "name": "Destiny The Game"
+     }
+    ],
+    "first_release_date": 1410220800,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     },
+     {
+      "id": 5,
+      "name": "Massively Multiplayer Online (MMO)"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 17796,
+      "company": {
+       "id": 66,
+       "name": "Activision"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 17797,
+      "company": {
+       "id": 1702,
+       "name": "ND Games"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 17795,
+      "company": {
+       "id": 620,
+       "name": "Bungie"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "Destiny",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 39,
+      "name": "Warfare"
+     }
+    ],
+    "url": "https://www.igdb.com/games/destiny"
+   }
   },
   {
    "id": "NPWR09799_00",
@@ -8542,25 +9807,129 @@
   {
    "id": "NPWR12518_00",
    "name": "God of War",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 19560,
-     "name": "God of War"
-    },
-    {
-     "id": 117883,
-     "name": "God of War"
-    },
-    {
-     "id": 273174,
-     "name": "God of War"
-    },
-    {
-     "id": 549,
-     "name": "God of War"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 19560,
+    "alternative_names": [
+     {
+      "id": 78548,
+      "name": "GOW"
+     },
+     {
+      "id": 6681,
+      "name": "God of War: New Omega"
+     },
+     {
+      "id": 6680,
+      "name": "God of War 4"
+     },
+     {
+      "id": 30761,
+      "name": "Deus da Guerra"
+     },
+     {
+      "id": 37967,
+      "name": "God of War IV"
+     },
+     {
+      "id": 37968,
+      "name": "GoW 4"
+     },
+     {
+      "id": 85870,
+      "name": "갓 오브 워"
+     },
+     {
+      "id": 175720,
+      "name": "战神4"
+     },
+     {
+      "id": 188537,
+      "name": "GoW.exe"
+     }
+    ],
+    "first_release_date": 1524182400,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 36378,
+      "company": {
+       "id": 10100,
+       "name": "Sony Interactive Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 38707,
+      "company": {
+       "id": 4357,
+       "name": "Santa Monica Studio"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 154522,
+      "company": {
+       "id": 38814,
+       "name": "Jetpack Interactive"
+      },
+      "developer": false,
+      "publisher": false
+     }
+    ],
+    "name": "God of War",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 22,
+      "name": "Historical"
+     }
+    ],
+    "url": "https://www.igdb.com/games/god-of-war--1"
+   }
   },
   {
    "id": "NPWR11424_00",
@@ -8752,17 +10121,107 @@
   {
    "id": "NPWR21073_00",
    "name": "Cuphead",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 9061,
-     "name": "Cuphead"
-    },
-    {
-     "id": 237497,
-     "name": "Cuphead"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 9061,
+    "alternative_names": [
+     {
+      "id": 154582,
+      "name": "茶杯头"
+     },
+     {
+      "id": 202128,
+      "name": "Cuphead.exe"
+     }
+    ],
+    "first_release_date": 1506643200,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 8,
+      "name": "Platform"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     },
+     {
+      "id": 33,
+      "name": "Arcade"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 133713,
+      "company": {
+       "id": 4796,
+       "name": "Studio MDHR"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Cuphead",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 27,
+      "name": "Comedy"
+     }
+    ],
+    "url": "https://www.igdb.com/games/cuphead"
+   }
   },
   {
    "id": "NPWR20006_00",
@@ -9421,17 +10880,103 @@
   {
    "id": "NPWR11435_00",
    "name": "Assassin's Creed® II",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 127,
-     "name": "Assassin's Creed II"
-    },
-    {
-     "id": 221822,
-     "name": "Assassin's Creed II"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 221822,
+    "first_release_date": 1479168000,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 8,
+      "name": "Platform"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 302899,
+      "company": {
+       "id": 794,
+       "name": "Virtuos"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 302900,
+      "company": {
+       "id": 38,
+       "name": "Ubisoft Montreal"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 302901,
+      "company": {
+       "id": 104,
+       "name": "Ubisoft Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     }
+    ],
+    "name": "Assassin's Creed II",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 22,
+      "name": "Historical"
+     },
+     {
+      "id": 23,
+      "name": "Stealth"
+     },
+     {
+      "id": 33,
+      "name": "Sandbox"
+     },
+     {
+      "id": 38,
+      "name": "Open world"
+     }
+    ],
+    "url": "https://www.igdb.com/games/assassins-creed-ii"
+   }
   },
   {
    "id": "NPWR10876_00",
@@ -12084,17 +13629,87 @@
   {
    "id": "NPWR13363_00",
    "name": "Pyre",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 18822,
-     "name": "Pyre"
-    },
-    {
-     "id": 139880,
-     "name": "\\\\\\//\\\\/\\\\\\///"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 18822,
+    "alternative_names": [
+     {
+      "id": 271051,
+      "name": "Pyre.exe"
+     }
+    ],
+    "first_release_date": 1500940800,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     },
+     {
+      "id": 34,
+      "name": "Visual Novel"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 96622,
+      "company": {
+       "id": 928,
+       "name": "Supergiant Games"
+      },
+      "developer": true,
+      "publisher": true
+     }
+    ],
+    "name": "Pyre",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     }
+    ],
+    "url": "https://www.igdb.com/games/pyre"
+   }
   },
   {
    "id": "NPWR17628_00",
@@ -12331,7 +13946,112 @@
   {
    "id": "NPWR21468_00",
    "name": "Legendary Edition: Mass Effect 3",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 140839,
+    "alternative_names": [
+     {
+      "id": 54120,
+      "name": "Mass Effect : Edition Légendaire"
+     },
+     {
+      "id": 51979,
+      "name": "Mass Effect: Legendary Edition"
+     }
+    ],
+    "first_release_date": 1620950400,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 15,
+      "name": "Strategy"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 112504,
+      "company": {
+       "id": 1,
+       "name": "Electronic Arts"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 112502,
+      "company": {
+       "id": 2,
+       "name": "BioWare"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 31,
+      "name": "Drama"
+     },
+     {
+      "id": 38,
+      "name": "Open world"
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+   }
   },
   {
    "id": "NPWR21469_00",
@@ -12446,12 +14166,222 @@
   {
    "id": "NPWR21467_00",
    "name": "Legendary Edition: Mass Effect 2",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 140839,
+    "alternative_names": [
+     {
+      "id": 54120,
+      "name": "Mass Effect : Edition Légendaire"
+     },
+     {
+      "id": 51979,
+      "name": "Mass Effect: Legendary Edition"
+     }
+    ],
+    "first_release_date": 1620950400,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 15,
+      "name": "Strategy"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 112504,
+      "company": {
+       "id": 1,
+       "name": "Electronic Arts"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 112502,
+      "company": {
+       "id": 2,
+       "name": "BioWare"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 31,
+      "name": "Drama"
+     },
+     {
+      "id": 38,
+      "name": "Open world"
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+   }
   },
   {
    "id": "NPWR20850_00",
    "name": "Legendary Edition: Mass Effect",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 140839,
+    "alternative_names": [
+     {
+      "id": 54120,
+      "name": "Mass Effect : Edition Légendaire"
+     },
+     {
+      "id": 51979,
+      "name": "Mass Effect: Legendary Edition"
+     }
+    ],
+    "first_release_date": 1620950400,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     }
+    ],
+    "genres": [
+     {
+      "id": 5,
+      "name": "Shooter"
+     },
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 15,
+      "name": "Strategy"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 112504,
+      "company": {
+       "id": 1,
+       "name": "Electronic Arts"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 112502,
+      "company": {
+       "id": 2,
+       "name": "BioWare"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     },
+     {
+      "id": 31,
+      "name": "Drama"
+     },
+     {
+      "id": 38,
+      "name": "Open world"
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition"
+   }
   },
   {
    "id": "NPWR07897_00",
@@ -12558,17 +14488,101 @@
   {
    "id": "NPWR20277_00",
    "name": "Demon's Souls",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 134606,
-     "name": "Demon's Souls"
-    },
-    {
-     "id": 5619,
-     "name": "Demon's Souls"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 134606,
+    "alternative_names": [
+     {
+      "id": 281302,
+      "name": "Demon's Souls Remake"
+     }
+    ],
+    "first_release_date": 1605139200,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     },
+     {
+      "id": 2,
+      "name": "Multiplayer"
+     },
+     {
+      "id": 3,
+      "name": "Co-operative"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 101733,
+      "company": {
+       "id": 1030,
+       "name": "Bluepoint Games"
+      },
+      "developer": true,
+      "publisher": false
+     },
+     {
+      "id": 101734,
+      "company": {
+       "id": 10692,
+       "name": "SIE Japan Studio"
+      },
+      "developer": false,
+      "publisher": false
+     },
+     {
+      "id": 101735,
+      "company": {
+       "id": 10100,
+       "name": "Sony Interactive Entertainment"
+      },
+      "developer": false,
+      "publisher": true
+     }
+    ],
+    "name": "Demon's Souls",
+    "platforms": [
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 19,
+      "name": "Horror"
+     },
+     {
+      "id": 43,
+      "name": "Mystery"
+     }
+    ],
+    "url": "https://www.igdb.com/games/demons-souls"
+   }
   },
   {
    "id": "NPWR19152_00",
@@ -12696,17 +14710,121 @@
   {
    "id": "NPWR23774_00",
    "name": "Hades",
-   "status": "ambiguous",
-   "candidates": [
-    {
-     "id": 113112,
-     "name": "Hades"
-    },
-    {
-     "id": 80529,
-     "name": "Hades"
-    }
-   ]
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 113112,
+    "alternative_names": [
+     {
+      "id": 186710,
+      "name": "Hades.exe"
+     }
+    ],
+    "first_release_date": 1600300800,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 12,
+      "name": "Role-playing (RPG)"
+     },
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     },
+     {
+      "id": 32,
+      "name": "Indie"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 258983,
+      "company": {
+       "id": 928,
+       "name": "Supergiant Games"
+      },
+      "developer": true,
+      "publisher": true
+     },
+     {
+      "id": 258984,
+      "company": {
+       "id": 27224,
+       "name": "Netflix"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 265600,
+      "company": {
+       "id": 9691,
+       "name": "Secret 6"
+      },
+      "developer": false,
+      "publisher": false
+     }
+    ],
+    "name": "Hades",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 17,
+      "name": "Fantasy"
+     },
+     {
+      "id": 31,
+      "name": "Drama"
+     }
+    ],
+    "url": "https://www.igdb.com/games/hades--1"
+   }
   },
   {
    "id": "NPWR09525_00",
