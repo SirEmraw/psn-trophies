@@ -319,7 +319,9 @@
       "platform": "PS5",
       "first_trophy": "2023-01-19",
       "earliest_release": "2023-01-20",
-      "status": "review_required"
+      "status": "consistent_external_release_date",
+      "external_release": "2023-01-19",
+      "source": "https://store.playstation.com/nl-nl/product/EP0102-PPSA08035_00-FULLGAME000000EU"
     },
     {
       "id": "NPWR19955_00",
