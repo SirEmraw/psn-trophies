@@ -29,12 +29,29 @@ for g in games:
     if prev and prev.get("status")=="matched":
         out.append(prev)
         continue
-    name=g["name"].strip().replace("™","").replace("®","")
+    aliases = {"Vampire Crawlers":"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors", "Vampire Survivors Additional":"Vampire Survivors", "Tom Clancy’s The Division®2":"Tom Clancy's The Division 2", "Wolverine Trophies":"X-Men Origins: Wolverine", "Legendary Edition: Mass Effect 3":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect 2":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect":"Mass Effect Legendary Edition"}
+    name=aliases.get(g["name"],g["name"]).strip().replace("™","").replace("®","")
+    overrides={"NPWR42963_00":186725,"NPWR44200_00":186725,"NPWR44496_00":186725,"NPWR45406_00":250630,"NPWR19955_00":31551,"NPWR12518_00":19560,"NPWR13363_00":18822,"NPWR20277_00":134606}
+    override=overrides.get(g["id"])
     entry={"id":g["id"],"name":g["name"],"status":"unmatched"}
     try:
         query="search "+json.dumps(name,ensure_ascii=False)+"; fields name,alternative_names.name,genres.name,themes.name,game_modes.name,platforms.name,first_release_date,involved_companies.company.name,involved_companies.developer,involved_companies.publisher,url; limit 50;"
+        if override:
+            query=query[query.index("fields "):].replace("limit 50;",f"where id = {override}; limit 1;")
         results=request("https://api.igdb.com/v4/games",query.encode(),headers)
         matches=[x for x in results if norm(x["name"])==norm(name) or any(norm(a["name"])==norm(name) for a in x.get("alternative_names",[]))]
+        if override:
+            matches=[x for x in results if x["id"]==override]
+        if len(matches)>1:
+            platforms={"PS4":"PlayStation 4","PS5":"PlayStation 5","PS3":"PlayStation 3","PS_VITA":"PlayStation Vita"}
+            wanted={platforms[p.strip()] for p in (g.get("platform") or "").split(",") if p.strip() in platforms}
+            compatible=[x for x in matches if wanted.intersection(p["name"] for p in x.get("platforms",[]))]
+            if compatible:
+                matches=compatible
+        if len(matches)>1:
+            exact=[x for x in matches if norm(x["name"])==norm(name)]
+            if exact:
+                matches=exact
         if len(matches)==1:
             entry.update(status="matched",source="IGDB",metadata=matches[0])
         elif len(matches)>1:
