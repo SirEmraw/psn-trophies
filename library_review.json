@@ -17,7 +17,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR57003_00",
@@ -33,7 +34,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR54095_00",
@@ -64,7 +66,8 @@
           "Ballbylon Falls Again"
         ],
         "external_npwr_verified": false
-      }
+      },
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR51491_00",
@@ -80,7 +83,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR22810_00",
@@ -96,7 +100,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR42963_00",
@@ -112,7 +117,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR59398_00",
@@ -128,7 +134,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR45420_00",
@@ -144,7 +151,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR13822_00",
@@ -166,7 +174,8 @@
         "npwr": "NPWR13822_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR45406_00",
@@ -182,7 +191,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR53023_00",
@@ -198,7 +208,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR45823_00",
@@ -214,7 +225,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR07862_00",
@@ -236,7 +248,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR32668_00",
@@ -259,7 +272,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR36526_00",
@@ -275,7 +289,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR50656_00",
@@ -291,7 +306,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR38107_00",
@@ -314,7 +330,8 @@
         "retail_sku_verified": false,
         "source_checked_live": true
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR50148_00",
@@ -330,7 +347,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR50710_00",
@@ -346,7 +364,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "high"
+      "active_review_priority": "high",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR11830_00",
@@ -368,7 +387,8 @@
         "npwr": "NPWR11830_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR14318_00",
@@ -390,7 +410,8 @@
         "npwr": "NPWR14318_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR40447_00",
@@ -406,7 +427,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR53014_00",
@@ -422,7 +444,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR46863_00",
@@ -438,7 +461,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR06140_00",
@@ -460,7 +484,8 @@
         "npwr": "NPWR06140_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR21564_00",
@@ -476,7 +501,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR45399_00",
@@ -492,7 +518,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR44496_00",
@@ -508,7 +535,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR14598_00",
@@ -530,7 +558,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR52059_00",
@@ -546,7 +575,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR44200_00",
@@ -562,7 +592,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR25220_00",
@@ -578,7 +609,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR50668_00",
@@ -594,7 +626,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR32108_00",
@@ -610,7 +643,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "high"
+      "active_review_priority": "high",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR15895_00",
@@ -632,7 +666,8 @@
         "npwr": "NPWR15895_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR35316_00",
@@ -648,7 +683,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR44031_00",
@@ -664,7 +700,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR25668_00",
@@ -680,7 +717,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR21904_00",
@@ -696,7 +734,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR29948_00",
@@ -712,7 +751,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR19955_00",
@@ -728,7 +768,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR37315_00",
@@ -744,7 +785,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR11521_00",
@@ -766,7 +808,8 @@
         "npwr": "NPWR11521_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR39144_00",
@@ -782,7 +825,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR29107_00",
@@ -798,7 +842,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR25347_00",
@@ -814,7 +859,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR29738_00",
@@ -830,7 +876,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR42066_00",
@@ -846,7 +893,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR21360_00",
@@ -862,7 +910,8 @@
       "stored_grade_evidence_consistent": true,
       "review_group": "user_confirmed",
       "edition_status": "user_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "user_confirmation"
     },
     {
       "id": "NPWR28289_00",
@@ -878,7 +927,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR36088_00",
@@ -894,7 +944,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR21563_00",
@@ -910,7 +961,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR22392_00",
@@ -926,7 +978,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR26504_00",
@@ -942,7 +995,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR22372_00",
@@ -958,7 +1012,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR28640_00",
@@ -974,7 +1029,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR20652_00",
@@ -990,7 +1046,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR15468_00",
@@ -1012,7 +1069,8 @@
         "npwr": "NPWR15468_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR08609_00",
@@ -1034,7 +1092,8 @@
         "npwr": "NPWR08609_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR14900_00",
@@ -1056,7 +1115,8 @@
         "npwr": "NPWR14900_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR42475_00",
@@ -1072,7 +1132,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR22798_00",
@@ -1088,7 +1149,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR36570_00",
@@ -1104,7 +1166,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "high"
+      "active_review_priority": "high",
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR24695_00",
@@ -1120,7 +1183,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR31904_00",
@@ -1136,7 +1200,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR06540_00",
@@ -1158,7 +1223,8 @@
         "npwr": "NPWR06540_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR34392_00",
@@ -1174,7 +1240,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR41950_00",
@@ -1190,7 +1257,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR37983_00",
@@ -1206,7 +1274,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR27969_00",
@@ -1222,7 +1291,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR26589_00",
@@ -1244,7 +1314,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR23705_00",
@@ -1260,7 +1331,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR27198_00",
@@ -1276,7 +1348,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR00501_00",
@@ -1300,7 +1373,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR04784_00",
@@ -1329,7 +1403,8 @@
         "grade_counts_match": true,
         "actual_played_platform_unknown": true
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR14624_00",
@@ -1351,7 +1426,8 @@
         "npwr": "NPWR14624_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR24322_00",
@@ -1367,7 +1443,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR10267_00",
@@ -1389,7 +1466,8 @@
         "npwr": "NPWR10267_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR09801_00",
@@ -1411,7 +1489,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR04936_00",
@@ -1433,7 +1512,8 @@
         "npwr": "NPWR04936_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR09799_00",
@@ -1455,7 +1535,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR09798_00",
@@ -1477,7 +1558,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR05974_00",
@@ -1499,7 +1581,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR21361_00",
@@ -1515,7 +1598,8 @@
       "stored_grade_evidence_consistent": true,
       "review_group": "user_confirmed",
       "edition_status": "user_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "user_confirmation"
     },
     {
       "id": "NPWR26529_00",
@@ -1537,7 +1621,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR22563_00",
@@ -1559,7 +1644,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR15240_00",
@@ -1582,7 +1668,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": "normal"
+      "active_review_priority": "normal",
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR11631_00",
@@ -1604,7 +1691,8 @@
         "npwr": "NPWR11631_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR22028_00",
@@ -1626,7 +1714,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR10600_00",
@@ -1648,7 +1737,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR10785_00",
@@ -1670,7 +1760,8 @@
         "npwr": "NPWR10785_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR12518_00",
@@ -1692,7 +1783,8 @@
         "npwr": "NPWR12518_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR11424_00",
@@ -1714,7 +1806,8 @@
         "npwr": "NPWR11424_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR21073_00",
@@ -1736,7 +1829,8 @@
         "npwr": "NPWR21073_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR20006_00",
@@ -1752,7 +1846,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR22721_00",
@@ -1768,7 +1863,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR13712_00",
@@ -1790,7 +1886,8 @@
         "npwr": "NPWR13712_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR15943_00",
@@ -1812,7 +1909,8 @@
         "npwr": "NPWR15943_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR27755_00",
@@ -1835,7 +1933,8 @@
         "retail_sku_verified": false,
         "source_checked_live": true
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR22499_00",
@@ -1851,7 +1950,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR11435_00",
@@ -1874,7 +1974,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR10876_00",
@@ -1896,7 +1997,8 @@
         "npwr": "NPWR10876_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR08983_00",
@@ -1918,7 +2020,8 @@
         "npwr": "NPWR08983_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR25067_00",
@@ -1934,7 +2037,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR07895_00",
@@ -1956,7 +2060,8 @@
         "npwr": "NPWR07895_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR27620_00",
@@ -1972,7 +2077,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR20919_00",
@@ -1988,7 +2094,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR16758_00",
@@ -2010,7 +2117,8 @@
         "npwr": "NPWR16758_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR05818_00",
@@ -2032,7 +2140,8 @@
         "npwr": "NPWR05818_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR21586_00",
@@ -2048,7 +2157,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR10696_00",
@@ -2070,7 +2180,8 @@
         "npwr": "NPWR10696_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR12128_00",
@@ -2092,7 +2203,8 @@
         "npwr": "NPWR12128_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR26567_00",
@@ -2108,7 +2220,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR20004_00",
@@ -2124,7 +2237,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR03852_00",
@@ -2154,7 +2268,8 @@
         "additional_source": "https://psntrophyleaders.com/game/view/dragons-crown-ps4-ps3-psvita",
         "actual_played_platform_unknown": true
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR11056_00",
@@ -2176,7 +2291,8 @@
         "npwr": "NPWR11056_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR21575_00",
@@ -2192,7 +2308,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR11262_00",
@@ -2214,7 +2331,8 @@
         "npwr": "NPWR11262_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR06616_00",
@@ -2236,7 +2354,8 @@
         "npwr": "NPWR06616_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR20842_00",
@@ -2252,7 +2371,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR12877_00",
@@ -2275,7 +2395,8 @@
         "retail_sku_verified": false,
         "source_checked_live": true
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR21859_00",
@@ -2297,7 +2418,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR21870_00",
@@ -2313,7 +2435,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR13363_00",
@@ -2335,7 +2458,8 @@
         "npwr": "NPWR13363_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR17628_00",
@@ -2357,7 +2481,8 @@
         "npwr": "NPWR17628_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR07240_00",
@@ -2379,7 +2504,8 @@
         "npwr": "NPWR07240_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR21468_00",
@@ -2403,7 +2529,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR21469_00",
@@ -2427,7 +2554,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR21467_00",
@@ -2451,7 +2579,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR20850_00",
@@ -2475,7 +2604,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR07897_00",
@@ -2497,7 +2627,8 @@
         "npwr": "NPWR07897_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR20277_00",
@@ -2520,7 +2651,8 @@
         "retail_sku_verified": false,
         "source_checked_live": true
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR19152_00",
@@ -2543,7 +2675,8 @@
         "external_npwr_verified": false,
         "retail_sku_verified": false
       },
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "requires_live_source_revalidation"
     },
     {
       "id": "NPWR23774_00",
@@ -2559,7 +2692,8 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     },
     {
       "id": "NPWR09525_00",
@@ -2581,7 +2715,8 @@
         "npwr": "NPWR09525_00",
         "platform_independently_verified": false,
         "exact_edition_confirmed": false
-      }
+      },
+      "source_verification_status": "catalogue_identity_only"
     },
     {
       "id": "NPWR22506_00",
@@ -2597,9 +2732,10 @@
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
       "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "active_review_priority": null,
+      "source_verification_status": "no_independent_evidence"
     }
   ],
   "active_review_note": "PSNProfiles search for Ball x Pit, Dragon's Dogma 2 and Lies of P returned no results; no external confirmation added.",
-  "review_policy": "NPWR/title corroboration is identity evidence only. Publisher URLs from previous rounds are not revalidated in this batch. Exact retail SKU cannot be inferred from shared trophy lists."
+  "review_policy": "Exact edition confirmation requires user confirmation or independently inspected edition-specific evidence. Previously recorded publisher and trophy URLs are leads pending live revalidation, not verified evidence. Shared trophy lists cannot establish played console or retail SKU."
 }
