@@ -106,5 +106,17 @@ os.replace(path+".tmp",path)
 if review:
     with open("edition_candidates.json","w",encoding="utf-8") as f:
         json.dump(review,f,ensure_ascii=False,indent=1)
-if errors:
+# Validate every trophy identity and platform on every run.
+platform_names={"PS4":"PlayStation 4","PS5":"PlayStation 5","PS3":"PlayStation 3","PS_VITA":"PlayStation Vita","PSPC":"PC (Microsoft Windows)"}
+by_id={e["id"]:e for e in out}
+audit=[]
+for g in games:
+    e=by_id.get(g["id"],{})
+    m=e.get("metadata",{})
+    missing=[p.strip() for p in g["platform"].split(",") if platform_names.get(p.strip()) not in {x["name"] for x in m.get("platforms",[])} and p.strip() not in e.get("platform_igdb_ids",{})]
+    ok=e.get("status")=="matched" and not missing
+    audit.append({"id":g["id"],"name":g["name"],"platform":g["platform"],"igdb_id":m.get("id"),"igdb_name":m.get("name"),"platform_coverage":ok,"missing_platforms":missing,"title_match":norm(g["name"])==norm(m.get("name","")),"metadata_scope":e.get("metadata_scope","game"),"review_status":"technically_screened_not_independently_verified" if ok else "review_required"})
+with open("metadata_audit.json","w",encoding="utf-8") as f:
+    json.dump({"count":len(audit),"full_platform_coverage":sum(x["platform_coverage"] for x in audit),"games":audit},f,ensure_ascii=False,indent=2)
+if errors or len(by_id)!=len(games) or not all(x["platform_coverage"] for x in audit):
     raise SystemExit(2)
