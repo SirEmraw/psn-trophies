@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:35:50.596214+00:00",
+ "generated_at": "2026-11-29T13:37:04.970807+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -19266,6 +19266,51 @@
      68283
     ],
     "game_type": 0
+   },
+   "metadata_scope": "shared_platform_trophy_list",
+   "platform_igdb_ids": {
+    "PS3": 3002,
+    "PS_VITA": 3002,
+    "PS4": 68283
+   },
+   "platform_metadata": {
+    "PS4": {
+     "id": 68283,
+     "name": "Dragon's Crown Pro",
+     "platforms": [
+      {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     ],
+     "release_dates": [
+      {
+       "id": 146816,
+       "date": 1526342400,
+       "platform": {
+        "id": 48,
+        "name": "PlayStation 4"
+       }
+      },
+      {
+       "id": 122872,
+       "date": 1518048000,
+       "platform": {
+        "id": 48,
+        "name": "PlayStation 4"
+       }
+      },
+      {
+       "id": 146814,
+       "date": 1526342400,
+       "platform": {
+        "id": 48,
+        "name": "PlayStation 4"
+       }
+      }
+     ],
+     "url": "https://www.igdb.com/games/dragons-crown-pro"
+    }
    }
   },
   {
