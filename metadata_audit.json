@@ -1,5 +1,4 @@
 {
-  "metadata_generated_at": "2026-11-29T13:37:04.970807+00:00",
   "count": 136,
   "full_platform_coverage": 136,
   "games": [
@@ -10,6 +9,7 @@
       "igdb_id": 52189,
       "igdb_name": "Grand Theft Auto VI",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -21,6 +21,7 @@
       "igdb_id": 376145,
       "igdb_name": "Warhammer Survivors",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -32,6 +33,7 @@
       "igdb_id": 346035,
       "igdb_name": "Ball x Pit",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -43,6 +45,7 @@
       "igdb_id": 377236,
       "igdb_name": "BlazBlue: Entropy Effect X",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -54,6 +57,7 @@
       "igdb_id": 125165,
       "igdb_name": "Diablo IV",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -65,6 +69,7 @@
       "igdb_id": 186725,
       "igdb_name": "Vampire Survivors",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -76,6 +81,7 @@
       "igdb_id": 228525,
       "igdb_name": "Hades II",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -87,6 +93,7 @@
       "igdb_id": 224692,
       "igdb_name": "Yet Another Zombie Survivors",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -98,6 +105,7 @@
       "igdb_id": 103054,
       "igdb_name": "Assassin's Creed Odyssey",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -109,6 +117,7 @@
       "igdb_id": 250630,
       "igdb_name": "Marathon",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -120,6 +129,7 @@
       "igdb_id": 378229,
       "igdb_name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -131,6 +141,7 @@
       "igdb_id": 96437,
       "igdb_name": "Starfield",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -142,6 +153,7 @@
       "igdb_id": 1011,
       "igdb_name": "Borderlands 2",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -153,6 +165,7 @@
       "igdb_id": 234702,
       "igdb_name": "Persona 4 Golden",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -164,6 +177,7 @@
       "igdb_id": 214530,
       "igdb_name": "Disgaea 7: Vows of the Virtueless",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -175,6 +189,7 @@
       "igdb_id": 317407,
       "igdb_name": "Battlefield 6",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -186,6 +201,7 @@
       "igdb_id": 287848,
       "igdb_name": "Monster Hunter Stories",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -197,6 +213,7 @@
       "igdb_id": 216882,
       "igdb_name": "Keeper's Toll",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -208,6 +225,7 @@
       "igdb_id": 347123,
       "igdb_name": "Nioh 3",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -219,6 +237,7 @@
       "igdb_id": 13561,
       "igdb_name": "Digimon World: Next Order",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -230,6 +249,7 @@
       "igdb_id": 28168,
       "igdb_name": "Code Vein",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -241,6 +261,7 @@
       "igdb_id": 180876,
       "igdb_name": "Astral Ascent",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -252,6 +273,7 @@
       "igdb_id": 235846,
       "igdb_name": "Halls of Torment",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -263,6 +285,7 @@
       "igdb_id": 331203,
       "igdb_name": "Warriors: Abyss",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -274,6 +297,7 @@
       "igdb_id": 6707,
       "igdb_name": "Tales from the Borderlands",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -285,6 +309,7 @@
       "igdb_id": 314246,
       "igdb_name": "Borderlands 4",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -296,6 +321,7 @@
       "igdb_id": 317317,
       "igdb_name": "Like a Dragon: Pirate Yakuza in Hawaii",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -307,6 +333,7 @@
       "igdb_id": 186725,
       "igdb_name": "Vampire Survivors",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -318,6 +345,7 @@
       "igdb_id": 21758,
       "igdb_name": "Borderlands: Game of the Year Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -329,6 +357,7 @@
       "igdb_id": 334239,
       "igdb_name": "Absolum",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -340,6 +369,7 @@
       "igdb_id": 186725,
       "igdb_name": "Vampire Survivors",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -351,6 +381,7 @@
       "igdb_id": 185252,
       "igdb_name": "Warhammer 40,000: Space Marine II",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -362,6 +393,7 @@
       "igdb_id": 296843,
       "igdb_name": "The Rogue Prince of Persia",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -373,6 +405,7 @@
       "igdb_id": 115060,
       "igdb_name": "Dragon's Dogma II",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -384,7 +417,8 @@
       "igdb_id": 90099,
       "igdb_name": "Tom Clancy's The Division 2",
       "platform_coverage": true,
-      "title_match": true,
+      "missing_platforms": [],
+      "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
     },
@@ -395,6 +429,7 @@
       "igdb_id": 133236,
       "igdb_name": "Final Fantasy VII Rebirth",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -406,6 +441,7 @@
       "igdb_id": 325591,
       "igdb_name": "Elden Ring Nightreign",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -417,6 +453,7 @@
       "igdb_id": 217594,
       "igdb_name": "Rise of the Ronin",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -428,6 +465,7 @@
       "igdb_id": 228530,
       "igdb_name": "Death Stranding 2: On the Beach",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -439,6 +477,7 @@
       "igdb_id": 138950,
       "igdb_name": "Monster Hunter Rise",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -450,6 +489,7 @@
       "igdb_id": 31551,
       "igdb_name": "Final Fantasy XVI",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -461,6 +501,7 @@
       "igdb_id": 55916,
       "igdb_name": "Punch Club 2: Fast Forward",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -472,6 +513,7 @@
       "igdb_id": 15931,
       "igdb_name": "Punch Club",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -483,6 +525,7 @@
       "igdb_id": 305152,
       "igdb_name": "Clair Obscur: Expedition 33",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -494,6 +537,7 @@
       "igdb_id": 139090,
       "igdb_name": "Inscryption",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -505,6 +549,7 @@
       "igdb_id": 26602,
       "igdb_name": "Metaphor: ReFantazio",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -516,6 +561,7 @@
       "igdb_id": 279661,
       "igdb_name": "Monster Hunter Wilds",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -527,6 +573,7 @@
       "igdb_id": 251833,
       "igdb_name": "Balatro",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -538,6 +585,7 @@
       "igdb_id": 143350,
       "igdb_name": "Nioh 2 Remastered: The Complete Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -549,6 +597,7 @@
       "igdb_id": 159029,
       "igdb_name": "XDefiant",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -560,6 +609,7 @@
       "igdb_id": 119171,
       "igdb_name": "Baldur's Gate III",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -571,6 +621,7 @@
       "igdb_id": 152061,
       "igdb_name": "Tiny Tina's Wonderlands",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -582,6 +633,7 @@
       "igdb_id": 112875,
       "igdb_name": "God of War Ragnarök",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -593,6 +645,7 @@
       "igdb_id": 68353,
       "igdb_name": "Unicorn Overlord",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -604,6 +657,7 @@
       "igdb_id": 119270,
       "igdb_name": "Tales of Arise",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -615,6 +669,7 @@
       "igdb_id": 228535,
       "igdb_name": "Remnant II",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -626,6 +681,7 @@
       "igdb_id": 250616,
       "igdb_name": "Helldivers 2",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -637,6 +693,7 @@
       "igdb_id": 36198,
       "igdb_name": "Children of Morta",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -648,6 +705,7 @@
       "igdb_id": 1983,
       "igdb_name": "Bastion",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -659,6 +717,7 @@
       "igdb_id": 75848,
       "igdb_name": "Valkyria Chronicles 4",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -670,6 +729,7 @@
       "igdb_id": 129483,
       "igdb_name": "Monster Train",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -681,6 +741,7 @@
       "igdb_id": 165347,
       "igdb_name": "Marvel's Midnight Suns",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -692,6 +753,7 @@
       "igdb_id": 148241,
       "igdb_name": "Lies of P",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -703,6 +765,7 @@
       "igdb_id": 1877,
       "igdb_name": "Cyberpunk 2077",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -714,6 +777,7 @@
       "igdb_id": 9630,
       "igdb_name": "Fallout 4",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -725,6 +789,7 @@
       "igdb_id": 3022,
       "igdb_name": "Transistor",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -736,6 +801,7 @@
       "igdb_id": 197949,
       "igdb_name": "GrimGrimoire OnceMore",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -747,6 +813,7 @@
       "igdb_id": 203722,
       "igdb_name": "Dave the Diver",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -758,6 +825,7 @@
       "igdb_id": 217624,
       "igdb_name": "Like a Dragon Gaiden: The Man Who Erased His Name",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -769,6 +837,7 @@
       "igdb_id": 217623,
       "igdb_name": "Like a Dragon: Infinite Wealth",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -780,6 +849,7 @@
       "igdb_id": 168670,
       "igdb_name": "Uncharted: Legacy of Thieves Collection",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -791,6 +861,7 @@
       "igdb_id": 171768,
       "igdb_name": "Voice of Cards: The Isle Dragon Roars",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -802,6 +873,7 @@
       "igdb_id": 204628,
       "igdb_name": "Wo Long: Fallen Dynasty",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -813,6 +885,7 @@
       "igdb_id": 20478,
       "igdb_name": "X-Men Origins: Wolverine Uncaged Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -824,6 +897,7 @@
       "igdb_id": 15457,
       "igdb_name": "Ys: Memories of Celceta",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "shared_platform_trophy_list",
       "review_status": "technically_screened_not_independently_verified"
@@ -835,6 +909,7 @@
       "igdb_id": 68284,
       "igdb_name": "Zone of The Enders: The 2nd Runner Mars",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -846,6 +921,7 @@
       "igdb_id": 113112,
       "igdb_name": "Hades",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -857,6 +933,7 @@
       "igdb_id": 18812,
       "igdb_name": "Tales of Berseria",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -868,6 +945,7 @@
       "igdb_id": 41876,
       "igdb_name": "Uncharted 3: Drake's Deception Remastered",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -879,6 +957,7 @@
       "igdb_id": 1939,
       "igdb_name": "Destiny",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -890,6 +969,7 @@
       "igdb_id": 41877,
       "igdb_name": "Uncharted 2: Among Thieves Remastered",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -901,6 +981,7 @@
       "igdb_id": 41878,
       "igdb_name": "Uncharted: Drake's Fortune Remastered",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -912,6 +993,7 @@
       "igdb_id": 47452,
       "igdb_name": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -923,6 +1005,7 @@
       "igdb_id": 143349,
       "igdb_name": "Nioh Remastered: Complete Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -934,6 +1017,7 @@
       "igdb_id": 144776,
       "igdb_name": "Life Is Strange: Before the Storm Remastered",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -945,6 +1029,7 @@
       "igdb_id": 144775,
       "igdb_name": "Life Is Strange Remastered",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -956,6 +1041,7 @@
       "igdb_id": 113344,
       "igdb_name": "Monster Hunter: World - Iceborne",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -967,6 +1053,7 @@
       "igdb_id": 36926,
       "igdb_name": "Monster Hunter: World",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -978,6 +1065,7 @@
       "igdb_id": 144024,
       "igdb_name": "Final Fantasy VII Remake Intergrade",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -989,6 +1077,7 @@
       "igdb_id": 23215,
       "igdb_name": "Resident Evil 5 Remastered",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1000,6 +1089,7 @@
       "igdb_id": 1262,
       "igdb_name": "South Park: The Stick of Truth",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1011,6 +1101,7 @@
       "igdb_id": 19560,
       "igdb_name": "God of War",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1022,6 +1113,7 @@
       "igdb_id": 28540,
       "igdb_name": "Assassin's Creed Origins",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1033,6 +1125,7 @@
       "igdb_id": 9061,
       "igdb_name": "Cuphead",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1044,6 +1137,7 @@
       "igdb_id": 113598,
       "igdb_name": "Deathloop",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1055,6 +1149,7 @@
       "igdb_id": 113431,
       "igdb_name": "Ys IX: Monstrum Nox",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1066,6 +1161,7 @@
       "igdb_id": 27304,
       "igdb_name": "Ys VIII: Lacrimosa of Dana",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1077,6 +1173,7 @@
       "igdb_id": 89560,
       "igdb_name": "Mutant Year Zero: Road to Eden",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1088,6 +1185,7 @@
       "igdb_id": 11233,
       "igdb_name": "What Remains of Edith Finch",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1099,6 +1197,7 @@
       "igdb_id": 36550,
       "igdb_name": "Yakuza: Like a Dragon",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1110,6 +1209,7 @@
       "igdb_id": 221822,
       "igdb_name": "Assassin's Creed II",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1121,6 +1221,7 @@
       "igdb_id": 359,
       "igdb_name": "Final Fantasy XV",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1132,6 +1233,7 @@
       "igdb_id": 11208,
       "igdb_name": "NieR:Automata",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1143,6 +1245,7 @@
       "igdb_id": 119133,
       "igdb_name": "Elden Ring",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1154,6 +1257,7 @@
       "igdb_id": 1942,
       "igdb_name": "The Witcher 3: Wild Hunt",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1165,6 +1269,7 @@
       "igdb_id": 101006,
       "igdb_name": "Gran Turismo 7",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1176,6 +1281,7 @@
       "igdb_id": 101006,
       "igdb_name": "Gran Turismo 7",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1187,6 +1293,7 @@
       "igdb_id": 28337,
       "igdb_name": "13 Sentinels: Aegis Rim",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1198,6 +1305,7 @@
       "igdb_id": 7334,
       "igdb_name": "Bloodborne",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1209,6 +1317,7 @@
       "igdb_id": 152249,
       "igdb_name": "Marvel's Guardians of the Galaxy",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1220,6 +1329,7 @@
       "igdb_id": 15709,
       "igdb_name": "Odin Sphere: Leifthrasir",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1231,6 +1341,7 @@
       "igdb_id": 10239,
       "igdb_name": "Ark: Survival Evolved",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1242,6 +1353,7 @@
       "igdb_id": 180298,
       "igdb_name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1253,6 +1365,7 @@
       "igdb_id": 134584,
       "igdb_name": "Returnal",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1264,6 +1377,7 @@
       "igdb_id": 3002,
       "igdb_name": "Dragon's Crown",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "shared_platform_trophy_list",
       "review_status": "technically_screened_not_independently_verified"
@@ -1275,6 +1389,7 @@
       "igdb_id": 25657,
       "igdb_name": "Destiny 2",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1286,6 +1401,7 @@
       "igdb_id": 25657,
       "igdb_name": "Destiny 2",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1297,6 +1413,7 @@
       "igdb_id": 36950,
       "igdb_name": "Anthem",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1308,6 +1425,7 @@
       "igdb_id": 3048,
       "igdb_name": "The Order: 1886",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1319,6 +1437,7 @@
       "igdb_id": 134582,
       "igdb_name": "Ratchet & Clank: Rift Apart",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1330,6 +1449,7 @@
       "igdb_id": 11233,
       "igdb_name": "What Remains of Edith Finch",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1341,6 +1461,7 @@
       "igdb_id": 152063,
       "igdb_name": "Death Stranding: Director's Cut",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1352,6 +1473,7 @@
       "igdb_id": 165067,
       "igdb_name": "Call of Duty: Vanguard",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1363,6 +1485,7 @@
       "igdb_id": 18822,
       "igdb_name": "Pyre",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1374,6 +1497,7 @@
       "igdb_id": 40477,
       "igdb_name": "Slay the Spire",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1385,6 +1509,7 @@
       "igdb_id": 2993,
       "igdb_name": "The Wolf Among Us",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1396,6 +1521,7 @@
       "igdb_id": 140839,
       "igdb_name": "Mass Effect Legendary Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "collection",
       "review_status": "technically_screened_not_independently_verified"
@@ -1407,6 +1533,7 @@
       "igdb_id": 140839,
       "igdb_name": "Mass Effect Legendary Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "collection",
       "review_status": "technically_screened_not_independently_verified"
@@ -1418,6 +1545,7 @@
       "igdb_id": 140839,
       "igdb_name": "Mass Effect Legendary Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "collection",
       "review_status": "technically_screened_not_independently_verified"
@@ -1429,6 +1557,7 @@
       "igdb_id": 140839,
       "igdb_name": "Mass Effect Legendary Edition",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": false,
       "metadata_scope": "collection",
       "review_status": "technically_screened_not_independently_verified"
@@ -1440,6 +1569,7 @@
       "igdb_id": 11133,
       "igdb_name": "Dark Souls III",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1451,6 +1581,7 @@
       "igdb_id": 134606,
       "igdb_name": "Demon's Souls",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1462,6 +1593,7 @@
       "igdb_id": 114283,
       "igdb_name": "Persona 5 Royal",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1473,6 +1605,7 @@
       "igdb_id": 113112,
       "igdb_name": "Hades",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1484,6 +1617,7 @@
       "igdb_id": 493,
       "igdb_name": "Heavy Rain",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
@@ -1495,6 +1629,7 @@
       "igdb_id": 27316,
       "igdb_name": "A Plague Tale: Innocence",
       "platform_coverage": true,
+      "missing_platforms": [],
       "title_match": true,
       "metadata_scope": "game",
       "review_status": "technically_screened_not_independently_verified"
