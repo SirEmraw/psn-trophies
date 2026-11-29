@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - sync_trophies.py
+      - sync_guides.py
       - .github/workflows/psn-sync.yml
 
 concurrency:
@@ -36,11 +37,14 @@ jobs:
         env:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
         run: python -u sync_trophies.py
+      - name: Update guide research queue
+        if: steps.fetch.outcome == 'success'
+        run: python sync_guides.py
       - name: Save trophies.json
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add trophies.json
+          git add trophies.json guide_index.json
           if [ -f games_index.json ]; then git add games_index.json trophy_details/; fi
           if git diff --cached --quiet; then
             echo "No changes"
