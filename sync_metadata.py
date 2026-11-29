@@ -23,6 +23,7 @@ if os.path.exists(path):
     with open(path,encoding="utf-8") as f:
         old={g["id"]:g for g in json.load(f)["games"]}
 out=[]
+review=[]
 errors=0
 for g in games:
     prev=old.get(g["id"])
@@ -30,7 +31,7 @@ for g in games:
     wanted={platforms[p.strip()] for p in (g.get("platform") or "").split(",") if p.strip() in platforms}
     def compatible(x):
         return bool(wanted.intersection(p["name"] for p in x.get("platforms",[])))
-    if prev and prev.get("status")=="matched" and compatible(prev.get("metadata",{})) and (g["id"]!="NPWR22028_00" or prev["metadata"]["id"]==144024):
+    if prev and prev.get("status")=="matched" and compatible(prev.get("metadata",{})) and "release_dates" in prev["metadata"] and (g["id"]!="NPWR22028_00" or prev["metadata"]["id"]==144024):
         out.append(prev)
         continue
     aliases = {"Vampire Crawlers":"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors", "Vampire Survivors Additional":"Vampire Survivors", "Tom Clancy’s The Division®2":"Tom Clancy's The Division 2", "Wolverine Trophies":"X-Men Origins: Wolverine Uncaged Edition", "Legendary Edition: Mass Effect 3":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect 2":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect":"Mass Effect Legendary Edition"}
@@ -39,6 +40,8 @@ for g in games:
     name=edition_aliases.get((g["name"],g["platform"]),name)
     overrides={"NPWR22028_00":144024,"NPWR04784_00":15457,"NPWR42963_00":186725,"NPWR44200_00":186725,"NPWR44496_00":186725,"NPWR45406_00":250630,"NPWR19955_00":31551,"NPWR12518_00":19560,"NPWR13363_00":18822,"NPWR20277_00":134606}
     override=overrides.get(g["id"])
+    if not override and prev and prev.get("status")=="matched" and compatible(prev.get("metadata",{})):
+        override=prev["metadata"]["id"]
     entry={"id":g["id"],"name":g["name"],"status":"unmatched"}
     try:
         query="search "+json.dumps(name,ensure_ascii=False)+"; fields name,alternative_names.name,genres.name,themes.name,game_modes.name,platforms.name,first_release_date,involved_companies.company.name,involved_companies.developer,involved_companies.publisher,url,release_dates.date,release_dates.platform.name,game_type,version_parent,ports,remasters,bundles; limit 50;"
@@ -65,11 +68,23 @@ for g in games:
         errors+=1
         entry["status"]="error"
         print(type(e).__name__,flush=True)
+    if entry["status"]=="matched" and any(t in g["name"].casefold() for t in ("borderlands","diablo iii","mass effect","ys: memories","heavy rain")):
+        try:
+            q="search "+json.dumps(name,ensure_ascii=False)+"; fields name,platforms.name,game_type,version_parent,release_dates.date,release_dates.platform.name,url; limit 50;"
+            candidates=request("https://api.igdb.com/v4/games",q.encode(),headers)
+            review.append({"id":g["id"],"name":g["name"],"platform":g["platform"],"current":entry["metadata"]["id"],"candidates":[x for x in candidates if compatible(x)]})
+            time.sleep(.35)
+        except Exception as e:
+            errors+=1
+            print("Review query failed",type(e).__name__,flush=True)
     out.append(entry)
     print(g["name"],entry["status"],flush=True)
     time.sleep(.35)
 with open(path+".tmp","w",encoding="utf-8") as f:
     json.dump({"generated_at":datetime.now(timezone.utc).isoformat(),"source":"IGDB","errors":errors,"games":out},f,ensure_ascii=False,indent=1)
 os.replace(path+".tmp",path)
+if review:
+    with open("edition_candidates.json","w",encoding="utf-8") as f:
+        json.dump(review,f,ensure_ascii=False,indent=1)
 if errors:
     raise SystemExit(2)
