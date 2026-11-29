@@ -22,6 +22,7 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +40,9 @@ jobs:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
         run: python -u sync_trophies.py
       - name: Update guide research queue
+        id: guides
         if: steps.fetch.outcome == 'success'
+        continue-on-error: true
         run: python sync_guides.py
       - name: Save indexed trophy data
         run: |
@@ -51,10 +54,14 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update trophies"
-            git pull --rebase
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase || exit 1
+              if git push; then exit 0; fi
+              sleep 5
+            done
+            exit 1
           fi
 
       - name: Report incomplete synchronization
-        if: steps.fetch.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' || steps.guides.outcome == 'failure'
         run: exit 1
