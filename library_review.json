@@ -1929,7 +1929,13 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "special_release",
-      "edition_status": "technically_screened_not_definitively_confirmed"
+      "edition_status": "publisher_corroborated_platform_release",
+      "publisher_evidence": {
+        "url": "https://www.playstation.com/nl-nl/games/death-stranding-directors-cut/",
+        "finding": "Official PlayStation page distinguishes PS5 Director's Cut from original PS4 release; standard and deluxe share game identity.",
+        "external_npwr_verified": false,
+        "retail_sku_verified": false
+      }
     },
     {
       "id": "NPWR21870_00",
