@@ -5,6 +5,7 @@ on:
     paths:
       - sync_metadata.py
       - validate_editions.py
+      - refresh_external_npwr.py
       - .github/workflows/igdb-sync.yml
   schedule:
     - cron: "30 7 * * 1"
@@ -30,13 +31,15 @@ jobs:
           IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
           IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
         run: python -u sync_metadata.py
+      - name: Refresh external NPWR evidence
+        run: python refresh_external_npwr.py
       - name: Validate stored edition evidence
         run: python validate_editions.py
       - name: Save metadata
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add igdb_metadata.json metadata_audit.json edition_validation.json
+          git add igdb_metadata.json metadata_audit.json edition_validation.json external_npwr_audit.json
           if [ -f edition_candidates.json ]; then git add edition_candidates.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update IGDB metadata"
