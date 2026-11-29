@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:17:46.307116+00:00",
+ "generated_at": "2026-11-29T13:18:36.059334+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -8064,76 +8064,7 @@
   {
    "id": "NPWR00501_00",
    "name": "Wolverine Trophies",
-   "status": "matched",
-   "source": "IGDB",
-   "metadata": {
-    "id": 573,
-    "alternative_names": [
-     {
-      "id": 96054,
-      "name": "X-Men Origins Wolverine"
-     }
-    ],
-    "first_release_date": 1241136000,
-    "game_modes": [
-     {
-      "id": 1,
-      "name": "Single player"
-     }
-    ],
-    "genres": [
-     {
-      "id": 25,
-      "name": "Hack and slash/Beat 'em up"
-     },
-     {
-      "id": 31,
-      "name": "Adventure"
-     }
-    ],
-    "involved_companies": [
-     {
-      "id": 179397,
-      "company": {
-       "id": 66,
-       "name": "Activision"
-      },
-      "developer": false,
-      "publisher": true
-     },
-     {
-      "id": 179404,
-      "company": {
-       "id": 1326,
-       "name": "Amaze Entertainment"
-      },
-      "developer": true,
-      "publisher": false
-     }
-    ],
-    "name": "X-Men Origins: Wolverine",
-    "platforms": [
-     {
-      "id": 5,
-      "name": "Wii"
-     },
-     {
-      "id": 8,
-      "name": "PlayStation 2"
-     }
-    ],
-    "themes": [
-     {
-      "id": 1,
-      "name": "Action"
-     },
-     {
-      "id": 18,
-      "name": "Science fiction"
-     }
-    ],
-    "url": "https://www.igdb.com/games/x-men-origins-wolverine"
-   }
+   "status": "unmatched"
   },
   {
    "id": "NPWR04784_00",
