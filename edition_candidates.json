@@ -1,0 +1,3457 @@
+[
+ {
+  "id": "NPWR07862_00",
+  "name": "Borderlands™ 2",
+  "platform": "PS4",
+  "current": 1011,
+  "candidates": [
+   {
+    "id": 1011,
+    "name": "Borderlands 2",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 46,
+      "name": "PlayStation Vita"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182616,
+      "date": 1468972800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 147154,
+      "date": 1355875200,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 134491,
+      "date": 1401235200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 21641,
+      "date": 1348185600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 101978,
+      "date": 1348185600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 390751,
+      "date": 1590710400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 21643,
+      "date": 1401235200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 449903,
+      "date": 1395619200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 449904,
+      "date": 1427414400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 101977,
+      "date": 1347926400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 184892,
+      "date": 1427414400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 21626,
+      "date": 1347926400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21629,
+      "date": 1351123200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21630,
+      "date": 1351123200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 21631,
+      "date": 1351123200,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21644,
+      "date": 1417651200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 21636,
+      "date": 1348099200,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21640,
+      "date": 1348099200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 21637,
+      "date": 1348185600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21632,
+      "date": 1399939200,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 21638,
+      "date": 1348185600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21635,
+      "date": 1348185600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 21627,
+      "date": 1347926400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 21642,
+      "date": 1412035200,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 21634,
+      "date": 1348099200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2",
+    "game_type": 0
+   },
+   {
+    "id": 13924,
+    "name": "Borderlands 2: T.K. Baha's Bloody Harvest",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 409999,
+      "date": 1382400000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 39526,
+      "date": 1382400000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 39527,
+      "date": 1382400000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 687797,
+      "date": 1427414400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 687798,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 687799,
+      "date": 1427414400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 687796,
+      "date": 1427155200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 410000,
+      "date": 1382400000,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 409998,
+      "date": 1382400000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2-tk-bahas-bloody-harvest",
+    "game_type": 1
+   },
+   {
+    "id": 13922,
+    "name": "Borderlands 2: Sir Hammerlock's Big Game Hunt",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 334491,
+      "date": 1358208000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 334492,
+      "date": 1358208000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 387592,
+      "date": 1360627200,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 334490,
+      "date": 1358208000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 387591,
+      "date": 1412035200,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 583827,
+      "date": 1427155200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 708474,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2-sir-hammerlocks-big-game-hunt",
+    "game_type": 1
+   },
+   {
+    "id": 13921,
+    "name": "Borderlands 2: Mr. Torgue's Campaign of Carnage",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 401818,
+      "date": 1353369600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 39517,
+      "date": 1353369600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 687791,
+      "date": 1427155200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 39516,
+      "date": 1353369600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 39518,
+      "date": 1353369600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 401819,
+      "date": 1353369600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 401817,
+      "date": 1353369600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 687792,
+      "date": 1427414400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 687793,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 687794,
+      "date": 1427414400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2-mr-torgues-campaign-of-carnage",
+    "game_type": 1
+   },
+   {
+    "id": 13923,
+    "name": "Borderlands 2: Tiny Tina's Assault on Dragon Keep",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 414541,
+      "date": 1372118400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 414542,
+      "date": 1372118400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 414543,
+      "date": 1372118400,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 39523,
+      "date": 1372118400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 39524,
+      "date": 1372118400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 586764,
+      "date": 1427155200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 708476,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2-tiny-tinas-assault-on-dragon-keep",
+    "game_type": 1
+   },
+   {
+    "id": 13920,
+    "name": "Borderlands 2: Captain Scarlett and Her Pirate's Booty",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 3,
+      "name": "Linux"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 39515,
+      "date": 1350345600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 405263,
+      "date": 1350345600,
+      "platform": {
+       "id": 3,
+       "name": "Linux"
+      }
+     },
+     {
+      "id": 405261,
+      "date": 1350345600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 39514,
+      "date": 1350345600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 708473,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 405262,
+      "date": 1350345600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 585589,
+      "date": 1427155200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2-captain-scarlett-and-her-pirates-booty",
+    "game_type": 1
+   },
+   {
+    "id": 119267,
+    "name": "Borderlands 2: Commander Lilith and the Fight for Sanctuary",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 931005,
+      "date": 1560038400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 931006,
+      "date": 1560038400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 931003,
+      "date": 1560038400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 931004,
+      "date": 1604361600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 931007,
+      "date": 1560038400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-2-commander-lilith-and-the-fight-for-sanctuary",
+    "game_type": 1
+   },
+   {
+    "id": 95010,
+    "name": "Tales from the Borderlands: Episode 2 - Atlas Mugged",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182348,
+      "date": 1426723200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 182346,
+      "date": 1426636800,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 182342,
+      "date": 1426550400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 182347,
+      "date": 1426723200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 182343,
+      "date": 1426550400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182344,
+      "date": 1426550400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 182345,
+      "date": 1426636800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands-episode-2-atlas-mugged",
+    "game_type": 6
+   },
+   {
+    "id": 293719,
+    "name": "Borderlands 3: Season Pass 2",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 950022,
+      "date": 1605139200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 950023,
+      "date": 1604966400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 933356,
+      "date": 1604880000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 933357,
+      "date": 1604880000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 933358,
+      "date": 1604880000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-3-season-pass-2",
+    "game_type": 1
+   },
+   {
+    "id": 13919,
+    "name": "Borderlands: The Pre-Sequel - Claptastic Voyage",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 709067,
+      "date": 1427155200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 709068,
+      "date": 1427155200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 709069,
+      "date": 1427155200,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 709071,
+      "date": 1427155200,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 709070,
+      "date": 1427155200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-the-pre-sequel-claptastic-voyage--1",
+    "game_type": 1
+   }
+  ]
+ },
+ {
+  "id": "NPWR06140_00",
+  "name": "Tales from the Borderlands",
+  "platform": "PS3, PS4",
+  "current": 6707,
+  "candidates": [
+   {
+    "id": 6707,
+    "name": "Tales from the Borderlands",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 228900,
+      "date": 1616544000,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 23435,
+      "date": 1416873600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 416969,
+      "date": 1416873600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 23438,
+      "date": 1417564800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 23439,
+      "date": 1417564800,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 339336,
+      "date": 1616457600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 121618,
+      "date": 1416873600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 121617,
+      "date": 1426550400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 160061,
+      "date": 1418774400,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 250414,
+      "date": 1616457600,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 23433,
+      "date": 1416873600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 23434,
+      "date": 1416873600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 23437,
+      "date": 1417564800,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 160060,
+      "date": 1418256000,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 23436,
+      "date": 1416960000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands",
+    "game_type": 0
+   },
+   {
+    "id": 214139,
+    "name": "New Tales from the Borderlands",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 382225,
+      "date": 1666310400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 404287,
+      "date": 1666224000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 382226,
+      "date": 1666310400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 382228,
+      "date": 1666310400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 382229,
+      "date": 1666310400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 382230,
+      "date": 1666310400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/new-tales-from-the-borderlands",
+    "game_type": 0
+   },
+   {
+    "id": 214140,
+    "name": "New Tales from the Borderlands: Deluxe Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 382231,
+      "date": 1666310400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 382232,
+      "date": 1666310400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 382233,
+      "date": 1666310400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 382234,
+      "date": 1666310400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 382235,
+      "date": 1666310400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 382236,
+      "date": 1666310400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/new-tales-from-the-borderlands-deluxe-edition",
+    "version_parent": 214139,
+    "game_type": 0
+   },
+   {
+    "id": 95009,
+    "name": "Tales from the Borderlands: Episode 1 - Zer0 Sum",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182335,
+      "date": 1416873600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 182338,
+      "date": 1416873600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182339,
+      "date": 1416960000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 182341,
+      "date": 1417564800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182336,
+      "date": 1416873600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 182337,
+      "date": 1416873600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 182340,
+      "date": 1416960000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands-episode-1-zer0-sum",
+    "game_type": 6
+   },
+   {
+    "id": 95011,
+    "name": "Tales from the Borderlands: Episode 3 - Catch a Ride",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182354,
+      "date": 1435190400,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 182351,
+      "date": 1435017600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182353,
+      "date": 1435104000,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 182349,
+      "date": 1435017600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 182352,
+      "date": 1435104000,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 182350,
+      "date": 1435017600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 182355,
+      "date": 1435190400,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands-episode-3-catch-a-ride",
+    "game_type": 6
+   },
+   {
+    "id": 95010,
+    "name": "Tales from the Borderlands: Episode 2 - Atlas Mugged",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182348,
+      "date": 1426723200,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 182346,
+      "date": 1426636800,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 182342,
+      "date": 1426550400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 182347,
+      "date": 1426723200,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 182343,
+      "date": 1426550400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182344,
+      "date": 1426550400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 182345,
+      "date": 1426636800,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands-episode-2-atlas-mugged",
+    "game_type": 6
+   },
+   {
+    "id": 127037,
+    "name": "Tales from the Borderlands: Episode 4 - Escape Plan Bravo",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182360,
+      "date": 1439942400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 182356,
+      "date": 1439856000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 182358,
+      "date": 1439856000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 182359,
+      "date": 1439942400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 182361,
+      "date": 1440028800,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 182357,
+      "date": 1439856000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182362,
+      "date": 1440028800,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands-episode-4-escape-plan-bravo",
+    "game_type": 6
+   },
+   {
+    "id": 127038,
+    "name": "Tales from the Borderlands: Episode 5 - The Vault of the Traveler",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 34,
+      "name": "Android"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 39,
+      "name": "iOS"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 182368,
+      "date": 1445472000,
+      "platform": {
+       "id": 39,
+       "name": "iOS"
+      }
+     },
+     {
+      "id": 182369,
+      "date": 1445472000,
+      "platform": {
+       "id": 34,
+       "name": "Android"
+      }
+     },
+     {
+      "id": 182366,
+      "date": 1445385600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 182363,
+      "date": 1445299200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 182364,
+      "date": 1445299200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 182365,
+      "date": 1445299200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 182367,
+      "date": 1445385600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/tales-from-the-borderlands-episode-5-the-vault-of-the-traveler",
+    "game_type": 6
+   }
+  ]
+ },
+ {
+  "id": "NPWR21564_00",
+  "name": "Borderlands® 4",
+  "platform": "PS5",
+  "current": 314246,
+  "candidates": [
+   {
+    "id": 314246,
+    "name": "Borderlands 4",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 809854,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 800162,
+      "date": 1757548800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 800163,
+      "date": 1757548800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 800164,
+      "date": 1757548800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4",
+    "game_type": 0
+   },
+   {
+    "id": 368179,
+    "name": "Borderlands 4: Ornate Order Pack",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 804948,
+      "date": 1757548800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 804949,
+      "date": 1757548800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 804950,
+      "date": 1757548800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-ornate-order-pack",
+    "game_type": 13
+   },
+   {
+    "id": 358672,
+    "name": "Borderlands 4: Deluxe Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 780860,
+      "date": 1759449600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 800198,
+      "date": 1757548800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 800199,
+      "date": 1757548800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-deluxe-edition",
+    "version_parent": 314246,
+    "game_type": 0
+   },
+   {
+    "id": 396327,
+    "name": "Borderlands 4: Gilded Glory Pack",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 894277,
+      "date": 1760054400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 894278,
+      "date": 1760054400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 894279,
+      "date": 1760054400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-gilded-glory-pack",
+    "game_type": 13
+   },
+   {
+    "id": 358671,
+    "name": "Borderlands 4: Super Deluxe Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 800202,
+      "date": 1757548800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 800203,
+      "date": 1757548800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 780857,
+      "date": 1759449600,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-super-deluxe-edition",
+    "version_parent": 314246,
+    "game_type": 3
+   },
+   {
+    "id": 368181,
+    "name": "Borderlands 4: Firehawk's Fury Weapon Skin",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 804944,
+      "date": 1757548800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 804945,
+      "date": 1757548800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 804947,
+      "date": 1757548800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-firehawks-fury-weapon-skin",
+    "game_type": 13
+   },
+   {
+    "id": 418472,
+    "name": "Borderlands 4: Bounty Pack 4 - Murders & Acquisitions",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 969156,
+      "date": 1785369600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 969157,
+      "date": 1785369600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 969158,
+      "date": 1785369600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-bounty-pack-4-murders-and-acquisitions",
+    "game_type": 1
+   },
+   {
+    "id": 418471,
+    "name": "Borderlands 4: Bounty Pack 3 - A Zane to Kill For",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 969163,
+      "date": 1782345600,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 969164,
+      "date": 1782345600,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 969165,
+      "date": 1782345600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-bounty-pack-3-a-zane-to-kill-for",
+    "game_type": 1
+   },
+   {
+    "id": 417666,
+    "name": "Borderlands 4: Story Pack 2 - FL4K and the Last Resort",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 966774,
+      "date": 1788998400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 966775,
+      "date": 1788998400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 966776,
+      "date": 1788998400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-story-pack-2-fl4k-and-the-last-resort",
+    "game_type": 1
+   },
+   {
+    "id": 418474,
+    "name": "Borderlands 4: Bounty Pack 5 - Amara and the Vile Shadows",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 968767,
+      "date": 1788998400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 968768,
+      "date": 1788998400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 968769,
+      "date": 1788998400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-bounty-pack-5-amara-and-the-vile-shadows",
+    "game_type": 1
+   },
+   {
+    "id": 396307,
+    "name": "Borderlands 4: Bounty Pack 2 - Legend of the Stone Demon",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 894273,
+      "date": 1772064000,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 894274,
+      "date": 1772064000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 894275,
+      "date": 1772064000,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-bounty-pack-2-legend-of-the-stone-demon",
+    "game_type": 1
+   },
+   {
+    "id": 398014,
+    "name": "Borderlands 4: Bounty Pack 1 - How Rush Saved Mercenary Day",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 969152,
+      "date": 1763596800,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 969153,
+      "date": 1763596800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 969154,
+      "date": 1763596800,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
+     },
+     {
+      "id": 969155,
+      "date": 1763596800,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-bounty-pack-1-how-rush-saved-mercenary-day",
+    "game_type": 14
+   },
+   {
+    "id": 396087,
+    "name": "Borderlands 4: Story Pack 1 - Mad Ellie and the Vault of the Damned",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 893701,
+      "date": 1774483200,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 893702,
+      "date": 1774483200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 893703,
+      "date": 1774483200,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-4-story-pack-1-mad-ellie-and-the-vault-of-the-damned",
+    "game_type": 1
+   }
+  ]
+ },
+ {
+  "id": "NPWR14598_00",
+  "name": "Borderlands®: Game of the Year Edition",
+  "platform": "PS4",
+  "current": 21758,
+  "candidates": [
+   {
+    "id": 21758,
+    "name": "Borderlands: Game of the Year Edition",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     },
+     {
+      "id": 130,
+      "name": "Nintendo Switch"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 167509,
+      "date": 1554249600,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 147149,
+      "date": 1296000000,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 341680,
+      "date": 1592524800,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 167510,
+      "date": 1554249600,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 57752,
+      "date": 1286841600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 192475,
+      "date": 1590710400,
+      "platform": {
+       "id": 130,
+       "name": "Nintendo Switch"
+      }
+     },
+     {
+      "id": 455284,
+      "date": 1291334400,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 57751,
+      "date": 1286841600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 57750,
+      "date": 1286841600,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/borderlands-game-of-the-year-edition",
+    "version_parent": 498,
+    "game_type": 3
+   }
+  ]
+ },
+ {
+  "id": "NPWR04784_00",
+  "name": "Ys: Memories of Celceta",
+  "platform": "PS4, PS_VITA",
+  "current": 15457,
+  "candidates": [
+   {
+    "id": 117495,
+    "name": "Ys: Memories of Celceta",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 559048,
+      "date": 1592524800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 559051,
+      "date": 1592524800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 559049,
+      "date": 1557964800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 658309,
+      "date": 1587600000,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 658308,
+      "date": 1532476800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 559050,
+      "date": 1591660800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/ys-memories-of-celceta--1",
+    "game_type": 9
+   },
+   {
+    "id": 15457,
+    "name": "Ys: Memories of Celceta",
+    "platforms": [
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 46,
+      "name": "PlayStation Vita"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 658304,
+      "date": 1385424000,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658306,
+      "date": 1348704000,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658307,
+      "date": 1450742400,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658305,
+      "date": 1392940800,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     },
+     {
+      "id": 658303,
+      "date": 1445990400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/ys-memories-of-celceta",
+    "game_type": 0
+   },
+   {
+    "id": 42679,
+    "name": "Ys: Memories of Celceta - Silver Anniversary Edition",
+    "platforms": [
+     {
+      "id": 46,
+      "name": "PlayStation Vita"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 90058,
+      "date": 1351296000,
+      "platform": {
+       "id": 46,
+       "name": "PlayStation Vita"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/ys-memories-of-celceta-silver-anniversary-edition",
+    "version_parent": 15457,
+    "game_type": 0
+   }
+  ]
+ },
+ {
+  "id": "NPWR05974_00",
+  "name": "Diablo III: Reaper of Souls",
+  "platform": "PS4",
+  "current": 3182,
+  "candidates": [
+   {
+    "id": 3182,
+    "name": "Diablo III: Reaper of Souls",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 14,
+      "name": "Mac"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 22616,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 121871,
+      "date": 1395705600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 22609,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22606,
+      "date": 1395705600,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 22613,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 22620,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 22611,
+      "date": 1408579200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22618,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 22612,
+      "date": 1408579200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 22621,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 22610,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22614,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 22607,
+      "date": 1395705600,
+      "platform": {
+       "id": 14,
+       "name": "Mac"
+      }
+     },
+     {
+      "id": 22608,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 22619,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 22617,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     },
+     {
+      "id": 22615,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/diablo-iii-reaper-of-souls",
+    "game_type": 2
+   },
+   {
+    "id": 47452,
+    "name": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 760322,
+      "date": 1408406400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 760319,
+      "date": 1408406400,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 760320,
+      "date": 1408406400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 760321,
+      "date": 1408406400,
+      "platform": {
+       "id": 12,
+       "name": "Xbox 360"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/diablo-iii-reaper-of-souls-ultimate-evil-edition",
+    "version_parent": 120,
+    "game_type": 3
+   }
+  ]
+ },
+ {
+  "id": "NPWR21468_00",
+  "name": "Legendary Edition: Mass Effect 3",
+  "platform": "PS4",
+  "current": 140839,
+  "candidates": [
+   {
+    "id": 140839,
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
+   }
+  ]
+ },
+ {
+  "id": "NPWR21469_00",
+  "name": "Mass Effect: Legendary Edition",
+  "platform": "PS4",
+  "current": 140839,
+  "candidates": [
+   {
+    "id": 140839,
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
+   }
+  ]
+ },
+ {
+  "id": "NPWR21467_00",
+  "name": "Legendary Edition: Mass Effect 2",
+  "platform": "PS4",
+  "current": 140839,
+  "candidates": [
+   {
+    "id": 140839,
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
+   }
+  ]
+ },
+ {
+  "id": "NPWR20850_00",
+  "name": "Legendary Edition: Mass Effect",
+  "platform": "PS4",
+  "current": 140839,
+  "candidates": [
+   {
+    "id": 140839,
+    "name": "Mass Effect Legendary Edition",
+    "platforms": [
+     {
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     {
+      "id": 49,
+      "name": "Xbox One"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 227160,
+      "date": 1620950400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 227161,
+      "date": 1620950400,
+      "platform": {
+       "id": 49,
+       "name": "Xbox One"
+      }
+     },
+     {
+      "id": 757420,
+      "date": 1620950400,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 757421,
+      "date": 1620950400,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 227162,
+      "date": 1620950400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/mass-effect-legendary-edition",
+    "game_type": 3
+   }
+  ]
+ },
+ {
+  "id": "NPWR09525_00",
+  "name": "HEAVY RAIN™",
+  "platform": "PS4",
+  "current": 493,
+  "candidates": [
+   {
+    "id": 493,
+    "name": "Heavy Rain",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 43435,
+      "date": 1456790400,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 207571,
+      "date": 1266969600,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 23282,
+      "date": 1266883200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 103518,
+      "date": 1266883200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 103519,
+      "date": 1266451200,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 203541,
+      "date": 1592438400,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 207572,
+      "date": 1464739200,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     },
+     {
+      "id": 23281,
+      "date": 1267056000,
+      "platform": {
+       "id": 9,
+       "name": "PlayStation 3"
+      }
+     },
+     {
+      "id": 43436,
+      "date": 1456876800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/heavy-rain",
+    "game_type": 0
+   },
+   {
+    "id": 44547,
+    "name": "Heavy Rain & Beyond: Two Souls - Collection",
+    "platforms": [
+     {
+      "id": 48,
+      "name": "PlayStation 4"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 479174,
+      "date": 1456876800,
+      "platform": {
+       "id": 48,
+       "name": "PlayStation 4"
+      }
+     }
+    ],
+    "url": "https://www.igdb.com/games/heavy-rain-and-beyond-two-souls-collection",
+    "game_type": 3
+   }
+  ]
+ }
+]
