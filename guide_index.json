@@ -133,8 +133,24 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/nioh-3-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "difficulty": 5,
+          "hours": [
+            40,
+            60
+          ],
+          "playthroughs": 1,
+          "online": 0,
+          "coverage": "base_game",
+          "base_count_match": true,
+          "guide_total": 51
+        }
+      ],
       "active": true
     },
     {
@@ -161,8 +177,24 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/dragons-dogma-2-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "difficulty": 5,
+          "hours": [
+            70,
+            100
+          ],
+          "playthroughs": 1,
+          "online": 0,
+          "coverage": "base_game",
+          "base_count_match": true,
+          "guide_total": 55
+        }
+      ],
       "active": true
     },
     {
