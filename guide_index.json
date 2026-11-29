@@ -77,7 +77,7 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "source_unavailable",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -87,7 +87,8 @@
           "guide_total": 51,
           "verification": "pending_source_verification",
           "source_page_verified": false,
-          "verification_previous": "sample_names_and_count"
+          "verification_previous": "sample_names_and_count",
+          "access_status": "blocked_by_verification_page"
         }
       ],
       "active": true
@@ -237,7 +238,7 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -248,9 +249,16 @@
           "guide_total": 55,
           "matched_group": "default",
           "matched_names": [],
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "count_only"
+          "verification": "source_page_and_base_grade_counts",
+          "source_page_verified": true,
+          "verification_previous": "count_only",
+          "difficulty": 5,
+          "hours": [
+            70,
+            100
+          ],
+          "online": 0,
+          "playthroughs": 1
         }
       ],
       "active": true
@@ -290,7 +298,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -298,9 +306,16 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": 55,
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "sample_names_and_count"
+          "verification": "source_page_and_base_grade_counts",
+          "source_page_verified": true,
+          "verification_previous": "sample_names_and_count",
+          "difficulty": 3,
+          "hours": [
+            70,
+            100
+          ],
+          "online": 3,
+          "playthroughs": 1
         }
       ],
       "active": true
@@ -348,7 +363,7 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -362,9 +377,14 @@
             "Free from the puppet string",
             "Parade Master"
           ],
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "count_or_scope_and_sample_names"
+          "verification": "source_page_and_base_grade_counts",
+          "source_page_verified": true,
+          "verification_previous": "count_or_scope_and_sample_names",
+          "difficulty": 6,
+          "difficulty_easy": 5,
+          "hours_min": 50,
+          "online": 0,
+          "playthroughs": 2
         },
         {
           "provider": "PowerPyx",
