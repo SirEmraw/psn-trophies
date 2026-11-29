@@ -31,7 +31,8 @@ for g in games:
     wanted={platforms[p.strip()] for p in (g.get("platform") or "").split(",") if p.strip() in platforms}
     def compatible(x):
         return bool(wanted.intersection(p["name"] for p in x.get("platforms",[])))
-    if prev and prev.get("status")=="matched" and compatible(prev.get("metadata",{})) and "release_dates" in prev["metadata"] and (g["id"]!="NPWR22028_00" or prev["metadata"]["id"]==144024):
+    needs_review=not os.path.exists("edition_candidates.json") and any(t in g["name"].casefold() for t in ("borderlands","diablo iii","mass effect","ys: memories","heavy rain"))
+    if not needs_review and prev and prev.get("status")=="matched" and compatible(prev.get("metadata",{})) and "release_dates" in prev["metadata"] and (g["id"]!="NPWR22028_00" or prev["metadata"]["id"]==144024):
         out.append(prev)
         continue
     aliases = {"Vampire Crawlers":"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors", "Vampire Survivors Additional":"Vampire Survivors", "Tom Clancy’s The Division®2":"Tom Clancy's The Division 2", "Wolverine Trophies":"X-Men Origins: Wolverine Uncaged Edition", "Legendary Edition: Mass Effect 3":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect 2":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect":"Mass Effect Legendary Edition"}
