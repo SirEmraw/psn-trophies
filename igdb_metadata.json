@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:18:36.059334+00:00",
+ "generated_at": "2026-11-29T13:19:07.528901+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -8064,7 +8064,74 @@
   {
    "id": "NPWR00501_00",
    "name": "Wolverine Trophies",
-   "status": "unmatched"
+   "status": "matched",
+   "source": "IGDB",
+   "metadata": {
+    "id": 20478,
+    "first_release_date": 1241136000,
+    "game_modes": [
+     {
+      "id": 1,
+      "name": "Single player"
+     }
+    ],
+    "genres": [
+     {
+      "id": 25,
+      "name": "Hack and slash/Beat 'em up"
+     },
+     {
+      "id": 31,
+      "name": "Adventure"
+     }
+    ],
+    "involved_companies": [
+     {
+      "id": 179426,
+      "company": {
+       "id": 66,
+       "name": "Activision"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 179427,
+      "company": {
+       "id": 71,
+       "name": "Raven Software"
+      },
+      "developer": true,
+      "publisher": false
+     }
+    ],
+    "name": "X-Men Origins: Wolverine Uncaged Edition",
+    "platforms": [
+     {
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     {
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     {
+      "id": 12,
+      "name": "Xbox 360"
+     }
+    ],
+    "themes": [
+     {
+      "id": 1,
+      "name": "Action"
+     },
+     {
+      "id": 18,
+      "name": "Science fiction"
+     }
+    ],
+    "url": "https://www.igdb.com/games/x-men-origins-wolverine-uncaged-edition"
+   }
   },
   {
    "id": "NPWR04784_00",
