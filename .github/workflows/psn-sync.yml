@@ -2,8 +2,17 @@ name: Sync PSN trophies
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 5 * * *"
+      timezone: "Europe/Amsterdam"
   workflow_dispatch:
+  push:
+    paths:
+      - sync_trophies.py
+      - .github/workflows/psn-sync.yml
+
+concurrency:
+  group: psn-trophy-sync
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,6 +28,8 @@ jobs:
       - name: Install PSNAWP
         run: pip install psnawp
       - name: Fetch trophy data
+        id: fetch
+        continue-on-error: true
         env:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
         run: python sync_trophies.py
@@ -33,3 +44,7 @@ jobs:
             git commit -m "Update trophies"
             git push
           fi
+
+      - name: Report incomplete synchronization
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1
