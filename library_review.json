@@ -159,8 +159,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": "normal",
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR13822_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR45406_00",
@@ -355,8 +361,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR11830_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR14318_00",
@@ -371,8 +383,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR14318_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR40447_00",
@@ -435,8 +453,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR06140_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR21564_00",
@@ -601,8 +625,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "high"
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": "high",
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR15895_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR35316_00",
@@ -729,8 +759,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR11521_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR39144_00",
@@ -969,8 +1005,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR15468_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR08609_00",
@@ -985,8 +1027,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR08609_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR14900_00",
@@ -1001,8 +1049,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR14900_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR42475_00",
@@ -1097,8 +1151,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR06540_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR34392_00",
@@ -1284,8 +1344,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "explained_title_variant",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR14624_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR24322_00",
@@ -1316,8 +1382,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR10267_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR09801_00",
@@ -1354,8 +1426,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR04936_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR09799_00",
@@ -1519,8 +1597,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "normal"
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": "normal",
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR11631_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR22028_00",
@@ -1579,8 +1663,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR10785_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR12518_00",
@@ -1595,8 +1685,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR12518_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR11424_00",
@@ -1611,8 +1707,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR11424_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR21073_00",
@@ -1627,8 +1729,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR21073_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR20006_00",
@@ -1675,8 +1783,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR13712_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR15943_00",
@@ -1691,8 +1805,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR15943_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR27755_00",
@@ -1769,8 +1889,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR10876_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR08983_00",
@@ -1785,8 +1911,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR08983_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR25067_00",
@@ -1817,8 +1949,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR07895_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR27620_00",
@@ -1865,8 +2003,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR16758_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR05818_00",
@@ -1881,8 +2025,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR05818_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR21586_00",
@@ -1913,8 +2063,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR10696_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR12128_00",
@@ -1929,8 +2085,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR12128_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR26567_00",
@@ -2007,8 +2169,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR11056_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR21575_00",
@@ -2039,8 +2207,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR11262_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR06616_00",
@@ -2055,8 +2229,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR06616_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR20842_00",
@@ -2148,8 +2328,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR13363_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR17628_00",
@@ -2164,8 +2350,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "corroborated_game_identity",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR17628_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR07240_00",
@@ -2180,8 +2372,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR07240_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR21468_00",
@@ -2292,8 +2490,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR07897_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR20277_00",
@@ -2370,8 +2574,14 @@
       "external_identity_match": true,
       "stored_grade_evidence_consistent": false,
       "review_group": "base_game_with_related_releases",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": null
+      "edition_status": "external_npwr_title_corroborated",
+      "active_review_priority": null,
+      "identity_evidence": {
+        "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+        "npwr": "NPWR09525_00",
+        "platform_independently_verified": false,
+        "exact_edition_confirmed": false
+      }
     },
     {
       "id": "NPWR22506_00",
@@ -2390,5 +2600,6 @@
       "active_review_priority": null
     }
   ],
-  "active_review_note": "PSNProfiles search for Ball x Pit, Dragon's Dogma 2 and Lies of P returned no results; no external confirmation added."
+  "active_review_note": "PSNProfiles search for Ball x Pit, Dragon's Dogma 2 and Lies of P returned no results; no external confirmation added.",
+  "review_policy": "NPWR/title corroboration is identity evidence only. Publisher URLs from previous rounds are not revalidated in this batch. Exact retail SKU cannot be inferred from shared trophy lists."
 }
