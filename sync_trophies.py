@@ -55,7 +55,7 @@ def fetch_trophies(client, title):
     """Haal alle trophies (incl. DLC-groepen) van één game op."""
     platform = next(iter(title.title_platform))
     last_err = None
-    for group in ("all", "default"):
+    for group in ("all",):
         try:
             result = []
             for t in client.trophies(
@@ -67,6 +67,7 @@ def fetch_trophies(client, title):
                 result.append(
                     {
                         "id": getattr(t, "trophy_id", None),
+                        "group_id": clean(getattr(t, "trophy_group_id", None)),
                         "name": clean(getattr(t, "trophy_name", None)),
                         "description": clean(getattr(t, "trophy_detail", None)),
                         "type": clean(getattr(t, "trophy_type", None)),
@@ -77,6 +78,9 @@ def fetch_trophies(client, title):
                         "earned_at": clean(getattr(t, "earned_date_time", None)),
                     }
                 )
+            expected = sum(trophy_set(title.defined_trophies).values())
+            if len(result) != expected or len({t["id"] for t in result}) != expected:
+                raise ValueError(f"Expected {expected} unique trophies, got {len(result)}")
             return result
         except Exception as e:  # probeer de volgende groep
             last_err = e
@@ -103,7 +107,7 @@ def main():
             "total_earned": trophy_set(getattr(summary, "earned_trophies", None)),
         }
     except Exception as e:
-        print("Profielsamenvatting mislukt:", e)
+        raise RuntimeError("Profielsamenvatting mislukt") from e
 
     games = []
     errors = 0
@@ -121,30 +125,39 @@ def main():
             "trophies": None,
         }
 
-        # Details alleen voor games die gestart maar nog niet af zijn.
-        needs_detail = 0 < (title.progress or 0) < 100
+        # Include every title, including 0% and 100%.
+        needs_detail = True
         old = previous.get(game["id"])
         unchanged = (
             old
             and old.get("last_updated") == game["last_updated"]
             and old.get("progress") == game["progress"]
+            and old.get("defined") == game["defined"]
+            and old.get("detail_status") == "complete"
             and old.get("trophies")
         )
         if needs_detail:
             if unchanged:
                 game["trophies"] = old["trophies"]
+                game["detail_status"] = "complete"
             else:
                 try:
                     game["trophies"] = fetch_trophies(client, title)
+                    game["detail_status"] = "complete"
                 except Exception as e:
                     errors += 1
+                    game["detail_status"] = "stale" if old and old.get("trophies") else "missing"
                     print(f"Details mislukt voor {game['name']}: {e}")
                     if old and old.get("trophies"):
                         game["trophies"] = old["trophies"]
                 time.sleep(PAUSE)
         games.append(game)
 
+    if previous.keys() - {g["id"] for g in games}:
+        raise RuntimeError("Previously known titles missing; preserving previous export")
     out = {
+        "detail_errors": errors,
+        "details_complete": sum(g.get("detail_status") == "complete" for g in games),
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "profile": profile,
         "game_count": len(games),
@@ -155,6 +168,8 @@ def main():
         json.dump(out, f, ensure_ascii=False, indent=1)
 
     print(f"Klaar: {len(games)} games, {errors} fouten bij details.")
+    if errors:
+        sys.exit(2)
 
 
 if __name__ == "__main__":
