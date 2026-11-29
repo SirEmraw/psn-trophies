@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - sync_trophies.py
+      - requirements.txt
       - sync_guides.py
       - .github/workflows/psn-sync.yml
 
@@ -30,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install PSNAWP
-        run: pip install psnawp
+        run: pip install -r requirements.txt
       - name: Fetch trophy data
         id: fetch
         continue-on-error: true
