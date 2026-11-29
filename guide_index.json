@@ -105,8 +105,19 @@
         "gold": 1,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/starfield-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": 51,
+          "matched_group": "default",
+          "matched_names": [],
+          "verification": "count_only"
+        }
+      ],
       "active": true
     },
     {
@@ -148,7 +159,13 @@
           "online": 0,
           "coverage": "base_game",
           "base_count_match": true,
-          "guide_total": 51
+          "guide_total": 51,
+          "matched_group": "default",
+          "matched_names": [
+            "You Are Nioh",
+            "Answering to the People"
+          ],
+          "verification": "count_or_scope_and_sample_names"
         }
       ],
       "active": true
@@ -163,8 +180,23 @@
         "gold": 10,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/borderlands-4-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": 35,
+          "matched_group": null,
+          "matched_names": [
+            "Gear Five!",
+            "All Things Vend",
+            "Rift Incompatible"
+          ],
+          "verification": "unresolved"
+        }
+      ],
       "active": true
     },
     {
@@ -192,7 +224,10 @@
           "online": 0,
           "coverage": "base_game",
           "base_count_match": true,
-          "guide_total": 55
+          "guide_total": 55,
+          "matched_group": "default",
+          "matched_names": [],
+          "verification": "count_only"
         }
       ],
       "active": true
@@ -249,8 +284,38 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/lies-of-p-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": null,
+          "matched_group": "default",
+          "matched_names": [
+            "Real boy",
+            "Free from the puppet string",
+            "Parade Master"
+          ],
+          "verification": "count_or_scope_and_sample_names"
+        },
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/lies-of-p-overture-dlc-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "dlc",
+          "guide_total": 11,
+          "matched_group": "001",
+          "matched_names": [
+            "Enduring Resolve",
+            "True Combat Gear Collector",
+            "Beyond Limitless Potential",
+            "Tracker of Dark Secrets"
+          ],
+          "verification": "count_or_scope_and_sample_names"
+        }
+      ],
       "active": true
     },
     {
