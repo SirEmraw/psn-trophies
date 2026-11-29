@@ -61,7 +61,7 @@
       "status": "pending_research",
       "sources": [],
       "active": true,
-      "research_notes": "Combined web search produced no relevant guide; individual source checks still required."
+      "research_notes": "2026-11-29: combined search found PST trophy list, not a guide; individual checks of four providers remain pending."
     },
     {
       "id": "NPWR54095_00",
@@ -76,7 +76,7 @@
       "status": "pending_research",
       "sources": [],
       "active": true,
-      "research_notes": "PST trophy list found, not a guide; TrueAchievements individual Trophy solution found but not checked against PSN requirement. No full guide confirmed."
+      "research_notes": "2026-11-29: combined search found PST trophy list, not a guide; individual checks of four providers remain pending."
     },
     {
       "id": "NPWR13822_00",
@@ -132,7 +132,30 @@
         "platinum": 1
       },
       "status": "pending_research",
-      "sources": [],
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/marathon-trophy-guide-roadmap/",
+          "source_page_verified": true,
+          "checked_at": "2026-11-29",
+          "verification": "source_verified_psn_match_pending",
+          "coverage": "base_game",
+          "source_estimates": {
+            "difficulty": 4,
+            "hours": [
+              50,
+              100
+            ],
+            "online": 14
+          },
+          "psn_grade_counts": [
+            0,
+            3,
+            10,
+            1
+          ]
+        }
+      ],
       "active": true,
       "research_notes": "Combined web search produced no relevant guide; individual source checks still required."
     },
