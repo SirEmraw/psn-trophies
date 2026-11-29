@@ -77,7 +77,7 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -85,12 +85,14 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": 51,
-          "verification": "sample_names_and_count",
+          "verification": "pending_source_verification",
           "difficulty": 3.5,
           "hours": [
             60,
             70
-          ]
+          ],
+          "source_page_verified": false,
+          "verification_previous": "sample_names_and_count"
         }
       ],
       "active": true
@@ -119,7 +121,7 @@
         "gold": 1,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -129,7 +131,9 @@
           "guide_total": 51,
           "matched_group": "default",
           "matched_names": [],
-          "verification": "count_only"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "count_only"
         }
       ],
       "active": true
@@ -144,7 +148,7 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PlayStationTrophies",
@@ -152,12 +156,14 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": 51,
-          "verification": "sample_names_and_count",
+          "verification": "pending_source_verification",
           "difficulty": 5,
           "hours": [
             40,
             80
-          ]
+          ],
+          "source_page_verified": false,
+          "verification_previous": "sample_names_and_count"
         }
       ],
       "active": true
@@ -172,7 +178,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -193,7 +199,9 @@
             "You Are Nioh",
             "Answering to the People"
           ],
-          "verification": "count_or_scope_and_sample_names"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "count_or_scope_and_sample_names"
         }
       ],
       "active": true
@@ -208,7 +216,7 @@
         "gold": 10,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -222,7 +230,9 @@
             "All Things Vend",
             "Rift Incompatible"
           ],
-          "verification": "unresolved"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "unresolved"
         }
       ],
       "active": true
@@ -237,7 +247,7 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -255,7 +265,9 @@
           "guide_total": 55,
           "matched_group": "default",
           "matched_names": [],
-          "verification": "count_only"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "count_only"
         }
       ],
       "active": true
@@ -270,7 +282,7 @@
         "gold": 5,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -278,7 +290,9 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": null,
-          "verification": "sample_names"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "sample_names"
         }
       ],
       "active": true
@@ -293,7 +307,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -301,12 +315,14 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": 55,
-          "verification": "sample_names_and_count",
+          "verification": "pending_source_verification",
           "difficulty": 3,
           "hours": [
             70,
             100
-          ]
+          ],
+          "source_page_verified": false,
+          "verification_previous": "sample_names_and_count"
         }
       ],
       "active": true
@@ -321,8 +337,29 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/monster-hunter-rise-trophy-guide-roadmap/",
+          "source_page_verified": true,
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "difficulty": 5,
+          "hours_min": 250,
+          "verification": "platform_count_grades_sample_names"
+        },
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/monster-hunter-rise-sunbreak-trophy-guide-roadmap/",
+          "source_page_verified": true,
+          "checked_at": "2026-11-29",
+          "coverage": "dlc",
+          "difficulty": 5,
+          "hours_min": 250,
+          "verification": "platform_count_grades_sample_names"
+        }
+      ],
       "active": true
     },
     {
@@ -335,7 +372,7 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -349,7 +386,9 @@
             "Free from the puppet string",
             "Parade Master"
           ],
-          "verification": "count_or_scope_and_sample_names"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "count_or_scope_and_sample_names"
         },
         {
           "provider": "PowerPyx",
@@ -364,7 +403,9 @@
             "Beyond Limitless Potential",
             "Tracker of Dark Secrets"
           ],
-          "verification": "count_or_scope_and_sample_names"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "count_or_scope_and_sample_names"
         }
       ],
       "active": true
@@ -379,7 +420,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -387,9 +428,11 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": 50,
-          "verification": "count_only",
+          "verification": "pending_source_verification",
           "difficulty": 5,
-          "hours_min": 400
+          "hours_min": 400,
+          "source_page_verified": false,
+          "verification_previous": "count_only"
         }
       ],
       "active": true
@@ -404,7 +447,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -412,7 +455,9 @@
           "checked_at": "2026-11-29",
           "coverage": "base_game",
           "guide_total": null,
-          "verification": "sample_names"
+          "verification": "pending_source_verification",
+          "source_page_verified": false,
+          "verification_previous": "sample_names"
         }
       ],
       "active": true
