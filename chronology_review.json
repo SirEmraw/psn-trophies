@@ -1,0 +1,1093 @@
+{
+  "scope": "One-time chronology screen; earliest platform release is not exact edition proof",
+  "games": [
+    {
+      "id": "NPWR21085_00",
+      "name": "Grand Theft Auto VI",
+      "platform": "PS5",
+      "first_trophy": "2026-11-19",
+      "earliest_release": "2026-11-19",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR57003_00",
+      "name": "Warhammer Survivors",
+      "platform": "PS5",
+      "first_trophy": "2026-11-11",
+      "earliest_release": "2026-11-10",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR54095_00",
+      "name": "Ball X Pit",
+      "platform": "PS5",
+      "first_trophy": "2025-10-16",
+      "earliest_release": "2025-10-15",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR51491_00",
+      "name": "BlazBlue Entropy Effect X",
+      "platform": "PS5",
+      "first_trophy": "2026-06-08",
+      "earliest_release": "2026-02-12",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22810_00",
+      "name": "Diablo IV",
+      "platform": "PS5",
+      "first_trophy": "2023-06-02",
+      "earliest_release": "2023-06-02",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR42963_00",
+      "name": "Vampire Survivors",
+      "platform": "PS5",
+      "first_trophy": "2024-08-29",
+      "earliest_release": "2024-08-29",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR59398_00",
+      "name": "Hades II",
+      "platform": "PS5",
+      "first_trophy": "2026-04-15",
+      "earliest_release": "2026-04-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR45420_00",
+      "name": "Yet Another Zombie Survivors",
+      "platform": "PS5",
+      "first_trophy": "2026-08-22",
+      "earliest_release": "2026-08-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR13822_00",
+      "name": "Assassin's Creed® Odyssey",
+      "platform": "PS4",
+      "first_trophy": "2026-08-01",
+      "earliest_release": "2018-10-05",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR45406_00",
+      "name": "Marathon",
+      "platform": "PS5",
+      "first_trophy": "2026-04-26",
+      "earliest_release": "2026-03-05",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR53023_00",
+      "name": "Vampire Crawlers",
+      "platform": "PS5",
+      "first_trophy": "2026-04-22",
+      "earliest_release": "2026-04-21",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR45823_00",
+      "name": "Starfield",
+      "platform": "PS5",
+      "first_trophy": "2026-04-08",
+      "earliest_release": "2026-04-07",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR07862_00",
+      "name": "Borderlands™ 2",
+      "platform": "PS4",
+      "first_trophy": "2025-10-15",
+      "earliest_release": "2015-03-27",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR32668_00",
+      "name": "Persona 4 Golden",
+      "platform": "PS4",
+      "first_trophy": "2023-03-06",
+      "earliest_release": "2023-01-19",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR36526_00",
+      "name": "Disgaea 7: Vows of the Virtueless",
+      "platform": "PS5",
+      "first_trophy": "2025-11-10",
+      "earliest_release": "2023-01-26",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR50656_00",
+      "name": "Battlefield™ 6",
+      "platform": "PS5",
+      "first_trophy": "2025-10-11",
+      "earliest_release": "2025-10-10",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR38107_00",
+      "name": "Monster Hunter Stories",
+      "platform": "PS4",
+      "first_trophy": "2026-02-18",
+      "earliest_release": "2024-06-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR50148_00",
+      "name": "Keeper's Toll",
+      "platform": "PS5",
+      "first_trophy": "2026-02-18",
+      "earliest_release": "2025-06-10",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR50710_00",
+      "name": "Nioh 3",
+      "platform": "PS5",
+      "first_trophy": "2026-02-06",
+      "earliest_release": "2026-02-06",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11830_00",
+      "name": "Digimon World: Next Order.",
+      "platform": "PS4",
+      "first_trophy": "2026-01-15",
+      "earliest_release": "2017-01-27",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR14318_00",
+      "name": "CODE VEIN",
+      "platform": "PS4",
+      "first_trophy": "2025-12-24",
+      "earliest_release": "2019-09-27",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR40447_00",
+      "name": "Astral Ascent",
+      "platform": "PS5",
+      "first_trophy": "2026-01-06",
+      "earliest_release": "2023-11-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR53014_00",
+      "name": "Halls of Torment",
+      "platform": "PS5",
+      "first_trophy": "2025-12-23",
+      "earliest_release": "2025-10-28",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR46863_00",
+      "name": "WARRIORS: Abyss",
+      "platform": "PS5",
+      "first_trophy": "2025-12-22",
+      "earliest_release": "2025-02-12",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR06140_00",
+      "name": "Tales from the Borderlands",
+      "platform": "PS3, PS4",
+      "first_trophy": "2025-10-14",
+      "earliest_release": "2014-11-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21564_00",
+      "name": "Borderlands® 4",
+      "platform": "PS5",
+      "first_trophy": "2025-09-15",
+      "earliest_release": "2025-09-11",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR45399_00",
+      "name": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "platform": "PS5",
+      "first_trophy": "2025-10-24",
+      "earliest_release": "2025-02-21",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR44496_00",
+      "name": "Vampire Survivors Additional",
+      "platform": "PS4",
+      "first_trophy": "2025-09-08",
+      "earliest_release": "2024-08-29",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR14598_00",
+      "name": "Borderlands®: Game of the Year Edition",
+      "platform": "PS4",
+      "first_trophy": "2025-09-22",
+      "earliest_release": "2019-04-03",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR52059_00",
+      "name": "Absolum",
+      "platform": "PS5",
+      "first_trophy": "2025-10-09",
+      "earliest_release": "2025-10-09",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR44200_00",
+      "name": "Vampire Survivors",
+      "platform": "PS4",
+      "first_trophy": "2025-09-08",
+      "earliest_release": "2024-08-29",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR25220_00",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "platform": "PS5",
+      "first_trophy": "2025-07-16",
+      "earliest_release": "2024-09-05",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR50668_00",
+      "name": "The Rogue Prince of Persia",
+      "platform": "PS5",
+      "first_trophy": "2025-08-20",
+      "earliest_release": "2025-08-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR32108_00",
+      "name": "Dragon's Dogma 2",
+      "platform": "PS5",
+      "first_trophy": "2025-05-25",
+      "earliest_release": "2024-03-22",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR15895_00",
+      "name": "Tom Clancy’s The Division®2",
+      "platform": "PS4",
+      "first_trophy": "2024-04-15",
+      "earliest_release": "2019-03-15",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR35316_00",
+      "name": "FINAL FANTASY VII REBIRTH",
+      "platform": "PS5",
+      "first_trophy": "2024-03-31",
+      "earliest_release": "2024-02-29",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR44031_00",
+      "name": "ELDEN RING NIGHTREIGN",
+      "platform": "PS5",
+      "first_trophy": "2025-05-31",
+      "earliest_release": "2025-05-30",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR25668_00",
+      "name": "Rise of the Ronin",
+      "platform": "PS5",
+      "first_trophy": "2025-06-06",
+      "earliest_release": "2024-03-22",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21904_00",
+      "name": "DEATH STRANDING 2: ON THE BEACH",
+      "platform": "PS5, PSPC",
+      "first_trophy": "2025-06-26",
+      "earliest_release": "2025-06-24",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR29948_00",
+      "name": "MONSTER HUNTER RISE",
+      "platform": "PS5",
+      "first_trophy": "2023-01-19",
+      "earliest_release": "2023-01-20",
+      "status": "review_required"
+    },
+    {
+      "id": "NPWR19955_00",
+      "name": "FINAL FANTASY XVI",
+      "platform": "PS5",
+      "first_trophy": "2025-05-13",
+      "earliest_release": "2023-06-22",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR37315_00",
+      "name": "Punch Club 2: Fast Forward",
+      "platform": "PS5",
+      "first_trophy": "2025-05-10",
+      "earliest_release": "2023-07-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11521_00",
+      "name": "Punch Club",
+      "platform": "PS4",
+      "first_trophy": "2025-05-09",
+      "earliest_release": "2017-03-31",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR39144_00",
+      "name": "Clair Obscur: Expedition 33",
+      "platform": "PS5",
+      "first_trophy": "2025-04-28",
+      "earliest_release": "2025-04-24",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR29107_00",
+      "name": "Inscryption",
+      "platform": "PS5",
+      "first_trophy": "2025-04-27",
+      "earliest_release": "2022-08-30",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR25347_00",
+      "name": "Metaphor: ReFantazio",
+      "platform": "PS5",
+      "first_trophy": "2024-10-12",
+      "earliest_release": "2024-10-11",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR29738_00",
+      "name": "Monster Hunter Wilds",
+      "platform": "PS5",
+      "first_trophy": "2025-02-27",
+      "earliest_release": "2024-10-31",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR42066_00",
+      "name": "Balatro",
+      "platform": "PS5",
+      "first_trophy": "2024-04-14",
+      "earliest_release": "2024-02-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21360_00",
+      "name": "Nioh 2",
+      "platform": "PS5",
+      "first_trophy": "2025-02-22",
+      "earliest_release": "2021-02-05",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR28289_00",
+      "name": "XDefiant",
+      "platform": "PS5",
+      "first_trophy": "2025-01-08",
+      "earliest_release": "2023-04-13",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR36088_00",
+      "name": "Baldur's Gate 3",
+      "platform": "PS5",
+      "first_trophy": "2023-09-07",
+      "earliest_release": "2023-09-06",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21563_00",
+      "name": "Tiny Tina's Wonderlands",
+      "platform": "PS5",
+      "first_trophy": "2025-01-01",
+      "earliest_release": "2022-03-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22392_00",
+      "name": "God of War Ragnarök",
+      "platform": "PS5, PSPC",
+      "first_trophy": "2022-11-09",
+      "earliest_release": "2022-11-09",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR26504_00",
+      "name": "Unicorn Overlord",
+      "platform": "PS5",
+      "first_trophy": "2024-09-29",
+      "earliest_release": "2024-03-08",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22372_00",
+      "name": "Tales of Arise",
+      "platform": "PS5",
+      "first_trophy": "2021-09-20",
+      "earliest_release": "2021-09-10",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR28640_00",
+      "name": "Remnant 2",
+      "platform": "PS5",
+      "first_trophy": "2023-07-25",
+      "earliest_release": "2023-07-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20652_00",
+      "name": "Helldivers 2",
+      "platform": "PS5",
+      "first_trophy": "2024-02-18",
+      "earliest_release": "2024-02-08",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR15468_00",
+      "name": "Children of Morta",
+      "platform": "PS4",
+      "first_trophy": "2024-10-07",
+      "earliest_release": "2019-10-15",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR08609_00",
+      "name": "Bastion",
+      "platform": "PS4, PS_VITA",
+      "first_trophy": "2024-09-20",
+      "earliest_release": "2015-04-07",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR14900_00",
+      "name": "Valkyria Chronicles 4",
+      "platform": "PS4",
+      "first_trophy": "2024-08-24",
+      "earliest_release": "2018-03-21",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR42475_00",
+      "name": "Monster Train",
+      "platform": "PS5",
+      "first_trophy": "2024-08-13",
+      "earliest_release": "2024-07-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22798_00",
+      "name": "Marvel's Midnight Suns",
+      "platform": "PS5",
+      "first_trophy": "2024-07-17",
+      "earliest_release": "2022-12-02",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR36570_00",
+      "name": "Lies of P",
+      "platform": "PS5",
+      "first_trophy": "2024-07-12",
+      "earliest_release": "2023-09-19",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR24695_00",
+      "name": "Cyberpunk 2077",
+      "platform": "PS5",
+      "first_trophy": "2024-03-24",
+      "earliest_release": "2022-02-15",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR31904_00",
+      "name": "Fallout 4",
+      "platform": "PS5",
+      "first_trophy": "2024-04-26",
+      "earliest_release": "2024-04-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR06540_00",
+      "name": "Transistor",
+      "platform": "PS4",
+      "first_trophy": "2024-01-30",
+      "earliest_release": "2014-05-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR34392_00",
+      "name": "GrimGrimoire OnceMore",
+      "platform": "PS5",
+      "first_trophy": "2024-04-23",
+      "earliest_release": "2023-04-30",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR41950_00",
+      "name": "DAVE THE DIVER",
+      "platform": "PS5",
+      "first_trophy": "2024-04-16",
+      "earliest_release": "2024-04-16",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR37983_00",
+      "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+      "platform": "PS5",
+      "first_trophy": "2024-01-30",
+      "earliest_release": "2023-11-09",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR27969_00",
+      "name": "Like a Dragon: Infinite Wealth",
+      "platform": "PS5",
+      "first_trophy": "2024-02-10",
+      "earliest_release": "2024-01-26",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR26589_00",
+      "name": "Uncharted™: Legacy of Thieves Collection",
+      "platform": "PS5",
+      "first_trophy": "2024-01-19",
+      "earliest_release": "2022-01-28",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR23705_00",
+      "name": "Voice of Cards: The Isle Dragon Roars\n",
+      "platform": "PS4",
+      "first_trophy": "2024-01-08",
+      "earliest_release": "2021-10-28",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR27198_00",
+      "name": "Wo Long: Fallen Dynasty",
+      "platform": "PS5",
+      "first_trophy": "2023-12-24",
+      "earliest_release": "2023-03-03",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR00501_00",
+      "name": "Wolverine Trophies",
+      "platform": "PS3",
+      "first_trophy": "2023-12-17",
+      "earliest_release": "2009-05-01",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR04784_00",
+      "name": "Ys: Memories of Celceta",
+      "platform": "PS4, PS_VITA",
+      "first_trophy": "2023-12-04",
+      "earliest_release": "2012-09-27",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR14624_00",
+      "name": "ZONE OF THE ENDERS THE 2nd RUNNER : M∀RS",
+      "platform": "PS4",
+      "first_trophy": "2023-12-02",
+      "earliest_release": "2018-09-04",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR24322_00",
+      "name": "Hades",
+      "platform": "PS4",
+      "first_trophy": "2023-11-17",
+      "earliest_release": "2021-08-13",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR10267_00",
+      "name": "Tales of Berseria",
+      "platform": "PS3, PS4",
+      "first_trophy": "2023-07-08",
+      "earliest_release": "2016-08-18",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR09801_00",
+      "name": "Uncharted 3: Drake’s Deception™ Remastered",
+      "platform": "PS4",
+      "first_trophy": "2023-05-01",
+      "earliest_release": "2015-10-07",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR04936_00",
+      "name": "Destiny",
+      "platform": "PS3, PS4",
+      "first_trophy": "2023-01-03",
+      "earliest_release": "2014-09-09",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR09799_00",
+      "name": "Uncharted 2: Among Thieves™ Remastered",
+      "platform": "PS4",
+      "first_trophy": "2023-04-13",
+      "earliest_release": "2015-10-07",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR09798_00",
+      "name": "Uncharted: Drake’s Fortune™ Remastered",
+      "platform": "PS4",
+      "first_trophy": "2023-04-09",
+      "earliest_release": "2015-10-07",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR05974_00",
+      "name": "Diablo III: Reaper of Souls",
+      "platform": "PS4",
+      "first_trophy": "2023-03-31",
+      "earliest_release": "2014-08-19",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21361_00",
+      "name": "Nioh",
+      "platform": "PS5",
+      "first_trophy": "2022-12-15",
+      "earliest_release": "2021-02-04",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR26529_00",
+      "name": "Life is Strange: Before the Storm Remastered",
+      "platform": "PS4",
+      "first_trophy": "2023-03-24",
+      "earliest_release": "2022-02-01",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22563_00",
+      "name": "Life is Strange™ Remastered",
+      "platform": "PS4",
+      "first_trophy": "2023-03-19",
+      "earliest_release": "2022-02-01",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR15240_00",
+      "name": "Monster Hunter World: Iceborne",
+      "platform": "PS4",
+      "first_trophy": "2022-06-21",
+      "earliest_release": "2019-09-06",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11631_00",
+      "name": "Monster Hunter: World",
+      "platform": "PS4",
+      "first_trophy": "2022-06-21",
+      "earliest_release": "2018-01-26",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22028_00",
+      "name": "FINAL FANTASY VII REMAKE",
+      "platform": "PS5",
+      "first_trophy": "2023-02-10",
+      "earliest_release": "2021-06-10",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR10600_00",
+      "name": "RESIDENT EVIL 5",
+      "platform": "PS4",
+      "first_trophy": "2022-09-11",
+      "earliest_release": "2016-08-12",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR10785_00",
+      "name": "South Park™: The Stick of Truth™",
+      "platform": "PS4",
+      "first_trophy": "2022-12-02",
+      "earliest_release": "2017-10-17",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR12518_00",
+      "name": "God of War",
+      "platform": "PS4",
+      "first_trophy": "2022-10-25",
+      "earliest_release": "2018-04-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11424_00",
+      "name": "Assassin's Creed® Origins",
+      "platform": "PS4",
+      "first_trophy": "2022-10-11",
+      "earliest_release": "2017-10-27",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21073_00",
+      "name": "Cuphead",
+      "platform": "PS4",
+      "first_trophy": "2022-10-07",
+      "earliest_release": "2020-07-28",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20006_00",
+      "name": "Deathloop",
+      "platform": "PS5",
+      "first_trophy": "2021-12-28",
+      "earliest_release": "2021-09-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22721_00",
+      "name": "Ys IX: Monstrum Nox",
+      "platform": "PS4",
+      "first_trophy": "2022-09-27",
+      "earliest_release": "2019-09-26",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR13712_00",
+      "name": "Ys VIII -Lacrimosa of DANA-",
+      "platform": "PS4",
+      "first_trophy": "2022-09-17",
+      "earliest_release": "2017-05-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR15943_00",
+      "name": "Mutant Year Zero: Road to Eden",
+      "platform": "PS4",
+      "first_trophy": "2022-09-12",
+      "earliest_release": "2018-12-04",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR27755_00",
+      "name": "What Remains of Edith Finch",
+      "platform": "PS5",
+      "first_trophy": "2022-09-07",
+      "earliest_release": "2022-07-28",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22499_00",
+      "name": "Yakuza: Like A Dragon",
+      "platform": "PS5",
+      "first_trophy": "2022-08-30",
+      "earliest_release": "2021-03-02",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11435_00",
+      "name": "Assassin's Creed® II",
+      "platform": "PS4",
+      "first_trophy": "2022-08-19",
+      "earliest_release": "2016-11-15",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR10876_00",
+      "name": "FINAL FANTASY XV",
+      "platform": "PS4",
+      "first_trophy": "2022-07-02",
+      "earliest_release": "2016-11-29",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR08983_00",
+      "name": "NieR:Automata",
+      "platform": "PS4",
+      "first_trophy": "2022-06-29",
+      "earliest_release": "2017-02-23",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR25067_00",
+      "name": "ELDEN RING™",
+      "platform": "PS5",
+      "first_trophy": "2022-02-25",
+      "earliest_release": "2022-02-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR07895_00",
+      "name": "The Witcher 3: Wild Hunt",
+      "platform": "PS4",
+      "first_trophy": "2022-04-27",
+      "earliest_release": "2015-05-19",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR27620_00",
+      "name": "Gran Turismo 7",
+      "platform": "PS4",
+      "first_trophy": "2022-04-14",
+      "earliest_release": "2022-03-04",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20919_00",
+      "name": "Gran Turismo 7",
+      "platform": "PS5",
+      "first_trophy": "2022-03-04",
+      "earliest_release": "2022-03-04",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR16758_00",
+      "name": "13 Sentinels: Aegis Rim",
+      "platform": "PS4",
+      "first_trophy": "2022-03-19",
+      "earliest_release": "2019-11-28",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR05818_00",
+      "name": "Bloodborne",
+      "platform": "PS4",
+      "first_trophy": "2022-04-24",
+      "earliest_release": "2015-03-24",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21586_00",
+      "name": "Marvel's Guardians of the Galaxy",
+      "platform": "PS5",
+      "first_trophy": "2022-01-25",
+      "earliest_release": "2021-10-26",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR10696_00",
+      "name": "Odin Sphere Leifthrasir",
+      "platform": "PS3, PS4, PS_VITA",
+      "first_trophy": "2022-04-06",
+      "earliest_release": "2016-01-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR12128_00",
+      "name": "Ark: Survival Evolved",
+      "platform": "PS4",
+      "first_trophy": "2022-04-05",
+      "earliest_release": "2016-12-06",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR26567_00",
+      "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "platform": "PS4",
+      "first_trophy": "2022-03-28",
+      "earliest_release": "2021-11-09",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20004_00",
+      "name": "Returnal",
+      "platform": "PS5",
+      "first_trophy": "2021-10-18",
+      "earliest_release": "2021-04-30",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR03852_00",
+      "name": "Dragon's Crown",
+      "platform": "PS3, PS4, PS_VITA",
+      "first_trophy": "2021-12-19",
+      "earliest_release": "2013-07-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11056_00",
+      "name": "Destiny 2",
+      "platform": "PS4",
+      "first_trophy": "2021-12-12",
+      "earliest_release": "2017-09-06",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21575_00",
+      "name": "Destiny 2",
+      "platform": "PS5",
+      "first_trophy": "2021-11-20",
+      "earliest_release": "2020-12-08",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR11262_00",
+      "name": "Anthem",
+      "platform": "PS4",
+      "first_trophy": "2021-12-24",
+      "earliest_release": "2019-02-22",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR06616_00",
+      "name": "The Order: 1886",
+      "platform": "PS4",
+      "first_trophy": "2022-01-24",
+      "earliest_release": "2015-02-20",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20842_00",
+      "name": "Ratchet & Clank: Rift Apart",
+      "platform": "PS5",
+      "first_trophy": "2021-12-20",
+      "earliest_release": "2021-06-11",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR12877_00",
+      "name": "What Remains of Edith Finch",
+      "platform": "PS4",
+      "first_trophy": "2021-12-22",
+      "earliest_release": "2017-04-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21859_00",
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "platform": "PS5",
+      "first_trophy": "2021-10-29",
+      "earliest_release": "2021-09-24",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21870_00",
+      "name": "Call of Duty® Vanguard®",
+      "platform": "PS5",
+      "first_trophy": "2021-11-10",
+      "earliest_release": "2021-11-05",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR13363_00",
+      "name": "Pyre",
+      "platform": "PS4",
+      "first_trophy": "2021-10-27",
+      "earliest_release": "2017-07-25",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR17628_00",
+      "name": "Slay the Spire",
+      "platform": "PS4",
+      "first_trophy": "2021-09-07",
+      "earliest_release": "2019-05-21",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR07240_00",
+      "name": "The Wolf Among Us",
+      "platform": "PS4",
+      "first_trophy": "2021-10-13",
+      "earliest_release": "2014-11-04",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21468_00",
+      "name": "Legendary Edition: Mass Effect 3",
+      "platform": "PS4",
+      "first_trophy": "2021-10-10",
+      "earliest_release": "2021-05-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21469_00",
+      "name": "Mass Effect: Legendary Edition",
+      "platform": "PS4",
+      "first_trophy": "2021-10-05",
+      "earliest_release": "2021-05-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR21467_00",
+      "name": "Legendary Edition: Mass Effect 2",
+      "platform": "PS4",
+      "first_trophy": "2021-10-07",
+      "earliest_release": "2021-05-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20850_00",
+      "name": "Legendary Edition: Mass Effect",
+      "platform": "PS4",
+      "first_trophy": "2021-10-05",
+      "earliest_release": "2021-05-14",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR07897_00",
+      "name": "DARK SOULS III",
+      "platform": "PS4",
+      "first_trophy": "2021-08-17",
+      "earliest_release": "2016-03-24",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR20277_00",
+      "name": "Demon's Souls",
+      "platform": "PS5",
+      "first_trophy": "2021-09-23",
+      "earliest_release": "2020-11-12",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR19152_00",
+      "name": "Persona 5 Royal",
+      "platform": "PS4",
+      "first_trophy": "2021-07-18",
+      "earliest_release": "2019-10-31",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR23774_00",
+      "name": "Hades",
+      "platform": "PS5",
+      "first_trophy": "2021-08-18",
+      "earliest_release": "2021-08-13",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR09525_00",
+      "name": "HEAVY RAIN™",
+      "platform": "PS4",
+      "first_trophy": "2021-07-24",
+      "earliest_release": "2016-03-01",
+      "status": "consistent"
+    },
+    {
+      "id": "NPWR22506_00",
+      "name": "A Plague Tale: Innocence",
+      "platform": "PS5",
+      "first_trophy": "2021-07-15",
+      "earliest_release": "2021-07-06",
+      "status": "consistent"
+    }
+  ]
+}
