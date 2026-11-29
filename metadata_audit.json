@@ -1,0 +1,1230 @@
+{
+  "generated_from": "2026-11-29T13:23:38.784343+00:00",
+  "method": "Title and platform screening; not independent edition verification",
+  "games": [
+    {
+      "psn_id": "NPWR21085_00",
+      "psn_title": "Grand Theft Auto VI",
+      "platform": "PS5",
+      "igdb_id": 52189,
+      "igdb_title": "Grand Theft Auto VI",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR57003_00",
+      "psn_title": "Warhammer Survivors",
+      "platform": "PS5",
+      "igdb_id": 376145,
+      "igdb_title": "Warhammer Survivors",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR54095_00",
+      "psn_title": "Ball X Pit",
+      "platform": "PS5",
+      "igdb_id": 346035,
+      "igdb_title": "Ball x Pit",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR51491_00",
+      "psn_title": "BlazBlue Entropy Effect X",
+      "platform": "PS5",
+      "igdb_id": 377236,
+      "igdb_title": "BlazBlue: Entropy Effect X",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22810_00",
+      "psn_title": "Diablo IV",
+      "platform": "PS5",
+      "igdb_id": 125165,
+      "igdb_title": "Diablo IV",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR42963_00",
+      "psn_title": "Vampire Survivors",
+      "platform": "PS5",
+      "igdb_id": 186725,
+      "igdb_title": "Vampire Survivors",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR59398_00",
+      "psn_title": "Hades II",
+      "platform": "PS5",
+      "igdb_id": 228525,
+      "igdb_title": "Hades II",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR45420_00",
+      "psn_title": "Yet Another Zombie Survivors",
+      "platform": "PS5",
+      "igdb_id": 224692,
+      "igdb_title": "Yet Another Zombie Survivors",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR13822_00",
+      "psn_title": "Assassin's Creed® Odyssey",
+      "platform": "PS4",
+      "igdb_id": 103054,
+      "igdb_title": "Assassin's Creed Odyssey",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR45406_00",
+      "psn_title": "Marathon",
+      "platform": "PS5",
+      "igdb_id": 250630,
+      "igdb_title": "Marathon",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR53023_00",
+      "psn_title": "Vampire Crawlers",
+      "platform": "PS5",
+      "igdb_id": 378229,
+      "igdb_title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR45823_00",
+      "psn_title": "Starfield",
+      "platform": "PS5",
+      "igdb_id": 96437,
+      "igdb_title": "Starfield",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR07862_00",
+      "psn_title": "Borderlands™ 2",
+      "platform": "PS4",
+      "igdb_id": 1011,
+      "igdb_title": "Borderlands 2",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR32668_00",
+      "psn_title": "Persona 4 Golden",
+      "platform": "PS4",
+      "igdb_id": 234702,
+      "igdb_title": "Persona 4 Golden",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR36526_00",
+      "psn_title": "Disgaea 7: Vows of the Virtueless",
+      "platform": "PS5",
+      "igdb_id": 214530,
+      "igdb_title": "Disgaea 7: Vows of the Virtueless",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR50656_00",
+      "psn_title": "Battlefield™ 6",
+      "platform": "PS5",
+      "igdb_id": 317407,
+      "igdb_title": "Battlefield 6",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR38107_00",
+      "psn_title": "Monster Hunter Stories",
+      "platform": "PS4",
+      "igdb_id": 287848,
+      "igdb_title": "Monster Hunter Stories",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR50148_00",
+      "psn_title": "Keeper's Toll",
+      "platform": "PS5",
+      "igdb_id": 216882,
+      "igdb_title": "Keeper's Toll",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR50710_00",
+      "psn_title": "Nioh 3",
+      "platform": "PS5",
+      "igdb_id": 347123,
+      "igdb_title": "Nioh 3",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR11830_00",
+      "psn_title": "Digimon World: Next Order.",
+      "platform": "PS4",
+      "igdb_id": 13561,
+      "igdb_title": "Digimon World: Next Order",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR14318_00",
+      "psn_title": "CODE VEIN",
+      "platform": "PS4",
+      "igdb_id": 28168,
+      "igdb_title": "Code Vein",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR40447_00",
+      "psn_title": "Astral Ascent",
+      "platform": "PS5",
+      "igdb_id": 180876,
+      "igdb_title": "Astral Ascent",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR53014_00",
+      "psn_title": "Halls of Torment",
+      "platform": "PS5",
+      "igdb_id": 235846,
+      "igdb_title": "Halls of Torment",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR46863_00",
+      "psn_title": "WARRIORS: Abyss",
+      "platform": "PS5",
+      "igdb_id": 331203,
+      "igdb_title": "Warriors: Abyss",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR06140_00",
+      "psn_title": "Tales from the Borderlands",
+      "platform": "PS3, PS4",
+      "igdb_id": 6707,
+      "igdb_title": "Tales from the Borderlands",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21564_00",
+      "psn_title": "Borderlands® 4",
+      "platform": "PS5",
+      "igdb_id": 314246,
+      "igdb_title": "Borderlands 4",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR45399_00",
+      "psn_title": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "platform": "PS5",
+      "igdb_id": 317317,
+      "igdb_title": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR44496_00",
+      "psn_title": "Vampire Survivors Additional",
+      "platform": "PS4",
+      "igdb_id": 186725,
+      "igdb_title": "Vampire Survivors",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR14598_00",
+      "psn_title": "Borderlands®: Game of the Year Edition",
+      "platform": "PS4",
+      "igdb_id": 21758,
+      "igdb_title": "Borderlands: Game of the Year Edition",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR52059_00",
+      "psn_title": "Absolum",
+      "platform": "PS5",
+      "igdb_id": 334239,
+      "igdb_title": "Absolum",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR44200_00",
+      "psn_title": "Vampire Survivors",
+      "platform": "PS4",
+      "igdb_id": 186725,
+      "igdb_title": "Vampire Survivors",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR25220_00",
+      "psn_title": "Warhammer 40,000: Space Marine 2",
+      "platform": "PS5",
+      "igdb_id": 185252,
+      "igdb_title": "Warhammer 40,000: Space Marine II",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR50668_00",
+      "psn_title": "The Rogue Prince of Persia",
+      "platform": "PS5",
+      "igdb_id": 296843,
+      "igdb_title": "The Rogue Prince of Persia",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR32108_00",
+      "psn_title": "Dragon's Dogma 2",
+      "platform": "PS5",
+      "igdb_id": 115060,
+      "igdb_title": "Dragon's Dogma II",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR15895_00",
+      "psn_title": "Tom Clancy’s The Division®2",
+      "platform": "PS4",
+      "igdb_id": 90099,
+      "igdb_title": "Tom Clancy's The Division 2",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR35316_00",
+      "psn_title": "FINAL FANTASY VII REBIRTH",
+      "platform": "PS5",
+      "igdb_id": 133236,
+      "igdb_title": "Final Fantasy VII Rebirth",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR44031_00",
+      "psn_title": "ELDEN RING NIGHTREIGN",
+      "platform": "PS5",
+      "igdb_id": 325591,
+      "igdb_title": "Elden Ring Nightreign",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR25668_00",
+      "psn_title": "Rise of the Ronin",
+      "platform": "PS5",
+      "igdb_id": 217594,
+      "igdb_title": "Rise of the Ronin",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21904_00",
+      "psn_title": "DEATH STRANDING 2: ON THE BEACH",
+      "platform": "PS5, PSPC",
+      "igdb_id": 228530,
+      "igdb_title": "Death Stranding 2: On the Beach",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR29948_00",
+      "psn_title": "MONSTER HUNTER RISE",
+      "platform": "PS5",
+      "igdb_id": 138950,
+      "igdb_title": "Monster Hunter Rise",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR19955_00",
+      "psn_title": "FINAL FANTASY XVI",
+      "platform": "PS5",
+      "igdb_id": 31551,
+      "igdb_title": "Final Fantasy XVI",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR37315_00",
+      "psn_title": "Punch Club 2: Fast Forward",
+      "platform": "PS5",
+      "igdb_id": 55916,
+      "igdb_title": "Punch Club 2: Fast Forward",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR11521_00",
+      "psn_title": "Punch Club",
+      "platform": "PS4",
+      "igdb_id": 15931,
+      "igdb_title": "Punch Club",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR39144_00",
+      "psn_title": "Clair Obscur: Expedition 33",
+      "platform": "PS5",
+      "igdb_id": 305152,
+      "igdb_title": "Clair Obscur: Expedition 33",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR29107_00",
+      "psn_title": "Inscryption",
+      "platform": "PS5",
+      "igdb_id": 139090,
+      "igdb_title": "Inscryption",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR25347_00",
+      "psn_title": "Metaphor: ReFantazio",
+      "platform": "PS5",
+      "igdb_id": 26602,
+      "igdb_title": "Metaphor: ReFantazio",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR29738_00",
+      "psn_title": "Monster Hunter Wilds",
+      "platform": "PS5",
+      "igdb_id": 279661,
+      "igdb_title": "Monster Hunter Wilds",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR42066_00",
+      "psn_title": "Balatro",
+      "platform": "PS5",
+      "igdb_id": 251833,
+      "igdb_title": "Balatro",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21360_00",
+      "psn_title": "Nioh 2",
+      "platform": "PS5",
+      "igdb_id": 143350,
+      "igdb_title": "Nioh 2 Remastered: The Complete Edition",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR28289_00",
+      "psn_title": "XDefiant",
+      "platform": "PS5",
+      "igdb_id": 159029,
+      "igdb_title": "XDefiant",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR36088_00",
+      "psn_title": "Baldur's Gate 3",
+      "platform": "PS5",
+      "igdb_id": 119171,
+      "igdb_title": "Baldur's Gate III",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21563_00",
+      "psn_title": "Tiny Tina's Wonderlands",
+      "platform": "PS5",
+      "igdb_id": 152061,
+      "igdb_title": "Tiny Tina's Wonderlands",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22392_00",
+      "psn_title": "God of War Ragnarök",
+      "platform": "PS5, PSPC",
+      "igdb_id": 112875,
+      "igdb_title": "God of War Ragnarök",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR26504_00",
+      "psn_title": "Unicorn Overlord",
+      "platform": "PS5",
+      "igdb_id": 68353,
+      "igdb_title": "Unicorn Overlord",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22372_00",
+      "psn_title": "Tales of Arise",
+      "platform": "PS5",
+      "igdb_id": 119270,
+      "igdb_title": "Tales of Arise",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR28640_00",
+      "psn_title": "Remnant 2",
+      "platform": "PS5",
+      "igdb_id": 228535,
+      "igdb_title": "Remnant II",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR20652_00",
+      "psn_title": "Helldivers 2",
+      "platform": "PS5",
+      "igdb_id": 250616,
+      "igdb_title": "Helldivers 2",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR15468_00",
+      "psn_title": "Children of Morta",
+      "platform": "PS4",
+      "igdb_id": 36198,
+      "igdb_title": "Children of Morta",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR08609_00",
+      "psn_title": "Bastion",
+      "platform": "PS4, PS_VITA",
+      "igdb_id": 1983,
+      "igdb_title": "Bastion",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR14900_00",
+      "psn_title": "Valkyria Chronicles 4",
+      "platform": "PS4",
+      "igdb_id": 75848,
+      "igdb_title": "Valkyria Chronicles 4",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR42475_00",
+      "psn_title": "Monster Train",
+      "platform": "PS5",
+      "igdb_id": 129483,
+      "igdb_title": "Monster Train",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22798_00",
+      "psn_title": "Marvel's Midnight Suns",
+      "platform": "PS5",
+      "igdb_id": 165347,
+      "igdb_title": "Marvel's Midnight Suns",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR36570_00",
+      "psn_title": "Lies of P",
+      "platform": "PS5",
+      "igdb_id": 148241,
+      "igdb_title": "Lies of P",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR24695_00",
+      "psn_title": "Cyberpunk 2077",
+      "platform": "PS5",
+      "igdb_id": 1877,
+      "igdb_title": "Cyberpunk 2077",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR31904_00",
+      "psn_title": "Fallout 4",
+      "platform": "PS5",
+      "igdb_id": 9630,
+      "igdb_title": "Fallout 4",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR06540_00",
+      "psn_title": "Transistor",
+      "platform": "PS4",
+      "igdb_id": 3022,
+      "igdb_title": "Transistor",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR34392_00",
+      "psn_title": "GrimGrimoire OnceMore",
+      "platform": "PS5",
+      "igdb_id": 197949,
+      "igdb_title": "GrimGrimoire OnceMore",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR41950_00",
+      "psn_title": "DAVE THE DIVER",
+      "platform": "PS5",
+      "igdb_id": 203722,
+      "igdb_title": "Dave the Diver",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR37983_00",
+      "psn_title": "Like a Dragon Gaiden: The Man Who Erased His Name",
+      "platform": "PS5",
+      "igdb_id": 217624,
+      "igdb_title": "Like a Dragon Gaiden: The Man Who Erased His Name",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR27969_00",
+      "psn_title": "Like a Dragon: Infinite Wealth",
+      "platform": "PS5",
+      "igdb_id": 217623,
+      "igdb_title": "Like a Dragon: Infinite Wealth",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR26589_00",
+      "psn_title": "Uncharted™: Legacy of Thieves Collection",
+      "platform": "PS5",
+      "igdb_id": 168670,
+      "igdb_title": "Uncharted: Legacy of Thieves Collection",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR23705_00",
+      "psn_title": "Voice of Cards: The Isle Dragon Roars\n",
+      "platform": "PS4",
+      "igdb_id": 171768,
+      "igdb_title": "Voice of Cards: The Isle Dragon Roars",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR27198_00",
+      "psn_title": "Wo Long: Fallen Dynasty",
+      "platform": "PS5",
+      "igdb_id": 204628,
+      "igdb_title": "Wo Long: Fallen Dynasty",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR00501_00",
+      "psn_title": "Wolverine Trophies",
+      "platform": "PS3",
+      "igdb_id": 20478,
+      "igdb_title": "X-Men Origins: Wolverine Uncaged Edition",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR04784_00",
+      "psn_title": "Ys: Memories of Celceta",
+      "platform": "PS4, PS_VITA",
+      "igdb_id": 15457,
+      "igdb_title": "Ys: Memories of Celceta",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR14624_00",
+      "psn_title": "ZONE OF THE ENDERS THE 2nd RUNNER : M∀RS",
+      "platform": "PS4",
+      "igdb_id": 68284,
+      "igdb_title": "Zone of The Enders: The 2nd Runner Mars",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR24322_00",
+      "psn_title": "Hades",
+      "platform": "PS4",
+      "igdb_id": 113112,
+      "igdb_title": "Hades",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR10267_00",
+      "psn_title": "Tales of Berseria",
+      "platform": "PS3, PS4",
+      "igdb_id": 18812,
+      "igdb_title": "Tales of Berseria",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR09801_00",
+      "psn_title": "Uncharted 3: Drake’s Deception™ Remastered",
+      "platform": "PS4",
+      "igdb_id": 41876,
+      "igdb_title": "Uncharted 3: Drake's Deception Remastered",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR04936_00",
+      "psn_title": "Destiny",
+      "platform": "PS3, PS4",
+      "igdb_id": 1939,
+      "igdb_title": "Destiny",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR09799_00",
+      "psn_title": "Uncharted 2: Among Thieves™ Remastered",
+      "platform": "PS4",
+      "igdb_id": 41877,
+      "igdb_title": "Uncharted 2: Among Thieves Remastered",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR09798_00",
+      "psn_title": "Uncharted: Drake’s Fortune™ Remastered",
+      "platform": "PS4",
+      "igdb_id": 41878,
+      "igdb_title": "Uncharted: Drake's Fortune Remastered",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR05974_00",
+      "psn_title": "Diablo III: Reaper of Souls",
+      "platform": "PS4",
+      "igdb_id": 3182,
+      "igdb_title": "Diablo III: Reaper of Souls",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21361_00",
+      "psn_title": "Nioh",
+      "platform": "PS5",
+      "igdb_id": 143349,
+      "igdb_title": "Nioh Remastered: Complete Edition",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR26529_00",
+      "psn_title": "Life is Strange: Before the Storm Remastered",
+      "platform": "PS4",
+      "igdb_id": 144776,
+      "igdb_title": "Life Is Strange: Before the Storm Remastered",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22563_00",
+      "psn_title": "Life is Strange™ Remastered",
+      "platform": "PS4",
+      "igdb_id": 144775,
+      "igdb_title": "Life Is Strange Remastered",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR15240_00",
+      "psn_title": "Monster Hunter World: Iceborne",
+      "platform": "PS4",
+      "igdb_id": 113344,
+      "igdb_title": "Monster Hunter: World - Iceborne",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR11631_00",
+      "psn_title": "Monster Hunter: World",
+      "platform": "PS4",
+      "igdb_id": 36926,
+      "igdb_title": "Monster Hunter: World",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22028_00",
+      "psn_title": "FINAL FANTASY VII REMAKE",
+      "platform": "PS5",
+      "igdb_id": 11169,
+      "igdb_title": "Final Fantasy VII Remake",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR10600_00",
+      "psn_title": "RESIDENT EVIL 5",
+      "platform": "PS4",
+      "igdb_id": 23215,
+      "igdb_title": "Resident Evil 5 Remastered",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR10785_00",
+      "psn_title": "South Park™: The Stick of Truth™",
+      "platform": "PS4",
+      "igdb_id": 1262,
+      "igdb_title": "South Park: The Stick of Truth",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR12518_00",
+      "psn_title": "God of War",
+      "platform": "PS4",
+      "igdb_id": 19560,
+      "igdb_title": "God of War",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR11424_00",
+      "psn_title": "Assassin's Creed® Origins",
+      "platform": "PS4",
+      "igdb_id": 28540,
+      "igdb_title": "Assassin's Creed Origins",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21073_00",
+      "psn_title": "Cuphead",
+      "platform": "PS4",
+      "igdb_id": 9061,
+      "igdb_title": "Cuphead",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR20006_00",
+      "psn_title": "Deathloop",
+      "platform": "PS5",
+      "igdb_id": 113598,
+      "igdb_title": "Deathloop",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22721_00",
+      "psn_title": "Ys IX: Monstrum Nox",
+      "platform": "PS4",
+      "igdb_id": 113431,
+      "igdb_title": "Ys IX: Monstrum Nox",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR13712_00",
+      "psn_title": "Ys VIII -Lacrimosa of DANA-",
+      "platform": "PS4",
+      "igdb_id": 27304,
+      "igdb_title": "Ys VIII: Lacrimosa of Dana",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR15943_00",
+      "psn_title": "Mutant Year Zero: Road to Eden",
+      "platform": "PS4",
+      "igdb_id": 89560,
+      "igdb_title": "Mutant Year Zero: Road to Eden",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR27755_00",
+      "psn_title": "What Remains of Edith Finch",
+      "platform": "PS5",
+      "igdb_id": 11233,
+      "igdb_title": "What Remains of Edith Finch",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR22499_00",
+      "psn_title": "Yakuza: Like A Dragon",
+      "platform": "PS5",
+      "igdb_id": 36550,
+      "igdb_title": "Yakuza: Like a Dragon",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR11435_00",
+      "psn_title": "Assassin's Creed® II",
+      "platform": "PS4",
+      "igdb_id": 221822,
+      "igdb_title": "Assassin's Creed II",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR10876_00",
+      "psn_title": "FINAL FANTASY XV",
+      "platform": "PS4",
+      "igdb_id": 359,
+      "igdb_title": "Final Fantasy XV",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR08983_00",
+      "psn_title": "NieR:Automata",
+      "platform": "PS4",
+      "igdb_id": 11208,
+      "igdb_title": "NieR:Automata",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR25067_00",
+      "psn_title": "ELDEN RING™",
+      "platform": "PS5",
+      "igdb_id": 119133,
+      "igdb_title": "Elden Ring",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR07895_00",
+      "psn_title": "The Witcher 3: Wild Hunt",
+      "platform": "PS4",
+      "igdb_id": 1942,
+      "igdb_title": "The Witcher 3: Wild Hunt",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR27620_00",
+      "psn_title": "Gran Turismo 7",
+      "platform": "PS4",
+      "igdb_id": 101006,
+      "igdb_title": "Gran Turismo 7",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR20919_00",
+      "psn_title": "Gran Turismo 7",
+      "platform": "PS5",
+      "igdb_id": 101006,
+      "igdb_title": "Gran Turismo 7",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR16758_00",
+      "psn_title": "13 Sentinels: Aegis Rim",
+      "platform": "PS4",
+      "igdb_id": 28337,
+      "igdb_title": "13 Sentinels: Aegis Rim",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR05818_00",
+      "psn_title": "Bloodborne",
+      "platform": "PS4",
+      "igdb_id": 7334,
+      "igdb_title": "Bloodborne",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21586_00",
+      "psn_title": "Marvel's Guardians of the Galaxy",
+      "platform": "PS5",
+      "igdb_id": 152249,
+      "igdb_title": "Marvel's Guardians of the Galaxy",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR10696_00",
+      "psn_title": "Odin Sphere Leifthrasir",
+      "platform": "PS3, PS4, PS_VITA",
+      "igdb_id": 15709,
+      "igdb_title": "Odin Sphere: Leifthrasir",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR12128_00",
+      "psn_title": "Ark: Survival Evolved",
+      "platform": "PS4",
+      "igdb_id": 10239,
+      "igdb_title": "Ark: Survival Evolved",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR26567_00",
+      "psn_title": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "platform": "PS4",
+      "igdb_id": 180298,
+      "igdb_title": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR20004_00",
+      "psn_title": "Returnal",
+      "platform": "PS5",
+      "igdb_id": 134584,
+      "igdb_title": "Returnal",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR03852_00",
+      "psn_title": "Dragon's Crown",
+      "platform": "PS3, PS4, PS_VITA",
+      "igdb_id": 3002,
+      "igdb_title": "Dragon's Crown",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR11056_00",
+      "psn_title": "Destiny 2",
+      "platform": "PS4",
+      "igdb_id": 25657,
+      "igdb_title": "Destiny 2",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR21575_00",
+      "psn_title": "Destiny 2",
+      "platform": "PS5",
+      "igdb_id": 25657,
+      "igdb_title": "Destiny 2",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR11262_00",
+      "psn_title": "Anthem",
+      "platform": "PS4",
+      "igdb_id": 36950,
+      "igdb_title": "Anthem",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR06616_00",
+      "psn_title": "The Order: 1886",
+      "platform": "PS4",
+      "igdb_id": 3048,
+      "igdb_title": "The Order: 1886",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR20842_00",
+      "psn_title": "Ratchet & Clank: Rift Apart",
+      "platform": "PS5",
+      "igdb_id": 134582,
+      "igdb_title": "Ratchet & Clank: Rift Apart",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR12877_00",
+      "psn_title": "What Remains of Edith Finch",
+      "platform": "PS4",
+      "igdb_id": 11233,
+      "igdb_title": "What Remains of Edith Finch",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR21859_00",
+      "psn_title": "DEATH STRANDING DIRECTOR'S CUT",
+      "platform": "PS5",
+      "igdb_id": 152063,
+      "igdb_title": "Death Stranding: Director's Cut",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21870_00",
+      "psn_title": "Call of Duty® Vanguard®",
+      "platform": "PS5",
+      "igdb_id": 165067,
+      "igdb_title": "Call of Duty: Vanguard",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR13363_00",
+      "psn_title": "Pyre",
+      "platform": "PS4",
+      "igdb_id": 18822,
+      "igdb_title": "Pyre",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR17628_00",
+      "psn_title": "Slay the Spire",
+      "platform": "PS4",
+      "igdb_id": 40477,
+      "igdb_title": "Slay the Spire",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR07240_00",
+      "psn_title": "The Wolf Among Us",
+      "platform": "PS4",
+      "igdb_id": 2993,
+      "igdb_title": "The Wolf Among Us",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR21468_00",
+      "psn_title": "Legendary Edition: Mass Effect 3",
+      "platform": "PS4",
+      "igdb_id": 140839,
+      "igdb_title": "Mass Effect Legendary Edition",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR21469_00",
+      "psn_title": "Mass Effect: Legendary Edition",
+      "platform": "PS4",
+      "igdb_id": 140839,
+      "igdb_title": "Mass Effect Legendary Edition",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR21467_00",
+      "psn_title": "Legendary Edition: Mass Effect 2",
+      "platform": "PS4",
+      "igdb_id": 140839,
+      "igdb_title": "Mass Effect Legendary Edition",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR20850_00",
+      "psn_title": "Legendary Edition: Mass Effect",
+      "platform": "PS4",
+      "igdb_id": 140839,
+      "igdb_title": "Mass Effect Legendary Edition",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR07897_00",
+      "psn_title": "DARK SOULS III",
+      "platform": "PS4",
+      "igdb_id": 11133,
+      "igdb_title": "Dark Souls III",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR20277_00",
+      "psn_title": "Demon's Souls",
+      "platform": "PS5",
+      "igdb_id": 134606,
+      "igdb_title": "Demon's Souls",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR19152_00",
+      "psn_title": "Persona 5 Royal",
+      "platform": "PS4",
+      "igdb_id": 114283,
+      "igdb_title": "Persona 5 Royal",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR23774_00",
+      "psn_title": "Hades",
+      "platform": "PS5",
+      "igdb_id": 113112,
+      "igdb_title": "Hades",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": true
+    },
+    {
+      "psn_id": "NPWR09525_00",
+      "psn_title": "HEAVY RAIN™",
+      "platform": "PS4",
+      "igdb_id": 493,
+      "igdb_title": "Heavy Rain",
+      "review_status": "edition_review_required",
+      "shared_igdb_id": false
+    },
+    {
+      "psn_id": "NPWR22506_00",
+      "psn_title": "A Plague Tale: Innocence",
+      "platform": "PS5",
+      "igdb_id": 27316,
+      "igdb_title": "A Plague Tale: Innocence",
+      "review_status": "screened_not_independently_verified",
+      "shared_igdb_id": false
+    }
+  ]
+}
