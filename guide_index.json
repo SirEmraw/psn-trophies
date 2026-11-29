@@ -77,8 +77,22 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/assassins-creed-odyssey-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": 51,
+          "verification": "sample_names_and_count",
+          "difficulty": 3.5,
+          "hours": [
+            60,
+            70
+          ]
+        }
+      ],
       "active": true
     },
     {
@@ -130,8 +144,22 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PlayStationTrophies",
+          "url": "https://www.playstationtrophies.org/game/borderlands-2-the-handsome-collection/guide/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": 51,
+          "verification": "sample_names_and_count",
+          "difficulty": 5,
+          "hours": [
+            40,
+            80
+          ]
+        }
+      ],
       "active": true
     },
     {
@@ -242,8 +270,17 @@
         "gold": 5,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/the-division-2-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": null,
+          "verification": "sample_names"
+        }
+      ],
       "active": true
     },
     {
@@ -256,8 +293,22 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/death-stranding-2-on-the-beach-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": 55,
+          "verification": "sample_names_and_count",
+          "difficulty": 3,
+          "hours": [
+            70,
+            100
+          ]
+        }
+      ],
       "active": true
     },
     {
@@ -328,8 +379,19 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/monster-hunter-world-iceborne-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": 50,
+          "verification": "count_only",
+          "difficulty": 5,
+          "hours_min": 400
+        }
+      ],
       "active": true
     },
     {
@@ -342,8 +404,17 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/monster-hunter-world-trophy-guide-roadmap/",
+          "checked_at": "2026-11-29",
+          "coverage": "base_game",
+          "guide_total": null,
+          "verification": "sample_names"
+        }
+      ],
       "active": true
     }
   ]
