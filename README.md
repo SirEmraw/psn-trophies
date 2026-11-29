@@ -14,3 +14,6 @@ PSN daily; IGDB weekly. Secrets stay in GitHub Actions. Historical review artifa
 
 ## Community context (separate from guides)
 Reddit is an optional on-demand source for player experiences, platinum enjoyment, difficulty, grind, bugs and alternative strategies. Cite actual relevant threads, distinguish anecdotes from verified facts, check platform/version and date, and do not imply consensus from isolated comments. Reddit is not a fifth guide provider. No bulk collection or scheduled Reddit monitoring is required.
+
+## Personal gamer profile
+Read `gamer_profile.json` for stable explicit preferences. Read live PSN and IGDB data for recommendations; do not infer enjoyment solely from completion. Keep confirmed tastes separate from inferred patterns.
