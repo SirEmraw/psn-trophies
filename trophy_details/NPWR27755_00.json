@@ -1,0 +1,168 @@
+{
+ "id": "NPWR27755_00",
+ "name": "What Remains of Edith Finch",
+ "platform": "PS5",
+ "progress": 100,
+ "earned": {
+  "bronze": 0,
+  "silver": 0,
+  "gold": 11,
+  "platinum": 1
+ },
+ "defined": {
+  "bronze": 0,
+  "silver": 0,
+  "gold": 11,
+  "platinum": 1
+ },
+ "has_platinum": true,
+ "platinum_earned": true,
+ "last_updated": "2022-09-08T11:11:58+00:00",
+ "trophies": [
+  {
+   "id": 0,
+   "group_id": "default",
+   "name": "All Done",
+   "description": "Unlock all trophies",
+   "type": "PLATINUM",
+   "rarity": "RARE",
+   "earn_rate": "19.6",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-08T11:11:59+00:00"
+  },
+  {
+   "id": 1,
+   "group_id": "default",
+   "name": "Everything Ends",
+   "description": "Finish all stories",
+   "type": "GOLD",
+   "rarity": "COMMON",
+   "earn_rate": "50.1",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-08T11:11:59+00:00"
+  },
+  {
+   "id": 2,
+   "group_id": "default",
+   "name": "A Closer Look",
+   "description": "Look in all peepholes and telescopes long enough to hear Edith's commentary",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "28.5",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T21:13:39+00:00"
+  },
+  {
+   "id": 3,
+   "group_id": "default",
+   "name": "All Roads",
+   "description": "Take both paths to the house",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "30.7",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T22:11:28+00:00"
+  },
+  {
+   "id": 4,
+   "group_id": "default",
+   "name": "Great Owl",
+   "description": "Catch 2 rabbits with only 2 swoops",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "26.8",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T21:54:53+00:00"
+  },
+  {
+   "id": 5,
+   "group_id": "default",
+   "name": "Let Him Finish",
+   "description": "Let the drunken sailor finish his song",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "22.3",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T21:59:37+00:00"
+  },
+  {
+   "id": 6,
+   "group_id": "default",
+   "name": "Clear the Table",
+   "description": "Clear all balls off the pool table",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "22.1",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T22:03:46+00:00"
+  },
+  {
+   "id": 7,
+   "group_id": "default",
+   "name": "G-R-E-G-O-R-Y",
+   "description": "Knock all the letters of Gregory's name into the bathtub",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "30.8",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T22:05:34+00:00"
+  },
+  {
+   "id": 8,
+   "group_id": "default",
+   "name": "Thanks, Johann!",
+   "description": "See Johann's name in the ending credits",
+   "type": "GOLD",
+   "rarity": "COMMON",
+   "earn_rate": "50.4",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T21:42:32+00:00"
+  },
+  {
+   "id": 9,
+   "group_id": "default",
+   "name": "Loop-de-loop-de-loop",
+   "description": "Play Calvin's story again",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "23.8",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T22:08:48+00:00"
+  },
+  {
+   "id": 10,
+   "group_id": "default",
+   "name": "Wildlife Photographer",
+   "description": "Take a picture of the rabbit outside Odin Finch National Park",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "20.5",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T21:45:02+00:00"
+  },
+  {
+   "id": 11,
+   "group_id": "default",
+   "name": "Replay a Story",
+   "description": "Replay a story after completing the game",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "34.4",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2022-09-07T21:43:37+00:00"
+  }
+ ],
+ "detail_status": "complete"
+}

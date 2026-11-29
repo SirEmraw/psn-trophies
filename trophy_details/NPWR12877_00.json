@@ -1,0 +1,132 @@
+{
+ "id": "NPWR12877_00",
+ "name": "What Remains of Edith Finch",
+ "platform": "PS4",
+ "progress": 100,
+ "earned": {
+  "bronze": 6,
+  "silver": 1,
+  "gold": 2,
+  "platinum": 0
+ },
+ "defined": {
+  "bronze": 6,
+  "silver": 1,
+  "gold": 2,
+  "platinum": 0
+ },
+ "has_platinum": false,
+ "platinum_earned": false,
+ "last_updated": "2021-12-23T12:01:38+00:00",
+ "trophies": [
+  {
+   "id": 0,
+   "group_id": "default",
+   "name": "Everything Ends",
+   "description": "Finish all stories",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "47.7",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-22T19:35:35+00:00"
+  },
+  {
+   "id": 1,
+   "group_id": "default",
+   "name": "A Closer Look",
+   "description": "Look in all peepholes and telescopes long enough to hear Edith's commentary",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "20.3",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-23T12:01:36+00:00"
+  },
+  {
+   "id": 2,
+   "group_id": "default",
+   "name": "All Roads",
+   "description": "Take both paths to the house",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "22.7",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-23T10:56:53+00:00"
+  },
+  {
+   "id": 3,
+   "group_id": "default",
+   "name": "Great Owl",
+   "description": "Catch 2 rabbits with only 2 swoops",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "19.2",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-22T19:48:02+00:00"
+  },
+  {
+   "id": 4,
+   "group_id": "default",
+   "name": "Let Him Finish",
+   "description": "Let the drunken sailor finish his song",
+   "type": "BRONZE",
+   "rarity": "VERY_RARE",
+   "earn_rate": "13.6",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-22T19:52:22+00:00"
+  },
+  {
+   "id": 5,
+   "group_id": "default",
+   "name": "Clear the Table",
+   "description": "Clear all balls off the pool table",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "15.8",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-23T11:28:07+00:00"
+  },
+  {
+   "id": 6,
+   "group_id": "default",
+   "name": "G-R-E-G-O-R-Y",
+   "description": "Knock all the letters of Gregory's name into the bathtub",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "24.5",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-22T19:41:26+00:00"
+  },
+  {
+   "id": 7,
+   "group_id": "default",
+   "name": "Thanks, Johann!",
+   "description": "See Johann's name in the ending credits",
+   "type": "SILVER",
+   "rarity": "RARE",
+   "earn_rate": "49.3",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-22T19:36:37+00:00"
+  },
+  {
+   "id": 8,
+   "group_id": "default",
+   "name": "Loop-de-loop-de-loop",
+   "description": "Play Calvin's story again",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "16.5",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-12-23T10:46:03+00:00"
+  }
+ ],
+ "detail_status": "complete"
+}

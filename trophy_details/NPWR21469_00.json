@@ -1,0 +1,156 @@
+{
+ "id": "NPWR21469_00",
+ "name": "Mass Effect: Legendary Edition",
+ "platform": "PS4",
+ "progress": 100,
+ "earned": {
+  "bronze": 5,
+  "silver": 5,
+  "gold": 1,
+  "platinum": 0
+ },
+ "defined": {
+  "bronze": 5,
+  "silver": 5,
+  "gold": 1,
+  "platinum": 0
+ },
+ "has_platinum": false,
+ "platinum_earned": false,
+ "last_updated": "2021-10-17T19:45:20+00:00",
+ "trophies": [
+  {
+   "id": 0,
+   "group_id": "default",
+   "name": "Insanity I",
+   "description": "Complete Mass Effect 1, 2 or 3 on Insanity without changing difficulty",
+   "type": "SILVER",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "3.6",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-07T12:53:44+00:00"
+  },
+  {
+   "id": 1,
+   "group_id": "default",
+   "name": "Insanity II",
+   "description": "Complete two games in Mass Effect Legendary Edition on Insanity without changing difficulty",
+   "type": "SILVER",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "2.3",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-10T17:04:36+00:00"
+  },
+  {
+   "id": 2,
+   "group_id": "default",
+   "name": "Insanity III",
+   "description": "Complete all three games in Mass Effect Legendary Edition on Insanity without changing difficulty",
+   "type": "SILVER",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "1.7",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-17T19:45:18+00:00"
+  },
+  {
+   "id": 3,
+   "group_id": "default",
+   "name": "Paramour I",
+   "description": "Establish a romantic relationship in Mass Effect 1, 2 or 3",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "29.4",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-07T11:49:16+00:00"
+  },
+  {
+   "id": 4,
+   "group_id": "default",
+   "name": "Paramour II",
+   "description": "Establish or rekindle a romantic relationship in two games in Mass Effect Legendary Edition",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "19.4",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-10T16:20:09+00:00"
+  },
+  {
+   "id": 5,
+   "group_id": "default",
+   "name": "Paramour III",
+   "description": "Establish or rekindle a romantic relationship in all three games in Mass Effect Legendary Edition",
+   "type": "SILVER",
+   "rarity": "VERY_RARE",
+   "earn_rate": "10.2",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-15T09:49:15+00:00"
+  },
+  {
+   "id": 6,
+   "group_id": "default",
+   "name": "Long Service Medal",
+   "description": "Finish Mass Effect 1, 2 and 3 with the same character",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "17.2",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-17T19:45:15+00:00"
+  },
+  {
+   "id": 7,
+   "group_id": "default",
+   "name": "Recruit",
+   "description": "Kill 250 enemies in Mass Effect 1, 2 or 3",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "42.0",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-05T17:57:41+00:00"
+  },
+  {
+   "id": 8,
+   "group_id": "default",
+   "name": "Soldier",
+   "description": "Kill 1,000 enemies in Mass Effect 1, 2 or 3",
+   "type": "BRONZE",
+   "rarity": "RARE",
+   "earn_rate": "32.3",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-07T12:22:46+00:00"
+  },
+  {
+   "id": 9,
+   "group_id": "default",
+   "name": "Veteran",
+   "description": "Kill 2,000 enemies in Mass Effect 1, 2 or 3",
+   "type": "SILVER",
+   "rarity": "RARE",
+   "earn_rate": "26.4",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-09T20:50:38+00:00"
+  },
+  {
+   "id": 10,
+   "group_id": "default",
+   "name": "Bruiser",
+   "description": "Kill 100 enemies with melee attacks in Mass Effect 1, 2 or 3",
+   "type": "BRONZE",
+   "rarity": "VERY_RARE",
+   "earn_rate": "12.5",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2021-10-10T12:07:25+00:00"
+  }
+ ],
+ "detail_status": "complete"
+}

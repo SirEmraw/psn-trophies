@@ -1,0 +1,192 @@
+{
+ "id": "NPWR45406_00",
+ "name": "Marathon",
+ "platform": "PS5",
+ "progress": 27,
+ "earned": {
+  "bronze": 0,
+  "silver": 3,
+  "gold": 2,
+  "platinum": 0
+ },
+ "defined": {
+  "bronze": 0,
+  "silver": 3,
+  "gold": 10,
+  "platinum": 1
+ },
+ "has_platinum": true,
+ "platinum_earned": false,
+ "last_updated": "2026-05-10T11:25:15+00:00",
+ "trophies": [
+  {
+   "id": 0,
+   "group_id": "default",
+   "name": "Escape Will Make Me...",
+   "description": "Obtain all trophies in Marathon.",
+   "type": "PLATINUM",
+   "rarity": "VERY_RARE",
+   "earn_rate": "9.2",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 1,
+   "group_id": "default",
+   "name": "Welcome to Tau Ceti",
+   "description": "Complete or skip your initial run.",
+   "type": "SILVER",
+   "rarity": "COMMON",
+   "earn_rate": "94.6",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2026-04-26T18:17:25+00:00"
+  },
+  {
+   "id": 2,
+   "group_id": "default",
+   "name": "Everything Runs on CyberAcme",
+   "description": "Re-establish communication with the Sol system.",
+   "type": "SILVER",
+   "rarity": "COMMON",
+   "earn_rate": "74.1",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2026-04-26T19:59:25+00:00"
+  },
+  {
+   "id": 3,
+   "group_id": "default",
+   "name": "Run Executable",
+   "description": "Complete 21 runs.",
+   "type": "GOLD",
+   "rarity": "COMMON",
+   "earn_rate": "56.1",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2026-04-30T20:07:20+00:00"
+  },
+  {
+   "id": 4,
+   "group_id": "default",
+   "name": "Run, Repeat",
+   "description": "Exfil successfully 7 times.",
+   "type": "GOLD",
+   "rarity": "COMMON",
+   "earn_rate": "56.7",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2026-05-10T11:25:15+00:00"
+  },
+  {
+   "id": 5,
+   "group_id": "default",
+   "name": "This is Marathon",
+   "description": "Experience shell death for the first time.",
+   "type": "SILVER",
+   "rarity": "COMMON",
+   "earn_rate": "91.9",
+   "hidden": false,
+   "earned": true,
+   "earned_at": "2026-04-26T19:18:56+00:00"
+  },
+  {
+   "id": 6,
+   "group_id": "default",
+   "name": "Jackpot",
+   "description": "Loot 777 containers.",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "28.8",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 7,
+   "group_id": "default",
+   "name": "Anti-Establishment",
+   "description": "Eliminate 147 UESC units.",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "47.5",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 8,
+   "group_id": "default",
+   "name": "RIP UESC",
+   "description": "Eliminate 28 UESC Commanders.",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "25.0",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 9,
+   "group_id": "default",
+   "name": "End Run",
+   "description": "Eliminate 14 rival Runners.",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "44.8",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 10,
+   "group_id": "default",
+   "name": "Sign Here",
+   "description": "Complete 35 Contracts.",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "24.7",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 11,
+   "group_id": "default",
+   "name": "Reliable Asset",
+   "description": "Reach VIP status with a Faction.",
+   "type": "GOLD",
+   "rarity": "VERY_RARE",
+   "earn_rate": "13.7",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 12,
+   "group_id": "default",
+   "name": "Cutting Edge",
+   "description": "Unlock 7 capstone upgrades.",
+   "type": "GOLD",
+   "rarity": "RARE",
+   "earn_rate": "23.8",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 13,
+   "group_id": "default",
+   "name": "Seasoned Veteran",
+   "description": "Earn 100 Season Levels in a single season.",
+   "type": "GOLD",
+   "rarity": "VERY_RARE",
+   "earn_rate": "9.5",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  }
+ ],
+ "detail_status": "complete"
+}
