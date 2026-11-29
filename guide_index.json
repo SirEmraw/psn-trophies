@@ -22,7 +22,8 @@
       "no_guide_found": "Retry unfinished lists after 3/7/14/30 days for release ages under 30/90/365 days or older; unknown release 7 days; changed trophy coverage immediately.",
       "source_unavailable": "Access failure is not proof of absence; retry separately.",
       "completed": "Do not retry completed lists unless new unearned trophies appear."
-    }
+    },
+    "verification": "Candidate URLs are not verified guides. Only use estimates or requirements after direct source inspection and exact PSN compatibility checks."
   },
   "games": [
     {
@@ -35,15 +36,14 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
-          "source_page_verified": true,
-          "checked_at": "2026-11-29",
-          "verification": "retrieved_source_and_sample_names",
-          "coverage": "partial"
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "partial"
         }
       ],
       "active": true
@@ -60,8 +60,7 @@
       },
       "status": "pending_research",
       "sources": [],
-      "active": true,
-      "research_notes": "2026-11-29: combined search found PST trophy list, not a guide; individual checks of four providers remain pending."
+      "active": true
     },
     {
       "id": "NPWR54095_00",
@@ -75,8 +74,7 @@
       },
       "status": "pending_research",
       "sources": [],
-      "active": true,
-      "research_notes": "2026-11-29: combined search found PST trophy list, not a guide; individual checks of four providers remain pending."
+      "active": true
     },
     {
       "id": "NPWR13822_00",
@@ -88,35 +86,21 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/assassins-creed-odyssey-trophy-guide-roadmap/",
-          "source_page_verified": true,
-          "checked_at": "2026-11-29",
-          "verification": "source_and_psn_sample_match",
-          "coverage": "base_game",
-          "difficulty": 3.5,
-          "hours": [
-            60,
-            70
-          ]
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         },
         {
           "provider": "PlayStationTrophies",
           "url": "https://www.playstationtrophies.org/game/assassins-creed-odyssey/guide/",
-          "source_page_verified": true,
-          "checked_at": "2026-11-29",
-          "coverage": "base_and_dlc_candidate",
-          "verification": "base_count_conflict_53_vs_51",
-          "source_estimates": {
-            "difficulty": 3,
-            "hours": [
-              75,
-              100
-            ]
-          }
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_and_dlc_candidate"
         }
       ],
       "active": true
@@ -136,28 +120,12 @@
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/marathon-trophy-guide-roadmap/",
-          "source_page_verified": true,
-          "checked_at": "2026-11-29",
-          "verification": "source_verified_psn_match_pending",
-          "coverage": "base_game",
-          "source_estimates": {
-            "difficulty": 4,
-            "hours": [
-              50,
-              100
-            ],
-            "online": 14
-          },
-          "psn_grade_counts": [
-            0,
-            3,
-            10,
-            1
-          ]
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
-      "active": true,
-      "research_notes": "Combined web search produced no relevant guide; individual source checks still required."
+      "active": true
     },
     {
       "id": "NPWR45823_00",
@@ -169,38 +137,14 @@
         "gold": 1,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/starfield-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": 51,
-          "matched_group": "default",
-          "matched_names": [],
-          "verification": "source_and_psn_sample_match",
-          "source_page_verified": true,
-          "verification_previous": "count_only",
-          "source_estimates": {
-            "difficulty": 2,
-            "hours": [
-              75,
-              75
-            ]
-          },
-          "source_grade_counts": [
-            39,
-            10,
-            1,
-            1
-          ],
-          "psn_grade_counts": [
-            39,
-            10,
-            1,
-            1
-          ]
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -215,22 +159,14 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PlayStationTrophies",
           "url": "https://www.playstationtrophies.org/game/borderlands-2-the-handsome-collection/guide/",
-          "source_page_verified": true,
-          "checked_at": "2026-11-29",
-          "verification": "retrieved_source_and_sample_names",
-          "coverage": "partial",
-          "difficulty": 5,
-          "hours": [
-            40,
-            80
-          ],
-          "guide_total": 76,
-          "psn_total": 76
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "partial"
         }
       ],
       "active": true
@@ -245,30 +181,14 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/nioh-3-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "difficulty": 5,
-          "hours": [
-            40,
-            60
-          ],
-          "playthroughs": 1,
-          "online": 0,
-          "coverage": "base_game",
-          "base_count_match": true,
-          "guide_total": 51,
-          "matched_group": "default",
-          "matched_names": [
-            "You Are Nioh",
-            "Answering to the People"
-          ],
-          "verification": "source_roadmap_and_previous_psn_sample_match",
-          "source_page_verified": true,
-          "verification_previous": "count_or_scope_and_sample_names"
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -283,42 +203,14 @@
         "gold": 10,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/borderlands-4-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": 35,
-          "matched_group": null,
-          "matched_names": [
-            "Gear Five!",
-            "All Things Vend",
-            "Rift Incompatible"
-          ],
-          "verification": "source_and_psn_sample_match",
-          "source_page_verified": true,
-          "verification_previous": "unresolved",
-          "source_estimates": {
-            "difficulty": 5,
-            "hours": [
-              100,
-              150
-            ]
-          },
-          "source_grade_counts": [
-            17,
-            14,
-            4,
-            1
-          ],
-          "psn_grade_counts": [
-            17,
-            14,
-            4,
-            1
-          ]
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -333,27 +225,14 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/dragons-dogma-2-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "base_count_match": true,
-          "guide_total": 55,
-          "matched_group": "default",
-          "matched_names": [],
-          "verification": "source_page_and_base_grade_counts",
-          "source_page_verified": true,
-          "verification_previous": "count_only",
-          "difficulty": 5,
-          "hours": [
-            70,
-            100
-          ],
-          "online": 0,
-          "playthroughs": 1
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -368,27 +247,14 @@
         "gold": 5,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/the-division-2-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": null,
-          "verification": "source_and_psn_sample_match",
-          "source_page_verified": true,
-          "verification_previous": "sample_names",
-          "matched_names": [
-            "Platinum Agent",
-            "Hard as Nails"
-          ],
-          "difficulty": 3,
-          "hours": [
-            80,
-            80
-          ],
-          "online": 43
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -403,24 +269,14 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/death-stranding-2-on-the-beach-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": 55,
-          "verification": "source_page_and_base_grade_counts",
-          "source_page_verified": true,
-          "verification_previous": "sample_names_and_count",
-          "difficulty": 3,
-          "hours": [
-            70,
-            100
-          ],
-          "online": 3,
-          "playthroughs": 1
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -435,25 +291,21 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-rise-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "verification": "pending_source_verification"
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         },
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-rise-sunbreak-trophy-guide-roadmap/",
-          "source_page_verified": true,
-          "checked_at": "2026-11-29",
-          "coverage": "dlc",
-          "difficulty": 5,
-          "hours_min": 250,
-          "verification": "source_roadmap_and_previous_psn_sample_match"
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "dlc"
         }
       ],
       "active": true
@@ -468,45 +320,21 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/lies-of-p-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": null,
-          "matched_group": "default",
-          "matched_names": [
-            "Real boy",
-            "Free from the puppet string",
-            "Parade Master"
-          ],
-          "verification": "source_page_and_base_grade_counts",
-          "source_page_verified": true,
-          "verification_previous": "count_or_scope_and_sample_names",
-          "difficulty": 6,
-          "difficulty_easy": 5,
-          "hours_min": 50,
-          "online": 0,
-          "playthroughs": 2
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         },
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/lies-of-p-overture-dlc-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "dlc",
-          "guide_total": 11,
-          "matched_group": "001",
-          "matched_names": [
-            "Enduring Resolve",
-            "True Combat Gear Collector",
-            "Beyond Limitless Potential",
-            "Tracker of Dark Secrets"
-          ],
-          "verification": "pending_source_verification",
           "source_page_verified": false,
-          "verification_previous": "count_or_scope_and_sample_names"
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "dlc"
         }
       ],
       "active": true
@@ -521,23 +349,14 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-world-iceborne-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": 50,
-          "verification": "source_and_psn_sample_match",
-          "source_page_verified": true,
-          "verification_previous": "count_only",
-          "matched_names": [
-            "Conqueror of the Hinterlands",
-            "Master of Masters"
-          ],
-          "difficulty": 5,
-          "hours_min": 400
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
@@ -552,21 +371,14 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "pending_research",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-world-trophy-guide-roadmap/",
-          "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": null,
-          "verification": "source_and_psn_sample_match",
-          "source_page_verified": true,
-          "verification_previous": "sample_names",
-          "matched_names": [
-            "Conqueror of the New World",
-            "Welcome to the New World"
-          ]
+          "source_page_verified": false,
+          "verification": "pending_independent_source_check",
+          "candidate_coverage": "base_game"
         }
       ],
       "active": true
