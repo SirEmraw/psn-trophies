@@ -86,11 +86,6 @@
           "coverage": "base_game",
           "guide_total": 51,
           "verification": "pending_source_verification",
-          "difficulty": 3.5,
-          "hours": [
-            60,
-            70
-          ],
           "source_page_verified": false,
           "verification_previous": "sample_names_and_count"
         }
@@ -157,11 +152,6 @@
           "coverage": "base_game",
           "guide_total": 51,
           "verification": "pending_source_verification",
-          "difficulty": 5,
-          "hours": [
-            40,
-            80
-          ],
           "source_page_verified": false,
           "verification_previous": "sample_names_and_count"
         }
@@ -178,7 +168,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PowerPyx",
@@ -199,8 +189,8 @@
             "You Are Nioh",
             "Answering to the People"
           ],
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
+          "verification": "source_roadmap_and_previous_psn_sample_match",
+          "source_page_verified": true,
           "verification_previous": "count_or_scope_and_sample_names"
         }
       ],
@@ -253,13 +243,6 @@
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/dragons-dogma-2-trophy-guide-roadmap/",
           "checked_at": "2026-11-29",
-          "difficulty": 5,
-          "hours": [
-            70,
-            100
-          ],
-          "playthroughs": 1,
-          "online": 0,
           "coverage": "base_game",
           "base_count_match": true,
           "guide_total": 55,
@@ -316,11 +299,6 @@
           "coverage": "base_game",
           "guide_total": 55,
           "verification": "pending_source_verification",
-          "difficulty": 3,
-          "hours": [
-            70,
-            100
-          ],
           "source_page_verified": false,
           "verification_previous": "sample_names_and_count"
         }
@@ -342,12 +320,10 @@
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-rise-trophy-guide-roadmap/",
-          "source_page_verified": true,
+          "source_page_verified": false,
           "checked_at": "2026-11-29",
           "coverage": "base_game",
-          "difficulty": 5,
-          "hours_min": 250,
-          "verification": "platform_count_grades_sample_names"
+          "verification": "pending_source_verification"
         },
         {
           "provider": "PowerPyx",
@@ -357,7 +333,7 @@
           "coverage": "dlc",
           "difficulty": 5,
           "hours_min": 250,
-          "verification": "platform_count_grades_sample_names"
+          "verification": "source_roadmap_and_previous_psn_sample_match"
         }
       ],
       "active": true
@@ -429,8 +405,6 @@
           "coverage": "base_game",
           "guide_total": 50,
           "verification": "pending_source_verification",
-          "difficulty": 5,
-          "hours_min": 400,
           "source_page_verified": false,
           "verification_previous": "count_only"
         }
