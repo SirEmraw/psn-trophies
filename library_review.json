@@ -48,8 +48,23 @@
       "external_identity_match": false,
       "stored_grade_evidence_consistent": false,
       "review_group": "technical_game_match",
-      "edition_status": "technically_screened_not_definitively_confirmed",
-      "active_review_priority": "high"
+      "edition_status": "external_trophy_list_corroborated",
+      "active_review_priority": "high",
+      "trophy_evidence": {
+        "url": "https://www.exophase.com/game/ball-x-pit-psn/trophies/",
+        "platform": "PS5",
+        "total": 75,
+        "matched_names": [
+          "Legend of New Ballbylon",
+          "BONExYARD",
+          "Scholar",
+          "Ballbylon Has Risen",
+          "FLOODEDxSEWERS",
+          "Risen Scholar",
+          "Ballbylon Falls Again"
+        ],
+        "external_npwr_verified": false
+      }
     },
     {
       "id": "NPWR51491_00",
