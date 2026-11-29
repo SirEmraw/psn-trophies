@@ -1,1 +1,13 @@
-# psn-trophies
+# PSN trophy library
+
+## Chat lookup contract
+- `games_index.json`: authoritative PSN overview, profile, progress, platinum dates and per-game detail paths. Sort non-null `platinum_earned_at` chronologically for milestones.
+- `trophy_details/<NPWR>_00.json`: authoritative individual trophies, earned dates and DLC groups. Check `detail_status` before answering.
+- `igdb_metadata.json`: supplemental game metadata, joined by exact NPWR ID. Shared lists may have multiple platform records. Never infer purchased SKU or played console from shared lists.
+- `confirmed_editions.json`: explicit user confirmations.
+- `edition_review_queue.json`: historical targeted exceptions; not a live completeness guarantee.
+
+Always report data freshness from `generated_at`; do not infer missing data. PSN takes precedence over third-party counts. Completed lists need no repeated external review unless a concrete conflict appears.
+
+## Maintenance
+PSN daily; IGDB weekly. Secrets stay in GitHub Actions. Historical review artifacts are preserved on branch `backup-before-cleanup`. No guide integration yet.
