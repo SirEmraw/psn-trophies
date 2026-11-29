@@ -1,6 +1,5 @@
 {
-  "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/6c56e04f340a94a518211848b91013b85779d5c4/source/Models/PSN/PSN_NPWR_LIST.cs",
-  "source_blob": "6c56e04f340a94a518211848b91013b85779d5c4",
+  "source": "https://raw.githubusercontent.com/Lacro59/playnite-successstory-plugin/master/source/Models/PSN/PSN_NPWR_LIST.cs",
   "source_records": 6079,
   "scope": "NPWR and title only; no edition or platform confirmation",
   "games": [
@@ -827,5 +826,6 @@
       "records": 306,
       "hits": []
     }
-  ]
+  ],
+  "source_checked_at": "2026-11-29T13:51:49.177274+00:00"
 }
