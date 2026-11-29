@@ -1,4 +1,4 @@
-"""Haalt je PSN trophy-data op en schrijft die naar trophies.json.
+name: Sync PSN trophies
 
 Het token komt uit de omgevingsvariabele PSN_NPSSO (GitHub Secret).
 Niets in dit bestand bevat geheime gegevens.
