@@ -23,12 +23,14 @@ def reconcile(index, guide, now, releases=None):
             e = dict(id=g["id"], name=g["name"], platform=g["platform"], defined=g["defined"], status="pending_research", sources=[])
         else:
             e = dict(e)
-            if any(e.get(k) != g[k] for k in ("defined", "platform", "name")):
-                e.update(status="pending_research", review_reason="PSN list changed")
-            elif e.get("status") in ("no_guide_found", "source_unavailable") and e.get("checked_at"):
+            if not e.get("active", True) or any(e.get(k) != g[k] for k in ("defined", "platform", "name")):
+                e.update(status="pending_research", review_reason="PSN list changed or reopened")
+            elif e.get("status") in ("no_guide_found", "source_unavailable", "partial_coverage"):
                 try:
-                    checked = datetime.fromisoformat(e["checked_at"].replace("Z", "+00:00"))
-                    days = retry_days(releases.get(g["id"]), now) if e["status"] == "no_guide_found" else 7
+                    checked = datetime.fromisoformat(e.get("checked_at", "").replace("Z", "+00:00"))
+                    if checked.tzinfo is None:
+                        checked = checked.replace(tzinfo=timezone.utc)
+                    days = retry_days(releases.get(g["id"]), now) if e["status"] != "source_unavailable" else 7
                     if now - checked >= timedelta(days=days):
                         e.update(status="pending_research", review_reason="Scheduled retry")
                 except (ValueError, TypeError):
