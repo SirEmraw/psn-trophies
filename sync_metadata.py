@@ -35,7 +35,7 @@ for g in games:
         continue
     aliases = {"Vampire Crawlers":"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors", "Vampire Survivors Additional":"Vampire Survivors", "Tom Clancy’s The Division®2":"Tom Clancy's The Division 2", "Wolverine Trophies":"X-Men Origins: Wolverine Uncaged Edition", "Legendary Edition: Mass Effect 3":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect 2":"Mass Effect Legendary Edition", "Legendary Edition: Mass Effect":"Mass Effect Legendary Edition"}
     name=aliases.get(g["name"],g["name"]).strip().replace("™","").replace("®","")
-    edition_aliases={("Nioh","PS5"):"Nioh Remastered",("Nioh 2","PS5"):"Nioh 2 Remastered"}
+    edition_aliases={("Nioh","PS5"):"Nioh Remastered: Complete Edition",("Nioh 2","PS5"):"Nioh 2 Remastered: The Complete Edition",("RESIDENT EVIL 5","PS4"):"Resident Evil 5 Remastered"}
     name=edition_aliases.get((g["name"],g["platform"]),name)
     overrides={"NPWR04784_00":15457,"NPWR42963_00":186725,"NPWR44200_00":186725,"NPWR44496_00":186725,"NPWR45406_00":250630,"NPWR19955_00":31551,"NPWR12518_00":19560,"NPWR13363_00":18822,"NPWR20277_00":134606}
     override=overrides.get(g["id"])
