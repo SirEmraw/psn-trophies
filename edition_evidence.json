@@ -3,9 +3,79 @@
   "entries": [
     {
       "id": "NPWR03852_00",
-      "source": "https://psprices.com/game-trophies/3974-dragons-crown",
-      "status": "external_trophy_identity_confirmed",
-      "name": "Dragon's Crown"
+      "name": "Dragon's Crown",
+      "source": "https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/PSN/PSN_NPWR_LIST.cs",
+      "status": "external_id_title_match"
+    },
+    {
+      "id": "NPWR21361_00",
+      "name": "Nioh",
+      "platform": "PS5",
+      "counts": {
+        "bronze": 73,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "source": "https://www.playstationtrophies.org/game/nioh-ps5/trophies/",
+      "status": "external_title_platform_grade_counts_match",
+      "external_npwr_verified": false
+    },
+    {
+      "id": "NPWR21360_00",
+      "name": "Nioh 2",
+      "platform": "PS5",
+      "counts": {
+        "bronze": 87,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 1
+      },
+      "source": "https://www.nextleveltrophies.com/kanenarishouei",
+      "status": "external_title_platform_grade_counts_match",
+      "external_npwr_verified": false
+    },
+    {
+      "id": "NPWR22028_00",
+      "name": "FINAL FANTASY VII REMAKE",
+      "platform": "PS5",
+      "counts": {
+        "bronze": 49,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "source": "https://www.nextleveltrophies.com/HV1982",
+      "status": "external_title_platform_grade_counts_match",
+      "external_npwr_verified": false
+    },
+    {
+      "id": "NPWR05974_00",
+      "name": "Diablo III: Reaper of Souls",
+      "platform": "PS4",
+      "counts": {
+        "bronze": 32,
+        "silver": 19,
+        "gold": 2,
+        "platinum": 1
+      },
+      "source": "https://www.nextleveltrophies.com/thembones",
+      "status": "external_title_platform_grade_counts_match",
+      "external_npwr_verified": false
+    },
+    {
+      "id": "NPWR07862_00",
+      "name": "Borderlands 2",
+      "platform": "PS4",
+      "counts": {
+        "bronze": 53,
+        "silver": 16,
+        "gold": 6,
+        "platinum": 1
+      },
+      "source": "https://www.nextleveltrophies.com/thembones",
+      "status": "external_title_platform_grade_counts_match",
+      "external_npwr_verified": false
     }
   ]
 }
