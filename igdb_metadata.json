@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:23:38.784343+00:00",
+ "generated_at": "2026-11-29T13:26:38.054739+00:00",
  "source": "IGDB",
  "errors": 0,
  "games": [
@@ -9579,30 +9579,43 @@
    "status": "matched",
    "source": "IGDB",
    "metadata": {
-    "id": 11169,
+    "id": 144024,
     "alternative_names": [
      {
-      "id": 39907,
-      "name": "Final Fantasy 7 Remake"
+      "id": 177705,
+      "name": "FFVIIR: Intergrade"
      },
      {
-      "id": 32111,
-      "name": "最终幻想VII 重制版"
+      "id": 177706,
+      "name": "FF7R: Intergrade"
      },
      {
-      "id": 56075,
-      "name": "FFVII Remake"
+      "id": 177707,
+      "name": "Final Fantasy VII Remake: Intergrade"
      },
      {
-      "id": 56076,
-      "name": "FF7 Remake"
+      "id": 177708,
+      "name": "Final Fantasy 7 Remake Intergrade"
      },
      {
-      "id": 62794,
-      "name": "FINAL FANTASY VII REMAKE"
+      "id": 177709,
+      "name": "Final Fantasy 7 Remake: Intergrade"
+     },
+     {
+      "id": 186987,
+      "name": "ff7remake.exe"
+     },
+     {
+      "id": 295102,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE"
      }
     ],
-    "first_release_date": 1586476800,
+    "bundles": [
+     266737,
+     266738,
+     416148
+    ],
+    "first_release_date": 1623283200,
     "game_modes": [
      {
       "id": 1,
@@ -9621,7 +9634,16 @@
     ],
     "involved_companies": [
      {
-      "id": 363993,
+      "id": 364203,
+      "company": {
+       "id": 26,
+       "name": "Square Enix"
+      },
+      "developer": false,
+      "publisher": true
+     },
+     {
+      "id": 364204,
       "company": {
        "id": 45304,
        "name": "Square Enix Creative Business Unit I"
@@ -9630,16 +9652,7 @@
       "publisher": false
      },
      {
-      "id": 364309,
-      "company": {
-       "id": 72234,
-       "name": "Square Enix Creative Studio 1"
-      },
-      "developer": false,
-      "publisher": false
-     },
-     {
-      "id": 368776,
+      "id": 364205,
       "company": {
        "id": 45304,
        "name": "Square Enix Creative Business Unit I"
@@ -9648,24 +9661,20 @@
       "publisher": false
      },
      {
-      "id": 368777,
+      "id": 364206,
       "company": {
-       "id": 26,
-       "name": "Square Enix"
+       "id": 72234,
+       "name": "Square Enix Creative Studio 1"
       },
       "developer": false,
-      "publisher": true
+      "publisher": false
      }
     ],
-    "name": "Final Fantasy VII Remake",
+    "name": "Final Fantasy VII Remake Intergrade",
     "platforms": [
      {
       "id": 169,
       "name": "Xbox Series X|S"
-     },
-     {
-      "id": 48,
-      "name": "PlayStation 4"
      },
      {
       "id": 508,
@@ -9678,6 +9687,40 @@
      {
       "id": 167,
       "name": "PlayStation 5"
+     }
+    ],
+    "release_dates": [
+     {
+      "id": 848001,
+      "date": 1769040000,
+      "platform": {
+       "id": 169,
+       "name": "Xbox Series X|S"
+      }
+     },
+     {
+      "id": 753430,
+      "date": 1639612800,
+      "platform": {
+       "id": 6,
+       "name": "PC (Microsoft Windows)"
+      }
+     },
+     {
+      "id": 753431,
+      "date": 1623283200,
+      "platform": {
+       "id": 167,
+       "name": "PlayStation 5"
+      }
+     },
+     {
+      "id": 800770,
+      "date": 1769040000,
+      "platform": {
+       "id": 508,
+       "name": "Nintendo Switch 2"
+      }
      }
     ],
     "themes": [
@@ -9694,7 +9737,8 @@
       "name": "Science fiction"
      }
     ],
-    "url": "https://www.igdb.com/games/final-fantasy-vii-remake"
+    "url": "https://www.igdb.com/games/final-fantasy-vii-remake-intergrade",
+    "game_type": 3
    }
   },
   {
