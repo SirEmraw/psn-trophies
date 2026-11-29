@@ -187,7 +187,7 @@
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/nioh-3-trophy-guide-roadmap/",
           "source_page_verified": true,
-          "verification": "roadmap and PSN base count and sample names checked",
+          "verification": "Direct PowerPyx page inspected; PS5 scope, 51 base trophies and grade counts match PSN; five names and requirements compared",
           "coverage": "base_game",
           "checked_at": "2026-11-29",
           "difficulty": 5,
@@ -195,7 +195,23 @@
             40,
             60
           ],
-          "guide_total": 51
+          "guide_total": 51,
+          "source_grade_counts": {
+            "bronze": 38,
+            "silver": 10,
+            "gold": 2,
+            "platinum": 1
+          },
+          "matched_names": [
+            "You Are Nioh",
+            "Answering to the People",
+            "Budding Talent",
+            "Grizzled Veteran",
+            "Devotee"
+          ],
+          "online": 0,
+          "playthroughs": 1,
+          "missable": 0
         }
       ],
       "active": true,
