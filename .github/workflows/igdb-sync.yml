@@ -37,7 +37,11 @@ jobs:
           git add igdb_metadata.json metadata_audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Update IGDB metadata"
-            git pull --rebase
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase || exit 1
+              if git push; then exit 0; fi
+              sleep 5
+            done
+            exit 1
           fi
 
