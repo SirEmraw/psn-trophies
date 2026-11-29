@@ -67,11 +67,19 @@
         ],
         "external_npwr_verified": false
       },
-      "source_verification_status": "partial_source_count_mismatch",
+      "source_verification_status": "psn_group_count_reconciled",
       "live_evidence": {
         "url": "https://www.exophase.com/game/ball-x-pit-psn/trophies/",
         "finding": "Retrieved snapshot shows 64 trophies, PS5; PSN has 75; DLC not verified",
         "external_npwr_verified": false
+      },
+      "count_reconciliation": {
+        "base": 64,
+        "additional": 11,
+        "total": 75,
+        "group_id": "001",
+        "external_count_previously_recorded": 64,
+        "external_source_rechecked": false
       }
     },
     {
