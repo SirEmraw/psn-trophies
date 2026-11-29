@@ -8,8 +8,13 @@ def load(name):
 games=load("games_index.json")["games"]
 external={x["id"]:x for x in load("external_npwr_audit.json")["games"]}
 evidence=load("edition_evidence.json")["entries"]
+previous={x["id"]:x for x in load("edition_validation.json")["games"]} if Path("edition_validation.json").exists() else {}
 rows=[]
 for g in games:
+    cached=previous.get(g["id"],{})
+    if g["progress"]==100 and cached.get("edition_independently_verified") and cached.get("name")==g["name"] and cached.get("platform")==g["platform"]:
+        rows.append(cached)
+        continue
     e=external.get(g["id"],{})
     matches=[x for x in evidence if x["id"]==g["id"]]
     counts=[x for x in matches if x.get("counts")]
