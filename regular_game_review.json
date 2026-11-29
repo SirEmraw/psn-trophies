@@ -102,8 +102,9 @@
       "title_match": false,
       "platform_match": true,
       "external_identity_match": false,
-      "status": "review_required",
-      "exact_edition_confirmed": false
+      "status": "explained_title_variant",
+      "exact_edition_confirmed": false,
+      "title_variant_reviewed": true
     },
     {
       "id": "NPWR45823_00",
@@ -258,8 +259,9 @@
       "title_match": false,
       "platform_match": true,
       "external_identity_match": false,
-      "status": "review_required",
-      "exact_edition_confirmed": false
+      "status": "explained_title_variant",
+      "exact_edition_confirmed": false,
+      "title_variant_reviewed": true
     },
     {
       "id": "NPWR44031_00",
@@ -375,8 +377,9 @@
       "title_match": false,
       "platform_match": true,
       "external_identity_match": false,
-      "status": "review_required",
-      "exact_edition_confirmed": false
+      "status": "explained_title_variant",
+      "exact_edition_confirmed": false,
+      "title_variant_reviewed": true
     },
     {
       "id": "NPWR22392_00",
@@ -518,8 +521,9 @@
       "title_match": false,
       "platform_match": true,
       "external_identity_match": true,
-      "status": "review_required",
-      "exact_edition_confirmed": false
+      "status": "explained_title_variant",
+      "exact_edition_confirmed": false,
+      "title_variant_reviewed": true
     },
     {
       "id": "NPWR24322_00",
