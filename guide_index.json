@@ -35,8 +35,17 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
-      "sources": [],
+      "status": "partial_coverage",
+      "sources": [
+        {
+          "provider": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+          "source_page_verified": true,
+          "checked_at": "2026-11-29",
+          "verification": "retrieved_source_and_sample_names",
+          "coverage": "partial"
+        }
+      ],
       "active": true
     },
     {
@@ -163,17 +172,22 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "partial_coverage",
       "sources": [
         {
           "provider": "PlayStationTrophies",
           "url": "https://www.playstationtrophies.org/game/borderlands-2-the-handsome-collection/guide/",
+          "source_page_verified": true,
           "checked_at": "2026-11-29",
-          "coverage": "base_game",
-          "guide_total": 51,
-          "verification": "pending_source_verification",
-          "source_page_verified": false,
-          "verification_previous": "sample_names_and_count"
+          "verification": "retrieved_source_and_sample_names",
+          "coverage": "partial",
+          "difficulty": 5,
+          "hours": [
+            40,
+            80
+          ],
+          "guide_total": 76,
+          "psn_total": 76
         }
       ],
       "active": true
