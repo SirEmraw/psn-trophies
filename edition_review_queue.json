@@ -1,11 +1,4 @@
 {
   "policy": "Targeted exceptions only; absence from queue does not imply independently verified retail edition",
-  "games": [
-    {
-      "id": "NPWR54095_00",
-      "name": "Ball X Pit",
-      "platform": "PS5",
-      "reason": "External trophy count differs from PSN; check DLC coverage before guide mapping"
-    }
-  ]
+  "games": []
 }
