@@ -17,3 +17,5 @@ Reddit is an optional on-demand source for player experiences, platinum enjoymen
 
 ## Personal gamer profile
 Read `gamer_profile.json` for stable explicit preferences. Read live PSN and IGDB data for recommendations; do not infer enjoyment solely from completion. Keep confirmed tastes separate from inferred patterns.
+
+Edition mapping configuration lives in `edition_overrides.json`. Historical candidate searches are no longer part of routine IGDB synchronization. Platform coverage is still checked in `metadata_audit.json`.
