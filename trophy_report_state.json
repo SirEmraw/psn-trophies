@@ -1,0 +1,1648 @@
+{
+  "generated_at": "2026-11-30T07:12:39.264006+00:00",
+  "profile": {
+    "online_id": "SirEmraw",
+    "trophy_level": 428,
+    "level_progress": 86,
+    "total_earned": {
+      "bronze": 5088,
+      "silver": 1329,
+      "gold": 408,
+      "platinum": 120
+    }
+  },
+  "games": [
+    {
+      "id": "NPWR21085_00",
+      "progress": 4,
+      "earned": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2026-11-24T19:01:15+00:00"
+    },
+    {
+      "id": "NPWR57003_00",
+      "progress": 60,
+      "earned": {
+        "bronze": 28,
+        "silver": 7,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2026-11-29T18:04:09+00:00"
+    },
+    {
+      "id": "NPWR54095_00",
+      "progress": 90,
+      "earned": {
+        "bronze": 66,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-11-18T10:19:32+00:00"
+    },
+    {
+      "id": "NPWR51491_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 18,
+        "silver": 12,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-11-11T16:01:14+00:00"
+    },
+    {
+      "id": "NPWR22810_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 21,
+        "silver": 18,
+        "gold": 6,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-11-06T14:55:41+00:00"
+    },
+    {
+      "id": "NPWR42963_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 207,
+        "silver": 61,
+        "gold": 15,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-09-13T13:13:01+00:00"
+    },
+    {
+      "id": "NPWR59398_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 36,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-09-12T15:46:25+00:00"
+    },
+    {
+      "id": "NPWR45420_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 28,
+        "silver": 15,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-09-10T14:25:42+00:00"
+    },
+    {
+      "id": "NPWR13822_00",
+      "progress": 14,
+      "earned": {
+        "bronze": 16,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2026-09-09T17:10:20+00:00"
+    },
+    {
+      "id": "NPWR45406_00",
+      "progress": 27,
+      "earned": {
+        "bronze": 0,
+        "silver": 3,
+        "gold": 2,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2026-05-10T11:25:15+00:00"
+    },
+    {
+      "id": "NPWR53023_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 161,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-04-25T14:27:14+00:00"
+    },
+    {
+      "id": "NPWR45823_00",
+      "progress": 8,
+      "earned": {
+        "bronze": 8,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2026-04-10T13:41:13+00:00"
+    },
+    {
+      "id": "NPWR07862_00",
+      "progress": 13,
+      "earned": {
+        "bronze": 16,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2026-04-02T11:52:00+00:00"
+    },
+    {
+      "id": "NPWR32668_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 40,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-03-26T10:18:08+00:00"
+    },
+    {
+      "id": "NPWR36526_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 41,
+        "silver": 6,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-03-23T08:29:54+00:00"
+    },
+    {
+      "id": "NPWR50656_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 12,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-03-16T10:30:49+00:00"
+    },
+    {
+      "id": "NPWR38107_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-03-11T15:34:50+00:00"
+    },
+    {
+      "id": "NPWR50148_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 29,
+        "silver": 19,
+        "gold": 0,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-02-22T17:50:58+00:00"
+    },
+    {
+      "id": "NPWR50710_00",
+      "progress": 84,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-02-17T19:17:24+00:00"
+    },
+    {
+      "id": "NPWR11830_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 30,
+        "silver": 11,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-02-04T14:39:10+00:00"
+    },
+    {
+      "id": "NPWR14318_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-01-30T11:57:45+00:00"
+    },
+    {
+      "id": "NPWR40447_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 54,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-01-14T16:57:32+00:00"
+    },
+    {
+      "id": "NPWR53014_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 11,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-01-02T10:44:49+00:00"
+    },
+    {
+      "id": "NPWR46863_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 18,
+        "silver": 12,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-12-31T21:59:53+00:00"
+    },
+    {
+      "id": "NPWR06140_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-11-17T18:14:33+00:00"
+    },
+    {
+      "id": "NPWR21564_00",
+      "progress": 1,
+      "earned": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2025-09-15T10:28:41+00:00"
+    },
+    {
+      "id": "NPWR45399_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 56,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-11-08T13:12:57+00:00"
+    },
+    {
+      "id": "NPWR44496_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 77,
+        "silver": 31,
+        "gold": 11,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2025-10-30T14:05:43+00:00"
+    },
+    {
+      "id": "NPWR14598_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 59,
+        "silver": 17,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-10-15T13:36:10+00:00"
+    },
+    {
+      "id": "NPWR52059_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 20,
+        "silver": 13,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-10-10T21:28:39+00:00"
+    },
+    {
+      "id": "NPWR44200_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 90,
+        "silver": 30,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-10-09T06:29:50+00:00"
+    },
+    {
+      "id": "NPWR25220_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 37,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-10-08T18:45:51+00:00"
+    },
+    {
+      "id": "NPWR50668_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 33,
+        "silver": 15,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-09-06T06:38:48+00:00"
+    },
+    {
+      "id": "NPWR32108_00",
+      "progress": 84,
+      "earned": {
+        "bronze": 46,
+        "silver": 6,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-08-19T09:57:42+00:00"
+    },
+    {
+      "id": "NPWR15895_00",
+      "progress": 88,
+      "earned": {
+        "bronze": 52,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-08-15T19:31:18+00:00"
+    },
+    {
+      "id": "NPWR35316_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 54,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-08-13T10:30:23+00:00"
+    },
+    {
+      "id": "NPWR44031_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 17,
+        "silver": 16,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-06-30T07:39:38+00:00"
+    },
+    {
+      "id": "NPWR25668_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 39,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-06-29T07:48:13+00:00"
+    },
+    {
+      "id": "NPWR21904_00",
+      "progress": 11,
+      "earned": {
+        "bronze": 8,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2025-06-26T21:10:30+00:00"
+    },
+    {
+      "id": "NPWR29948_00",
+      "progress": 53,
+      "earned": {
+        "bronze": 57,
+        "silver": 10,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2025-05-27T19:23:39+00:00"
+    },
+    {
+      "id": "NPWR19955_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 59,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-05-25T13:56:18+00:00"
+    },
+    {
+      "id": "NPWR37315_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 32,
+        "silver": 16,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-05-13T19:16:27+00:00"
+    },
+    {
+      "id": "NPWR11521_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 21,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2025-05-09T22:22:05+00:00"
+    },
+    {
+      "id": "NPWR39144_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 48,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-05-06T09:14:21+00:00"
+    },
+    {
+      "id": "NPWR29107_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 25,
+        "silver": 12,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-05-01T15:38:40+00:00"
+    },
+    {
+      "id": "NPWR25347_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 32,
+        "silver": 8,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-04-27T06:06:06+00:00"
+    },
+    {
+      "id": "NPWR29738_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 36,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-04-22T12:08:13+00:00"
+    },
+    {
+      "id": "NPWR42066_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 18,
+        "silver": 7,
+        "gold": 6,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-04-05T10:35:37+00:00"
+    },
+    {
+      "id": "NPWR21360_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 87,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-03-21T22:10:48+00:00"
+    },
+    {
+      "id": "NPWR28289_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 9,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2025-01-21T17:08:32+00:00"
+    },
+    {
+      "id": "NPWR36088_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 47,
+        "silver": 4,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-01-13T19:08:26+00:00"
+    },
+    {
+      "id": "NPWR21563_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 37,
+        "silver": 4,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2025-01-12T10:37:45+00:00"
+    },
+    {
+      "id": "NPWR22392_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 27,
+        "silver": 16,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-12-30T15:48:11+00:00"
+    },
+    {
+      "id": "NPWR26504_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-12-29T12:48:16+00:00"
+    },
+    {
+      "id": "NPWR22372_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 43,
+        "silver": 13,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-12-27T14:15:47+00:00"
+    },
+    {
+      "id": "NPWR28640_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 37,
+        "silver": 24,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-12-24T18:54:38+00:00"
+    },
+    {
+      "id": "NPWR20652_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 24,
+        "silver": 11,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-12-21T20:16:05+00:00"
+    },
+    {
+      "id": "NPWR15468_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 31,
+        "silver": 12,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-10-19T18:30:29+00:00"
+    },
+    {
+      "id": "NPWR08609_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 6,
+        "silver": 8,
+        "gold": 8,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-09-21T16:49:00+00:00"
+    },
+    {
+      "id": "NPWR14900_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-09-15T14:14:06+00:00"
+    },
+    {
+      "id": "NPWR42475_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 42,
+        "silver": 9,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-08-22T16:12:46+00:00"
+    },
+    {
+      "id": "NPWR22798_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 54,
+        "silver": 13,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-08-13T10:55:38+00:00"
+    },
+    {
+      "id": "NPWR36570_00",
+      "progress": 84,
+      "earned": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-07-17T12:28:47+00:00"
+    },
+    {
+      "id": "NPWR24695_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 39,
+        "silver": 17,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-07-11T20:00:51+00:00"
+    },
+    {
+      "id": "NPWR31904_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 66,
+        "silver": 17,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-06-03T18:24:58+00:00"
+    },
+    {
+      "id": "NPWR06540_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 17,
+        "silver": 12,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-05-24T19:01:52+00:00"
+    },
+    {
+      "id": "NPWR34392_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 5,
+        "silver": 15,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-04-23T21:04:45+00:00"
+    },
+    {
+      "id": "NPWR41950_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 26,
+        "silver": 15,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-04-22T21:38:18+00:00"
+    },
+    {
+      "id": "NPWR37983_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 56,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-03-24T17:25:49+00:00"
+    },
+    {
+      "id": "NPWR27969_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 67,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-03-24T17:17:49+00:00"
+    },
+    {
+      "id": "NPWR26589_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 76,
+        "silver": 20,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-01-27T18:27:26+00:00"
+    },
+    {
+      "id": "NPWR23705_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 36,
+        "silver": 8,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-01-09T10:32:46+00:00"
+    },
+    {
+      "id": "NPWR27198_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 77,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2024-01-01T21:42:48+00:00"
+    },
+    {
+      "id": "NPWR00501_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-12-20T11:43:10+00:00"
+    },
+    {
+      "id": "NPWR04784_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 40,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-12-17T13:05:10+00:00"
+    },
+    {
+      "id": "NPWR14624_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 3,
+        "silver": 16,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-12-02T20:47:17+00:00"
+    },
+    {
+      "id": "NPWR24322_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 40,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-11-23T12:30:30+00:00"
+    },
+    {
+      "id": "NPWR10267_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-08-01T10:27:40+00:00"
+    },
+    {
+      "id": "NPWR09801_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 49,
+        "silver": 5,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-05-30T09:33:52+00:00"
+    },
+    {
+      "id": "NPWR04936_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 40,
+        "silver": 18,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-04-22T17:32:06+00:00"
+    },
+    {
+      "id": "NPWR09799_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-04-19T17:58:25+00:00"
+    },
+    {
+      "id": "NPWR09798_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 41,
+        "silver": 8,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-04-12T09:40:07+00:00"
+    },
+    {
+      "id": "NPWR05974_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 32,
+        "silver": 19,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-04-06T22:54:33+00:00"
+    },
+    {
+      "id": "NPWR21361_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 73,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-04-01T08:36:45+00:00"
+    },
+    {
+      "id": "NPWR26529_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 15,
+        "silver": 15,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-03-26T00:19:23+00:00"
+    },
+    {
+      "id": "NPWR22563_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 59,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-03-24T18:44:29+00:00"
+    },
+    {
+      "id": "NPWR15240_00",
+      "progress": 57,
+      "earned": {
+        "bronze": 28,
+        "silver": 6,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2023-02-27T23:05:46+00:00"
+    },
+    {
+      "id": "NPWR11631_00",
+      "progress": 68,
+      "earned": {
+        "bronze": 34,
+        "silver": 7,
+        "gold": 0,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2023-02-27T23:05:45+00:00"
+    },
+    {
+      "id": "NPWR22028_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 49,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2023-02-20T16:09:23+00:00"
+    },
+    {
+      "id": "NPWR10600_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 53,
+        "silver": 16,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-12-14T13:11:32+00:00"
+    },
+    {
+      "id": "NPWR10785_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 42,
+        "silver": 5,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-12-04T17:48:09+00:00"
+    },
+    {
+      "id": "NPWR12518_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 22,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-11-03T23:41:40+00:00"
+    },
+    {
+      "id": "NPWR11424_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 44,
+        "silver": 21,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-10-17T14:48:57+00:00"
+    },
+    {
+      "id": "NPWR21073_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 24,
+        "silver": 12,
+        "gold": 6,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-10-10T15:08:10+00:00"
+    },
+    {
+      "id": "NPWR20006_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 46,
+        "silver": 11,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-10-06T09:16:54+00:00"
+    },
+    {
+      "id": "NPWR22721_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 44,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-10-05T14:53:34+00:00"
+    },
+    {
+      "id": "NPWR13712_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 42,
+        "silver": 11,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-09-26T21:06:35+00:00"
+    },
+    {
+      "id": "NPWR15943_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 29,
+        "silver": 11,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-09-16T12:47:52+00:00"
+    },
+    {
+      "id": "NPWR27755_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 11,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-09-08T11:11:59+00:00"
+    },
+    {
+      "id": "NPWR22499_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 58,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-09-07T14:09:41+00:00"
+    },
+    {
+      "id": "NPWR11435_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 34,
+        "silver": 15,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-08-23T11:07:28+00:00"
+    },
+    {
+      "id": "NPWR10876_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 77,
+        "silver": 11,
+        "gold": 9,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-08-17T15:42:15+00:00"
+    },
+    {
+      "id": "NPWR08983_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 32,
+        "silver": 13,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-07-01T18:11:32+00:00"
+    },
+    {
+      "id": "NPWR25067_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 24,
+        "silver": 14,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-06-18T17:52:39+00:00"
+    },
+    {
+      "id": "NPWR07895_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 68,
+        "silver": 8,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-05-27T16:40:33+00:00"
+    },
+    {
+      "id": "NPWR27620_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 47,
+        "silver": 4,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-05-26T11:18:45+00:00"
+    },
+    {
+      "id": "NPWR20919_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 47,
+        "silver": 4,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-05-26T11:16:10+00:00"
+    },
+    {
+      "id": "NPWR16758_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 48,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-05-17T17:43:46+00:00"
+    },
+    {
+      "id": "NPWR05818_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 24,
+        "silver": 8,
+        "gold": 7,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-04-27T14:17:43+00:00"
+    },
+    {
+      "id": "NPWR21586_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 54,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-04-21T22:25:09+00:00"
+    },
+    {
+      "id": "NPWR10696_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 40,
+        "silver": 3,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-04-13T16:28:37+00:00"
+    },
+    {
+      "id": "NPWR12128_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 13,
+        "silver": 8,
+        "gold": 11,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-04-05T14:54:53+00:00"
+    },
+    {
+      "id": "NPWR26567_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 16,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-04-04T14:46:35+00:00"
+    },
+    {
+      "id": "NPWR20004_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 23,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-03-28T11:38:21+00:00"
+    },
+    {
+      "id": "NPWR03852_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 7,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-03-16T11:47:27+00:00"
+    },
+    {
+      "id": "NPWR11056_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 8,
+        "silver": 4,
+        "gold": 11,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-03-13T10:08:22+00:00"
+    },
+    {
+      "id": "NPWR21575_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 8,
+        "silver": 4,
+        "gold": 11,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-02-21T15:03:56+00:00"
+    },
+    {
+      "id": "NPWR11262_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 33,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-02-14T13:18:39+00:00"
+    },
+    {
+      "id": "NPWR06616_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 0,
+        "silver": 14,
+        "gold": 7,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2022-01-24T22:39:18+00:00"
+    },
+    {
+      "id": "NPWR20842_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 36,
+        "silver": 7,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-12-23T18:00:53+00:00"
+    },
+    {
+      "id": "NPWR12877_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 6,
+        "silver": 1,
+        "gold": 2,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2021-12-23T12:01:36+00:00"
+    },
+    {
+      "id": "NPWR21859_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 58,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-11-22T18:31:05+00:00"
+    },
+    {
+      "id": "NPWR21870_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 32,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-11-19T18:21:30+00:00"
+    },
+    {
+      "id": "NPWR13363_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-10-29T12:18:17+00:00"
+    },
+    {
+      "id": "NPWR17628_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 25,
+        "silver": 18,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-10-26T14:58:03+00:00"
+    },
+    {
+      "id": "NPWR07240_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 25,
+        "silver": 5,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-10-20T21:06:31+00:00"
+    },
+    {
+      "id": "NPWR21468_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 22,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-10-17T20:28:31+00:00"
+    },
+    {
+      "id": "NPWR21469_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 5,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 0
+      },
+      "platinum_earned": false,
+      "last_earned_at": "2021-10-17T19:45:18+00:00"
+    },
+    {
+      "id": "NPWR21467_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 34,
+        "silver": 7,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-10-10T17:05:31+00:00"
+    },
+    {
+      "id": "NPWR20850_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-10-07T12:53:38+00:00"
+    },
+    {
+      "id": "NPWR07897_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-09-28T17:55:26+00:00"
+    },
+    {
+      "id": "NPWR20277_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 22,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-09-27T14:01:28+00:00"
+    },
+    {
+      "id": "NPWR19152_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 44,
+        "silver": 7,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-09-17T15:42:44+00:00"
+    },
+    {
+      "id": "NPWR23774_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 40,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-09-01T10:56:13+00:00"
+    },
+    {
+      "id": "NPWR09525_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 50,
+        "silver": 4,
+        "gold": 2,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-07-28T00:22:32+00:00"
+    },
+    {
+      "id": "NPWR22506_00",
+      "progress": 100,
+      "earned": {
+        "bronze": 22,
+        "silver": 9,
+        "gold": 4,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2021-07-18T12:05:45+00:00"
+    }
+  ]
+}
