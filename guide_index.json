@@ -7,23 +7,9 @@
     "TrueAchievements"
   ],
   "policy": {
-    "completed": "No guide research unless new unearned trophies appear",
-    "matching": "Exact NPWR identity, platform and trophy coverage; Xbox advice only after matching requirements",
-    "storage": "Links and original factual summaries only",
-    "refresh": "Recheck coverage when defined trophy counts change",
-    "availability": {
-      "statuses": [
-        "pending_research",
-        "available",
-        "partial_coverage",
-        "no_guide_found",
-        "source_unavailable"
-      ],
-      "no_guide_found": "Retry unfinished lists after 3/7/14/30 days for release ages under 30/90/365 days or older; unknown release 7 days; changed trophy coverage immediately.",
-      "source_unavailable": "Access failure is not proof of absence; retry separately.",
-      "completed": "Do not retry completed lists unless new unearned trophies appear."
-    },
-    "verification": "Candidate URLs are not verified guides. Only use estimates or requirements after direct source inspection and exact PSN compatibility checks."
+    "mode": "on_demand",
+    "storage": "Optional candidate links; verify original source before use",
+    "matching": "Exact PSN platform and trophy requirements; Xbox only if equivalent"
   },
   "games": [
     {
@@ -36,14 +22,13 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "partial"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -58,7 +43,7 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [],
       "active": true
     },
@@ -72,7 +57,7 @@
         "gold": 1,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [],
       "active": true
     },
@@ -86,21 +71,19 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/assassins-creed-odyssey-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         },
         {
           "provider": "PlayStationTrophies",
           "url": "https://www.playstationtrophies.org/game/assassins-creed-odyssey/guide/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_and_dlc_candidate"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -115,14 +98,13 @@
         "gold": 10,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/marathon-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -137,14 +119,13 @@
         "gold": 1,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/starfield-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -159,14 +140,13 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PlayStationTrophies",
           "url": "https://www.playstationtrophies.org/game/borderlands-2-the-handsome-collection/guide/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "partial"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -181,41 +161,16 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "partial_coverage",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/nioh-3-trophy-guide-roadmap/",
-          "source_page_verified": true,
-          "verification": "Direct PowerPyx page inspected; PS5 scope, 51 base trophies and grade counts match PSN; five names and requirements compared",
-          "coverage": "base_game",
-          "checked_at": "2026-11-29",
-          "difficulty": 5,
-          "hours": [
-            40,
-            60
-          ],
-          "guide_total": 51,
-          "source_grade_counts": {
-            "bronze": 38,
-            "silver": 10,
-            "gold": 2,
-            "platinum": 1
-          },
-          "matched_names": [
-            "You Are Nioh",
-            "Answering to the People",
-            "Budding Talent",
-            "Grizzled Veteran",
-            "Devotee"
-          ],
-          "online": 0,
-          "playthroughs": 1,
-          "missable": 0
+          "source_page_verified": false,
+          "verification": "candidate_only"
         }
       ],
-      "active": true,
-      "checked_at": "2026-11-29"
+      "active": true
     },
     {
       "id": "NPWR21564_00",
@@ -227,14 +182,13 @@
         "gold": 10,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/borderlands-4-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -249,14 +203,13 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/dragons-dogma-2-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -271,14 +224,13 @@
         "gold": 5,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/the-division-2-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -293,14 +245,13 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/death-stranding-2-on-the-beach-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -315,21 +266,19 @@
         "gold": 6,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-rise-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         },
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-rise-sunbreak-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "dlc"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -344,21 +293,19 @@
         "gold": 3,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/lies-of-p-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         },
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/lies-of-p-overture-dlc-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "dlc"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -373,14 +320,13 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-world-iceborne-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
@@ -395,14 +341,13 @@
         "gold": 2,
         "platinum": 1
       },
-      "status": "pending_research",
+      "status": "on_demand",
       "sources": [
         {
           "provider": "PowerPyx",
           "url": "https://www.powerpyx.com/monster-hunter-world-trophy-guide-roadmap/",
           "source_page_verified": false,
-          "verification": "pending_independent_source_check",
-          "candidate_coverage": "base_game"
+          "verification": "candidate_only"
         }
       ],
       "active": true
