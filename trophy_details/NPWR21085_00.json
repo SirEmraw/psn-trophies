@@ -17,7 +17,7 @@
  },
  "has_platinum": true,
  "platinum_earned": false,
- "last_updated": "2026-11-29T10:29:59+00:00",
+ "last_updated": "2026-11-29T20:38:54+00:00",
  "trophies": [
   {
    "id": 0,
@@ -50,7 +50,7 @@
    "description": "Complete Chapter 1.",
    "type": "BRONZE",
    "rarity": "COMMON",
-   "earn_rate": "56.7",
+   "earn_rate": "58.0",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-21T16:54:52+00:00"
@@ -62,7 +62,7 @@
    "description": "Complete Chapter 2.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "41.2",
+   "earn_rate": "43.1",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -74,7 +74,7 @@
    "description": "Complete Chapter 3.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "10.6",
+   "earn_rate": "11.8",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -86,7 +86,7 @@
    "description": "Complete Chapter 4.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "2.7",
+   "earn_rate": "3.2",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -98,7 +98,7 @@
    "description": "Complete the final mission.",
    "type": "GOLD",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "2.0",
+   "earn_rate": "2.4",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -109,8 +109,8 @@
    "name": "Trust",
    "description": "Complete Breakfast Run.",
    "type": "BRONZE",
-   "rarity": "RARE",
-   "earn_rate": "49.3",
+   "rarity": "COMMON",
+   "earn_rate": "50.9",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T19:01:15+00:00"
@@ -122,7 +122,7 @@
    "description": "Complete The Cartel Heist.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "10.7",
+   "earn_rate": "11.9",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -133,8 +133,8 @@
    "name": "Family Matters",
    "description": "Complete Child's Play.",
    "type": "BRONZE",
-   "rarity": "ULTRA_RARE",
-   "earn_rate": "4.8",
+   "rarity": "VERY_RARE",
+   "earn_rate": "5.5",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -146,7 +146,7 @@
    "description": "Complete Headliners.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "3.5",
+   "earn_rate": "4.1",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -158,7 +158,7 @@
    "description": "Complete VCIA Takedown.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "3.4",
+   "earn_rate": "4.0",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -170,7 +170,7 @@
    "description": "Complete Operation Savage Glory.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "2.5",
+   "earn_rate": "3.0",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -242,7 +242,7 @@
    "description": "Win 20 different races.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.1",
+   "earn_rate": "0.2",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -254,7 +254,7 @@
    "description": "Beat Cal in a fishing challenge.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "17.3",
+   "earn_rate": "17.7",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -277,8 +277,8 @@
    "name": "Road to Rehabilitation",
    "description": "Complete the final mission for Andy.",
    "type": "BRONZE",
-   "rarity": "ULTRA_RARE",
-   "earn_rate": "4.8",
+   "rarity": "VERY_RARE",
+   "earn_rate": "5.5",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -290,7 +290,7 @@
    "description": "Complete the final mission for Kenton.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "4.4",
+   "earn_rate": "4.9",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -301,8 +301,8 @@
    "name": "The Lone Rider",
    "description": "Complete the final mission for Billy.",
    "type": "BRONZE",
-   "rarity": "ULTRA_RARE",
-   "earn_rate": "4.5",
+   "rarity": "VERY_RARE",
+   "earn_rate": "5.2",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -326,7 +326,7 @@
    "description": "Complete the final mission for Randy.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "1.0",
+   "earn_rate": "1.2",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -338,7 +338,7 @@
    "description": "Complete the final mission for Tyrone.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "1.9",
+   "earn_rate": "2.3",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -362,7 +362,7 @@
    "description": "Hunt a unique animal for Bret.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.2",
+   "earn_rate": "0.3",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -409,8 +409,8 @@
    "name": "Hot Together",
    "description": "Lose a 4 star Wanted Level with your partner and escape the heat.",
    "type": "BRONZE",
-   "rarity": "VERY_RARE",
-   "earn_rate": "14.8",
+   "rarity": "RARE",
+   "earn_rate": "15.9",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -422,7 +422,7 @@
    "description": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "1.0",
+   "earn_rate": "1.1",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -434,7 +434,7 @@
    "description": "Discover 100 vehicles.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "37.8",
+   "earn_rate": "39.9",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -446,7 +446,7 @@
    "description": "Take down 5 enemies in a single use of Combat Focus.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.9",
+   "earn_rate": "1.0",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -458,7 +458,7 @@
    "description": "Make an unscheduled departure at VCIA.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.9",
+   "earn_rate": "1.0",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -482,7 +482,7 @@
    "description": "Rob a jewelry store without being detected.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "3.8",
+   "earn_rate": "4.2",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -494,7 +494,7 @@
    "description": "Rob 5 Bank Vaults and escape.",
    "type": "SILVER",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.5",
+   "earn_rate": "0.6",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -506,7 +506,7 @@
    "description": "Rob an Armored Truck and escape.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "1.5",
+   "earn_rate": "1.8",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -530,7 +530,7 @@
    "description": "Rob an Illegal Operation belonging to each gang.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.9",
+   "earn_rate": "1.1",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -542,7 +542,7 @@
    "description": "Enjoy a cocktail with a view on Ocean Beach.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.4",
+   "earn_rate": "0.5",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -554,7 +554,7 @@
    "description": "Smash your way out of a vehicle showroom in classic style.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "3.1",
+   "earn_rate": "3.6",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -566,7 +566,7 @@
    "description": "Follow-through at the Kolt & Associates' bowling alley.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "19.0",
+   "earn_rate": "20.0",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -578,7 +578,7 @@
    "description": "A partnership with mass appeal.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "5.5",
+   "earn_rate": "6.2",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -590,7 +590,7 @@
    "description": "Choices made (for better or worse).",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "2.0",
+   "earn_rate": "2.4",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -602,7 +602,7 @@
    "description": "Second time's the charm.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "0.5",
+   "earn_rate": "0.6",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -614,7 +614,7 @@
    "description": "What the hell just happened?",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "10.7",
+   "earn_rate": "11.4",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -637,8 +637,8 @@
    "name": "Dime on the Dollar",
    "description": "Earn $250,000 laundering Marked Bills through your contacts.",
    "type": "BRONZE",
-   "rarity": "ULTRA_RARE",
-   "earn_rate": "4.5",
+   "rarity": "VERY_RARE",
+   "earn_rate": "5.6",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -650,7 +650,7 @@
    "description": "Spend $100,000 across all shops.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "18.4",
+   "earn_rate": "20.2",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -662,7 +662,7 @@
    "description": "Purchase all garage properties.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "2.7",
+   "earn_rate": "3.3",
    "hidden": false,
    "earned": false,
    "earned_at": null
@@ -674,7 +674,7 @@
    "description": "Register 10 vehicles to the Scooter Bros app.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "3.1",
+   "earn_rate": "3.7",
    "hidden": false,
    "earned": false,
    "earned_at": null
