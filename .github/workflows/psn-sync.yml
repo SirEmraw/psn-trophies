@@ -9,7 +9,6 @@ on:
     paths:
       - sync_trophies.py
       - requirements.txt
-      - sync_guides.py
       - .github/workflows/psn-sync.yml
 
 concurrency:
@@ -39,16 +38,10 @@ jobs:
         env:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
         run: python -u sync_trophies.py
-      - name: Update guide research queue
-        id: guides
-        if: steps.fetch.outcome == 'success'
-        continue-on-error: true
-        run: python sync_guides.py
       - name: Save indexed trophy data
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add guide_index.json
           if [ -f games_index.json ]; then git add games_index.json trophy_details/; fi
           if git diff --cached --quiet; then
             echo "No changes"
@@ -63,5 +56,5 @@ jobs:
           fi
 
       - name: Report incomplete synchronization
-        if: steps.fetch.outcome == 'failure' || steps.guides.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure'
         run: exit 1
