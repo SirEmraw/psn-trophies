@@ -9,6 +9,7 @@ on:
     paths:
       - sync_trophies.py
       - requirements.txt
+      - psn_sync_request.json
       - .github/workflows/psn-sync.yml
 
 concurrency:
