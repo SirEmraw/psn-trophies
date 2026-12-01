@@ -2,11 +2,11 @@
  "id": "NPWR57003_00",
  "name": "Warhammer Survivors",
  "platform": "PS5",
- "progress": 62,
+ "progress": 84,
  "earned": {
-  "bronze": 29,
-  "silver": 7,
-  "gold": 0,
+  "bronze": 34,
+  "silver": 9,
+  "gold": 1,
   "platinum": 0
  },
  "defined": {
@@ -17,7 +17,7 @@
  },
  "has_platinum": true,
  "platinum_earned": false,
- "last_updated": "2026-11-30T10:50:18+00:00",
+ "last_updated": "2026-12-01T11:19:38+00:00",
  "trophies": [
   {
    "id": 0,
@@ -38,7 +38,7 @@
    "description": "Have any 6 evolved weapons at the same time.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "24.0",
+   "earn_rate": "24.1",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T10:46:16+00:00"
@@ -62,7 +62,7 @@
    "description": "Buy Balphamus Vaulk as a playable character from Balphamus Vaulk.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "7.8",
+   "earn_rate": "7.9",
    "hidden": true,
    "earned": false,
    "earned_at": null
@@ -74,7 +74,7 @@
    "description": "Complete the Ork Stronghold rescue scenario.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "42.5",
+   "earn_rate": "42.6",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T08:42:07+00:00"
@@ -86,7 +86,7 @@
    "description": "Complete the Gallowdark rescue scenario",
    "type": "BRONZE",
    "rarity": "COMMON",
-   "earn_rate": "58.7",
+   "earn_rate": "58.8",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T08:21:40+00:00"
@@ -98,7 +98,7 @@
    "description": "Defeat a total of 100 Ork Vehicles.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "35.8",
+   "earn_rate": "35.9",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-25T14:25:39+00:00"
@@ -110,10 +110,10 @@
    "description": "Obtain the following Warhammer Paint Pots - Abaddon Black, Agrax Earthshade, Celestra Grey, Reikland Fleshade, Retributor Armour, MacCragge Blue.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "12.2",
+   "earn_rate": "12.3",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T11:17:50+00:00"
   },
   {
    "id": 8,
@@ -122,7 +122,7 @@
    "description": "Complete the Death World rescue scenario.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "18.8",
+   "earn_rate": "18.9",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-25T11:26:31+00:00"
@@ -134,10 +134,10 @@
    "description": "Obtain the following Warhammer Paint Pots - Abaddon Black, Leadbelcher, Mephiston Red, Rakarth Flesh.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "12.6",
+   "earn_rate": "12.7",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T11:17:50+00:00"
   },
   {
    "id": 10,
@@ -146,10 +146,10 @@
    "description": "Unlock every standard character.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "8.8",
+   "earn_rate": "8.9",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T11:17:50+00:00"
   },
   {
    "id": 11,
@@ -158,7 +158,7 @@
    "description": "Complete the Imperial Shipyard rescue scenario.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "29.7",
+   "earn_rate": "29.8",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T09:53:05+00:00"
@@ -170,7 +170,7 @@
    "description": "Turn on all the Astropathic Relays.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "12.2",
+   "earn_rate": "12.3",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-26T13:04:14+00:00"
@@ -182,7 +182,7 @@
    "description": "Complete the Imperial Bastion rescue scenario.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "46.9",
+   "earn_rate": "47.0",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-15T10:26:15+00:00"
@@ -206,7 +206,7 @@
    "description": "Purchase Trade Agreement with Drekki Flynt on every stage.",
    "type": "BRONZE",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "3.4",
+   "earn_rate": "3.5",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-30T10:50:18+00:00"
@@ -242,10 +242,10 @@
    "description": "Morph a character.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "5.3",
+   "earn_rate": "5.4",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T10:23:00+00:00"
   },
   {
    "id": 19,
@@ -278,7 +278,7 @@
    "description": "Complete the Bloodwind Spoil rescue scenario.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "18.7",
+   "earn_rate": "18.8",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T11:13:50+00:00"
@@ -290,7 +290,7 @@
    "description": "Complete the Great Parch rescue scenario.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "21.9",
+   "earn_rate": "22.0",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T10:46:16+00:00"
@@ -302,7 +302,7 @@
    "description": "Complete the Under-Empire rescue scenario.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "12.5",
+   "earn_rate": "12.6",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-26T14:27:20+00:00"
@@ -350,7 +350,7 @@
    "description": "Defeat a Carnifex.",
    "type": "BRONZE",
    "rarity": "COMMON",
-   "earn_rate": "56.2",
+   "earn_rate": "56.3",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-11T20:03:38+00:00"
@@ -362,7 +362,7 @@
    "description": "Defeat Grukk Face-Rippa.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "41.8",
+   "earn_rate": "41.9",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T09:14:31+00:00"
@@ -388,8 +388,8 @@
    "rarity": "ULTRA_RARE",
    "earn_rate": "2.6",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T10:23:00+00:00"
   },
   {
    "id": 31,
@@ -410,7 +410,7 @@
    "description": "Defeat a pair of Mangler Squigs.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "21.0",
+   "earn_rate": "21.1",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-12T14:18:26+00:00"
@@ -422,7 +422,7 @@
    "description": "Defeat a pair of Skull Cannons.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "8.2",
+   "earn_rate": "8.3",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-29T18:01:19+00:00"
@@ -434,7 +434,7 @@
    "description": "Find the Auspex in the Desert Wasteland.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "43.2",
+   "earn_rate": "43.3",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-11T20:13:13+00:00"
@@ -446,7 +446,7 @@
    "description": "Find the Book of Tzeentch on the Death World.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "18.4",
+   "earn_rate": "18.5",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-25T11:26:31+00:00"
@@ -458,7 +458,7 @@
    "description": "Find The Emperor's Tarot in the Imperial Shipyard.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "30.6",
+   "earn_rate": "30.7",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T09:21:46+00:00"
@@ -470,7 +470,7 @@
    "description": "Find the Arcanoscope in the Twin-Tailed City.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "21.5",
+   "earn_rate": "21.6",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-12T14:31:55+00:00"
@@ -482,7 +482,7 @@
    "description": "Find the Celestial Orrery in the Under Empire.",
    "type": "BRONZE",
    "rarity": "VERY_RARE",
-   "earn_rate": "14.7",
+   "earn_rate": "14.8",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-24T14:34:01+00:00"
@@ -518,10 +518,10 @@
    "description": "Complete the Necropolis.",
    "type": "GOLD",
    "rarity": "ULTRA_RARE",
-   "earn_rate": "4.6",
+   "earn_rate": "4.7",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T08:54:51+00:00"
   },
   {
    "id": 42,
@@ -532,8 +532,8 @@
    "rarity": "VERY_RARE",
    "earn_rate": "5.9",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T11:19:38+00:00"
   },
   {
    "id": 43,
@@ -542,7 +542,7 @@
    "description": "Defeat the Great Unclean One.",
    "type": "SILVER",
    "rarity": "RARE",
-   "earn_rate": "17.2",
+   "earn_rate": "17.3",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-26T11:52:54+00:00"
@@ -554,7 +554,7 @@
    "description": "Defeat Ghazghkull Mag Uruk Thraka.",
    "type": "SILVER",
    "rarity": "RARE",
-   "earn_rate": "15.8",
+   "earn_rate": "15.9",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-26T10:36:25+00:00"
@@ -590,7 +590,7 @@
    "description": "Defeat Vizzik Skour.",
    "type": "SILVER",
    "rarity": "VERY_RARE",
-   "earn_rate": "9.0",
+   "earn_rate": "9.1",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-26T14:02:58+00:00"
@@ -602,7 +602,7 @@
    "description": "Defeat Trugg the Troggoth King.",
    "type": "SILVER",
    "rarity": "VERY_RARE",
-   "earn_rate": "8.0",
+   "earn_rate": "8.1",
    "hidden": true,
    "earned": true,
    "earned_at": "2026-11-29T17:14:41+00:00"
@@ -628,8 +628,8 @@
    "rarity": "ULTRA_RARE",
    "earn_rate": "4.2",
    "hidden": true,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-01T10:48:16+00:00"
   }
  ],
  "detail_status": "complete"
