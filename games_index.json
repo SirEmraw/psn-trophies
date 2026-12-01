@@ -1,13 +1,13 @@
 {
  "detail_errors": 0,
  "details_complete": 136,
- "generated_at": "2026-11-30T07:12:39.264006+00:00",
+ "generated_at": "2026-12-01T05:58:34.716395+00:00",
  "profile": {
   "online_id": "SirEmraw",
   "trophy_level": 428,
-  "level_progress": 86,
+  "level_progress": 87,
   "total_earned": {
-   "bronze": 5088,
+   "bronze": 5089,
    "silver": 1329,
    "gold": 408,
    "platinum": 120
@@ -16,6 +16,32 @@
  "game_count": 136,
  "platinum_count": 120,
  "games": [
+  {
+   "id": "NPWR57003_00",
+   "name": "Warhammer Survivors",
+   "platform": "PS5",
+   "progress": 62,
+   "earned": {
+    "bronze": 29,
+    "silver": 7,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 39,
+    "silver": 9,
+    "gold": 2,
+    "platinum": 1
+   },
+   "has_platinum": true,
+   "platinum_earned": false,
+   "last_updated": "2026-11-30T10:50:18+00:00",
+   "detail_status": "complete",
+   "detail_file": "trophy_details/NPWR57003_00.json",
+   "first_earned_at": "2026-11-11T19:32:09+00:00",
+   "last_earned_at": "2026-11-30T10:50:18+00:00",
+   "platinum_earned_at": null
+  },
   {
    "id": "NPWR21085_00",
    "name": "Grand Theft Auto VI",
@@ -40,32 +66,6 @@
    "detail_file": "trophy_details/NPWR21085_00.json",
    "first_earned_at": "2026-11-19T10:40:05+00:00",
    "last_earned_at": "2026-11-24T19:01:15+00:00",
-   "platinum_earned_at": null
-  },
-  {
-   "id": "NPWR57003_00",
-   "name": "Warhammer Survivors",
-   "platform": "PS5",
-   "progress": 60,
-   "earned": {
-    "bronze": 28,
-    "silver": 7,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 39,
-    "silver": 9,
-    "gold": 2,
-    "platinum": 1
-   },
-   "has_platinum": true,
-   "platinum_earned": false,
-   "last_updated": "2026-11-29T18:04:10+00:00",
-   "detail_status": "complete",
-   "detail_file": "trophy_details/NPWR57003_00.json",
-   "first_earned_at": "2026-11-11T19:32:09+00:00",
-   "last_earned_at": "2026-11-29T18:04:09+00:00",
    "platinum_earned_at": null
   },
   {
