@@ -21,3 +21,6 @@ Reddit is an optional on-demand source for player experiences, platinum enjoymen
 Read `gamer_profile.json` for stable explicit preferences. Read live PSN and IGDB data for recommendations; do not infer enjoyment solely from completion. Keep confirmed tastes separate from inferred patterns.
 
 Edition mapping configuration lives in `edition_overrides.json`. Historical candidate searches are no longer part of routine IGDB synchronization. Platform coverage is still checked in `metadata_audit.json`.
+
+## Manual sync commands
+GitHub Sync: update `psn_sync_request.json` with a unique request ID using its current SHA. Record the resulting commit SHA and find the PSN workflow run with that exact head SHA. Wait for successful completion and verify fresh, complete games_index.json data; never report success from a queued run. GPT Sync: compare current PSN index and changed trophy details against trophy_report_state.json and report new trophies, then update the baseline after a complete reliable report. Manual Sync: perform GitHub Sync followed by GPT Sync. No scheduled ChatGPT tasks.
