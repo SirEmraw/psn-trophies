@@ -2,7 +2,7 @@
  "id": "NPWR41950_00",
  "name": "DAVE THE DIVER",
  "platform": "PS5",
- "progress": 100,
+ "progress": 83,
  "earned": {
   "bronze": 26,
   "silver": 15,
@@ -10,7 +10,7 @@
   "platinum": 1
  },
  "defined": {
-  "bronze": 26,
+  "bronze": 39,
   "silver": 15,
   "gold": 2,
   "platinum": 1
@@ -230,7 +230,7 @@
    "description": "First time bringing Dave back from the brink of death.",
    "type": "BRONZE",
    "rarity": "COMMON",
-   "earn_rate": "58.7",
+   "earn_rate": "58.8",
    "hidden": false,
    "earned": true,
    "earned_at": "2024-04-16T10:21:47+00:00"
@@ -362,7 +362,7 @@
    "description": "Achieved Platinum rank in Cooksta.",
    "type": "BRONZE",
    "rarity": "RARE",
-   "earn_rate": "22.2",
+   "earn_rate": "22.3",
    "hidden": false,
    "earned": true,
    "earned_at": "2024-04-19T09:20:45+00:00"
@@ -546,6 +546,162 @@
    "hidden": false,
    "earned": true,
    "earned_at": "2024-04-21T09:53:32+00:00"
+  },
+  {
+   "id": 44,
+   "group_id": "001",
+   "name": "Welcome to the Jungle",
+   "description": "Arrived at Utara Village.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 45,
+   "group_id": "001",
+   "name": "Guardian of the Jungle",
+   "description": "Watched the In The Jungle DLC ending.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 46,
+   "group_id": "001",
+   "name": "Beetle Battler",
+   "description": "Won 3 Beetle Battles.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 47,
+   "group_id": "001",
+   "name": "King of Beetles",
+   "description": "Caught two giant insects.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 48,
+   "group_id": "001",
+   "name": "Sharpshooter",
+   "description": "Achieved S rank in all shooting range tiers.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 49,
+   "group_id": "001",
+   "name": "Jungle Hotspot",
+   "description": "Reached the top rank at Bancho Grill.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 50,
+   "group_id": "001",
+   "name": "Friend of the Village",
+   "description": "Became close with 5 Utara villagers.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 51,
+   "group_id": "001",
+   "name": "Environmental Protection",
+   "description": "Purified Utara Lake.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 52,
+   "group_id": "001",
+   "name": "Foraging Master",
+   "description": "Foraged land ingredients 100 times.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 53,
+   "group_id": "001",
+   "name": "Dave the Archaeologist",
+   "description": "Perfectly restored the Unihornus fossil.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 54,
+   "group_id": "001",
+   "name": "Rafflesia",
+   "description": "Bloomed a flower at Marinca Bloom.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 55,
+   "group_id": "001",
+   "name": "Power of the Jungle Gun",
+   "description": "Fully upgraded one Jungle Gun type.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
+  },
+  {
+   "id": 56,
+   "group_id": "001",
+   "name": "Tyrant of the Lake",
+   "description": "Defeated Sulong, the giant crocodile.",
+   "type": "BRONZE",
+   "rarity": "ULTRA_RARE",
+   "earn_rate": "0.1",
+   "hidden": false,
+   "earned": false,
+   "earned_at": null
   }
  ],
  "detail_status": "complete"

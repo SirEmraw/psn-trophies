@@ -1,14 +1,14 @@
 {
  "detail_errors": 0,
  "details_complete": 136,
- "generated_at": "2026-12-02T05:55:09.639485+00:00",
+ "generated_at": "2026-12-03T06:03:51.478954+00:00",
  "profile": {
   "online_id": "SirEmraw",
   "trophy_level": 429,
-  "level_progress": 38,
+  "level_progress": 41,
   "total_earned": {
    "bronze": 5099,
-   "silver": 1331,
+   "silver": 1332,
    "gold": 410,
    "platinum": 121
   }
@@ -16,6 +16,32 @@
  "game_count": 136,
  "platinum_count": 121,
  "games": [
+  {
+   "id": "NPWR54095_00",
+   "name": "Ball X Pit",
+   "platform": "PS5",
+   "progress": 92,
+   "earned": {
+    "bronze": 66,
+    "silver": 2,
+    "gold": 1,
+    "platinum": 1
+   },
+   "defined": {
+    "bronze": 70,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 1
+   },
+   "has_platinum": true,
+   "platinum_earned": true,
+   "last_updated": "2026-12-02T10:19:57+00:00",
+   "detail_status": "complete",
+   "detail_file": "trophy_details/NPWR54095_00.json",
+   "first_earned_at": "2025-10-16T13:48:33+00:00",
+   "last_earned_at": "2026-12-02T10:19:56+00:00",
+   "platinum_earned_at": "2025-10-22T10:06:04+00:00"
+  },
   {
    "id": "NPWR57003_00",
    "name": "Warhammer Survivors",
@@ -67,32 +93,6 @@
    "first_earned_at": "2026-11-19T10:40:05+00:00",
    "last_earned_at": "2026-11-24T19:01:15+00:00",
    "platinum_earned_at": null
-  },
-  {
-   "id": "NPWR54095_00",
-   "name": "Ball X Pit",
-   "platform": "PS5",
-   "progress": 90,
-   "earned": {
-    "bronze": 66,
-    "silver": 1,
-    "gold": 1,
-    "platinum": 1
-   },
-   "defined": {
-    "bronze": 70,
-    "silver": 3,
-    "gold": 1,
-    "platinum": 1
-   },
-   "has_platinum": true,
-   "platinum_earned": true,
-   "last_updated": "2026-11-18T10:19:31+00:00",
-   "detail_status": "complete",
-   "detail_file": "trophy_details/NPWR54095_00.json",
-   "first_earned_at": "2025-10-16T13:48:33+00:00",
-   "last_earned_at": "2026-11-18T10:19:32+00:00",
-   "platinum_earned_at": "2025-10-22T10:06:04+00:00"
   },
   {
    "id": "NPWR51491_00",
@@ -1762,7 +1762,7 @@
    "id": "NPWR41950_00",
    "name": "DAVE THE DIVER",
    "platform": "PS5",
-   "progress": 100,
+   "progress": 83,
    "earned": {
     "bronze": 26,
     "silver": 15,
@@ -1770,7 +1770,7 @@
     "platinum": 1
    },
    "defined": {
-    "bronze": 26,
+    "bronze": 39,
     "silver": 15,
     "gold": 2,
     "platinum": 1
