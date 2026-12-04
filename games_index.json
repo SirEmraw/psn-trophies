@@ -1,14 +1,14 @@
 {
  "detail_errors": 0,
  "details_complete": 136,
- "generated_at": "2026-12-03T06:03:51.478954+00:00",
+ "generated_at": "2026-12-04T04:58:47.421558+00:00",
  "profile": {
   "online_id": "SirEmraw",
   "trophy_level": 429,
-  "level_progress": 41,
+  "level_progress": 46,
   "total_earned": {
-   "bronze": 5099,
-   "silver": 1332,
+   "bronze": 5102,
+   "silver": 1333,
    "gold": 410,
    "platinum": 121
   }
@@ -20,10 +20,10 @@
    "id": "NPWR54095_00",
    "name": "Ball X Pit",
    "platform": "PS5",
-   "progress": 92,
+   "progress": 98,
    "earned": {
-    "bronze": 66,
-    "silver": 2,
+    "bronze": 69,
+    "silver": 3,
     "gold": 1,
     "platinum": 1
    },
@@ -35,11 +35,11 @@
    },
    "has_platinum": true,
    "platinum_earned": true,
-   "last_updated": "2026-12-02T10:19:57+00:00",
+   "last_updated": "2026-12-03T14:14:07+00:00",
    "detail_status": "complete",
    "detail_file": "trophy_details/NPWR54095_00.json",
    "first_earned_at": "2025-10-16T13:48:33+00:00",
-   "last_earned_at": "2026-12-02T10:19:56+00:00",
+   "last_earned_at": "2026-12-03T14:14:08+00:00",
    "platinum_earned_at": "2025-10-22T10:06:04+00:00"
   },
   {
