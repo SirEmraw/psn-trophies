@@ -1,17 +1,29 @@
 {
-  "generated_at": "2026-12-02T05:55:09.639485+00:00",
+  "generated_at": "2026-12-04T04:58:47.421558+00:00",
   "profile": {
     "online_id": "SirEmraw",
     "trophy_level": 429,
-    "level_progress": 38,
+    "level_progress": 46,
     "total_earned": {
-      "bronze": 5099,
-      "silver": 1331,
+      "bronze": 5102,
+      "silver": 1333,
       "gold": 410,
       "platinum": 121
     }
   },
   "games": [
+    {
+      "id": "NPWR54095_00",
+      "progress": 98,
+      "earned": {
+        "bronze": 69,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "platinum_earned": true,
+      "last_earned_at": "2026-12-03T14:14:08+00:00"
+    },
     {
       "id": "NPWR57003_00",
       "progress": 100,
@@ -35,18 +47,6 @@
       },
       "platinum_earned": false,
       "last_earned_at": "2026-11-24T19:01:15+00:00"
-    },
-    {
-      "id": "NPWR54095_00",
-      "progress": 90,
-      "earned": {
-        "bronze": 66,
-        "silver": 1,
-        "gold": 1,
-        "platinum": 1
-      },
-      "platinum_earned": true,
-      "last_earned_at": "2026-11-18T10:19:32+00:00"
     },
     {
       "id": "NPWR51491_00",
@@ -818,7 +818,7 @@
     },
     {
       "id": "NPWR41950_00",
-      "progress": 100,
+      "progress": 83,
       "earned": {
         "bronze": 26,
         "silver": 15,
