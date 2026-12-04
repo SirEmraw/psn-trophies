@@ -2,9 +2,9 @@
  "id": "NPWR41950_00",
  "name": "DAVE THE DIVER",
  "platform": "PS5",
- "progress": 83,
+ "progress": 86,
  "earned": {
-  "bronze": 26,
+  "bronze": 28,
   "silver": 15,
   "gold": 2,
   "platinum": 1
@@ -17,7 +17,7 @@
  },
  "has_platinum": true,
  "platinum_earned": true,
- "last_updated": "2024-04-22T21:38:19+00:00",
+ "last_updated": "2026-12-04T20:23:48+00:00",
  "trophies": [
   {
    "id": 0,
@@ -556,8 +556,8 @@
    "rarity": "ULTRA_RARE",
    "earn_rate": "0.1",
    "hidden": false,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-04T18:31:11+00:00"
   },
   {
    "id": 45,
@@ -652,8 +652,8 @@
    "rarity": "ULTRA_RARE",
    "earn_rate": "0.1",
    "hidden": false,
-   "earned": false,
-   "earned_at": null
+   "earned": true,
+   "earned_at": "2026-12-04T20:03:33+00:00"
   },
   {
    "id": 53,
